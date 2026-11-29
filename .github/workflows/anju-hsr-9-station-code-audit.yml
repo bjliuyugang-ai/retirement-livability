@@ -4,6 +4,7 @@ on:
     branches: [anju-production-pharmacy-20261125]
     paths:
       - '.github/workflows/anju-hsr-9-station-code-audit.yml'
+      - 'anju/scripts/hsr_9_station_code_audit.py'
   workflow_dispatch:
 jobs:
   audit-nine-unmatched:
@@ -12,7 +13,7 @@ jobs:
     permissions:
       contents: write
     env:
-      AMAP_WEB_KEY: \${{ secrets.AMAP_WEB_SERVICE_KEY || secrets.AMAP_WEB_KEY || secrets.AMAP_KEY }}
+      AMAP_WEB_KEY: ${{ secrets.AMAP_WEB_SERVICE_KEY || secrets.AMAP_WEB_KEY || secrets.AMAP_KEY }}
     steps:
       - uses: actions/checkout@v4
         with:
