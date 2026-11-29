@@ -1,0 +1,10 @@
+﻿area,status,amap_poi_total_count,amap_poi_returned_count,amap_names,exact_12306_matches,fuzzy_12306_candidates
+云南·芒市,NO_EXACT_12306_CODE_MATCH,3,3,芒市站(建设中);龙陵站(建设中);遮放站(建设中),,
+云南·东川区,NO_EXACT_12306_CODE_MATCH,2,2,东川站;响水站,,响水站=>响水县:XSU
+云南·大姚县,NO_EXACT_12306_CODE_MATCH,3,3,新康站;姚安站;大苴站,,
+云南·梁河县,NO_EXACT_12306_CODE_MATCH,2,2,芒市站(建设中);龙陵站(建设中),,
+云南·武定县,NO_EXACT_12306_CODE_MATCH,4,4,小路溪站;大德站;勤丰营站;泽润里站,,勤丰营站=>永丰营:YYM
+云南·瑞丽市,NO_EXACT_12306_CODE_MATCH,3,3,瑞丽站(建设中);畹町站(建设中);遮放站(建设中),,
+云南·红河县,NO_EXACT_12306_CODE_MATCH,5,5,仁寿村站;大龙井站;坝心站;吴家庄站;团山车站,,"大龙井站=>龙井:LJL;吴家庄站=>花家庄:HJM,秦家庄:QZV,石家庄:SJP"
+云南·陇川县,NO_EXACT_12306_CODE_MATCH,3,3,瑞丽站(建设中);畹町站(建设中);遮放站(建设中),,
+四川·宁南县,NO_EXACT_12306_CODE_MATCH,2,2,蒲坝站;乐跃站,,

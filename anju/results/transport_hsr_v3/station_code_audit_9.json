@@ -1,0 +1,505 @@
+{
+  "schema": "anju_hsr_9_station_code_targeted_audit_v1",
+  "generated_utc": "2026-11-29T06:23:37.638388+00:00",
+  "service_dates": [
+    "20261201",
+    "20261205"
+  ],
+  "areas_total": 9,
+  "amap_requests": 9,
+  "official_12306_station_board_requests": 0,
+  "status_counts": {
+    "NO_EXACT_12306_CODE_MATCH": 9
+  },
+  "source": [
+    "AMap v5 railway POI",
+    "official 12306 station dictionary",
+    "official 12306 station board"
+  ],
+  "limitations": [
+    "A POI name without an exact official 12306 code remains unresolved; fuzzy candidates are hints only",
+    "No POI within 50km is not proof that no railway exists beyond 50km",
+    "No G/D/C on two sample dates is not proof of permanent absence",
+    "Government-office reference point is a proxy for the residential area"
+  ],
+  "rows": [
+    {
+      "area": "云南·芒市",
+      "reference_anchor": "云南省德宏傣族景颇族自治州芒市人民政府",
+      "reference_point_gcj02": "98.588237,24.433727",
+      "search_radius_m": 50000,
+      "amap_poi_total_count": 3,
+      "amap_poi_returned_count": 3,
+      "status": "NO_EXACT_12306_CODE_MATCH",
+      "pois": [
+        {
+          "amap_name": "芒市站(建设中)",
+          "normalized_name": "芒市",
+          "distance_m": "6551",
+          "location_gcj02": "98.524890,24.445451",
+          "address": "",
+          "typecode": "150200",
+          "type": "交通设施服务;火车站;火车站",
+          "official_station_name": "",
+          "official_telecode": "",
+          "fuzzy_official_candidates": [],
+          "service_check": null
+        },
+        {
+          "amap_name": "龙陵站(建设中)",
+          "normalized_name": "龙陵",
+          "distance_m": "14998",
+          "location_gcj02": "98.680466,24.539119",
+          "address": "",
+          "typecode": "150200",
+          "type": "交通设施服务;火车站;火车站",
+          "official_station_name": "",
+          "official_telecode": "",
+          "fuzzy_official_candidates": [],
+          "service_check": null
+        },
+        {
+          "amap_name": "遮放站(建设中)",
+          "normalized_name": "遮放",
+          "distance_m": "42912",
+          "location_gcj02": "98.238224,24.217216",
+          "address": "",
+          "typecode": "150200",
+          "type": "交通设施服务;火车站;火车站",
+          "official_station_name": "",
+          "official_telecode": "",
+          "fuzzy_official_candidates": [],
+          "service_check": null
+        }
+      ]
+    },
+    {
+      "area": "云南·东川区",
+      "reference_anchor": "云南省昆明市东川区人民政府",
+      "reference_point_gcj02": "103.187135,26.082204",
+      "search_radius_m": 50000,
+      "amap_poi_total_count": 2,
+      "amap_poi_returned_count": 2,
+      "status": "NO_EXACT_12306_CODE_MATCH",
+      "pois": [
+        {
+          "amap_name": "东川站",
+          "normalized_name": "东川",
+          "distance_m": "1169",
+          "location_gcj02": "103.175543,26.083598",
+          "address": "古铜路2号",
+          "typecode": "150210",
+          "type": "交通设施服务;火车站;货运火车站",
+          "official_station_name": "",
+          "official_telecode": "",
+          "fuzzy_official_candidates": [],
+          "service_check": null
+        },
+        {
+          "amap_name": "响水站",
+          "normalized_name": "响水",
+          "distance_m": "33362",
+          "location_gcj02": "103.249657,25.787826",
+          "address": "",
+          "typecode": "150200",
+          "type": "交通设施服务;火车站;火车站",
+          "official_station_name": "",
+          "official_telecode": "",
+          "fuzzy_official_candidates": [
+            {
+              "name": "响水县",
+              "telecode": "XSU"
+            }
+          ],
+          "service_check": null
+        }
+      ]
+    },
+    {
+      "area": "云南·大姚县",
+      "reference_anchor": "云南省楚雄彝族自治州大姚县人民政府",
+      "reference_point_gcj02": "101.337428,25.729588",
+      "search_radius_m": 50000,
+      "amap_poi_total_count": 3,
+      "amap_poi_returned_count": 3,
+      "status": "NO_EXACT_12306_CODE_MATCH",
+      "pois": [
+        {
+          "amap_name": "新康站",
+          "normalized_name": "新康",
+          "distance_m": "43766",
+          "location_gcj02": "101.770675,25.777648",
+          "address": "",
+          "typecode": "150200",
+          "type": "交通设施服务;火车站;火车站",
+          "official_station_name": "",
+          "official_telecode": "",
+          "fuzzy_official_candidates": [],
+          "service_check": null
+        },
+        {
+          "amap_name": "姚安站",
+          "normalized_name": "姚安",
+          "distance_m": "48898",
+          "location_gcj02": "101.064534,25.365815",
+          "address": "弥兴镇小苴村",
+          "typecode": "150200",
+          "type": "交通设施服务;火车站;火车站",
+          "official_station_name": "",
+          "official_telecode": "",
+          "fuzzy_official_candidates": [],
+          "service_check": null
+        },
+        {
+          "amap_name": "大苴站",
+          "normalized_name": "大苴",
+          "distance_m": "49420",
+          "location_gcj02": "101.109259,25.336266",
+          "address": "",
+          "typecode": "150200",
+          "type": "交通设施服务;火车站;火车站",
+          "official_station_name": "",
+          "official_telecode": "",
+          "fuzzy_official_candidates": [],
+          "service_check": null
+        }
+      ]
+    },
+    {
+      "area": "云南·梁河县",
+      "reference_anchor": "云南省德宏傣族景颇族自治州梁河县人民政府",
+      "reference_point_gcj02": "98.297472,24.805924",
+      "search_radius_m": 50000,
+      "amap_poi_total_count": 2,
+      "amap_poi_returned_count": 2,
+      "status": "NO_EXACT_12306_CODE_MATCH",
+      "pois": [
+        {
+          "amap_name": "芒市站(建设中)",
+          "normalized_name": "芒市",
+          "distance_m": "46258",
+          "location_gcj02": "98.524890,24.445451",
+          "address": "",
+          "typecode": "150200",
+          "type": "交通设施服务;火车站;火车站",
+          "official_station_name": "",
+          "official_telecode": "",
+          "fuzzy_official_candidates": [],
+          "service_check": null
+        },
+        {
+          "amap_name": "龙陵站(建设中)",
+          "normalized_name": "龙陵",
+          "distance_m": "48817",
+          "location_gcj02": "98.680466,24.539119",
+          "address": "",
+          "typecode": "150200",
+          "type": "交通设施服务;火车站;火车站",
+          "official_station_name": "",
+          "official_telecode": "",
+          "fuzzy_official_candidates": [],
+          "service_check": null
+        }
+      ]
+    },
+    {
+      "area": "云南·武定县",
+      "reference_anchor": "云南省楚雄彝族自治州武定县人民政府",
+      "reference_point_gcj02": "102.404693,25.531823",
+      "search_radius_m": 50000,
+      "amap_poi_total_count": 4,
+      "amap_poi_returned_count": 4,
+      "status": "NO_EXACT_12306_CODE_MATCH",
+      "pois": [
+        {
+          "amap_name": "小路溪站",
+          "normalized_name": "小路溪",
+          "distance_m": "39053",
+          "location_gcj02": "102.168934,25.253053",
+          "address": "大路溪乡",
+          "typecode": "150200",
+          "type": "交通设施服务;火车站;火车站",
+          "official_station_name": "",
+          "official_telecode": "",
+          "fuzzy_official_candidates": [],
+          "service_check": null
+        },
+        {
+          "amap_name": "大德站",
+          "normalized_name": "大德",
+          "distance_m": "40251",
+          "location_gcj02": "102.207541,25.217164",
+          "address": "和平镇",
+          "typecode": "150210",
+          "type": "交通设施服务;火车站;货运火车站",
+          "official_station_name": "",
+          "official_telecode": "",
+          "fuzzy_official_candidates": [],
+          "service_check": null
+        },
+        {
+          "amap_name": "勤丰营站",
+          "normalized_name": "勤丰营",
+          "distance_m": "44250",
+          "location_gcj02": "102.302861,25.145118",
+          "address": "",
+          "typecode": "150210",
+          "type": "交通设施服务;火车站;货运火车站",
+          "official_station_name": "",
+          "official_telecode": "",
+          "fuzzy_official_candidates": [
+            {
+              "name": "永丰营",
+              "telecode": "YYM"
+            }
+          ],
+          "service_check": null
+        },
+        {
+          "amap_name": "泽润里站",
+          "normalized_name": "泽润里",
+          "distance_m": "49690",
+          "location_gcj02": "102.307541,25.094169",
+          "address": "羊街镇",
+          "typecode": "150200",
+          "type": "交通设施服务;火车站;火车站",
+          "official_station_name": "",
+          "official_telecode": "",
+          "fuzzy_official_candidates": [],
+          "service_check": null
+        }
+      ]
+    },
+    {
+      "area": "云南·瑞丽市",
+      "reference_anchor": "云南省德宏傣族景颇族自治州瑞丽市人民政府",
+      "reference_point_gcj02": "97.855423,24.018377",
+      "search_radius_m": 50000,
+      "amap_poi_total_count": 3,
+      "amap_poi_returned_count": 3,
+      "status": "NO_EXACT_12306_CODE_MATCH",
+      "pois": [
+        {
+          "amap_name": "瑞丽站(建设中)",
+          "normalized_name": "瑞丽",
+          "distance_m": "2058",
+          "location_gcj02": "97.875648,24.017480",
+          "address": "",
+          "typecode": "150200",
+          "type": "交通设施服务;火车站;火车站",
+          "official_station_name": "",
+          "official_telecode": "",
+          "fuzzy_official_candidates": [],
+          "service_check": null
+        },
+        {
+          "amap_name": "畹町站(建设中)",
+          "normalized_name": "畹町",
+          "distance_m": "18970",
+          "location_gcj02": "98.032104,24.073231",
+          "address": "",
+          "typecode": "150200",
+          "type": "交通设施服务;火车站;火车站",
+          "official_station_name": "",
+          "official_telecode": "",
+          "fuzzy_official_candidates": [],
+          "service_check": null
+        },
+        {
+          "amap_name": "遮放站(建设中)",
+          "normalized_name": "遮放",
+          "distance_m": "44750",
+          "location_gcj02": "98.238224,24.217216",
+          "address": "",
+          "typecode": "150200",
+          "type": "交通设施服务;火车站;火车站",
+          "official_station_name": "",
+          "official_telecode": "",
+          "fuzzy_official_candidates": [],
+          "service_check": null
+        }
+      ]
+    },
+    {
+      "area": "云南·红河县",
+      "reference_anchor": "云南省红河哈尼族彝族自治州红河县人民政府",
+      "reference_point_gcj02": "102.420975,23.369096",
+      "search_radius_m": 50000,
+      "amap_poi_total_count": 5,
+      "amap_poi_returned_count": 5,
+      "status": "NO_EXACT_12306_CODE_MATCH",
+      "pois": [
+        {
+          "amap_name": "仁寿村站",
+          "normalized_name": "仁寿村",
+          "distance_m": "38587",
+          "location_gcj02": "102.568027,23.688439",
+          "address": "仁寿村",
+          "typecode": "150200",
+          "type": "交通设施服务;火车站;火车站",
+          "official_station_name": "",
+          "official_telecode": "",
+          "fuzzy_official_candidates": [],
+          "service_check": null
+        },
+        {
+          "amap_name": "大龙井站",
+          "normalized_name": "大龙井",
+          "distance_m": "38871",
+          "location_gcj02": "102.609876,23.672299",
+          "address": "龙港段026乡",
+          "typecode": "150200",
+          "type": "交通设施服务;火车站;火车站",
+          "official_station_name": "",
+          "official_telecode": "",
+          "fuzzy_official_candidates": [
+            {
+              "name": "龙井",
+              "telecode": "LJL"
+            }
+          ],
+          "service_check": null
+        },
+        {
+          "amap_name": "坝心站",
+          "normalized_name": "坝心",
+          "distance_m": "39150",
+          "location_gcj02": "102.640294,23.657614",
+          "address": "",
+          "typecode": "150200",
+          "type": "交通设施服务;火车站;火车站",
+          "official_station_name": "",
+          "official_telecode": "",
+          "fuzzy_official_candidates": [],
+          "service_check": null
+        },
+        {
+          "amap_name": "吴家庄站",
+          "normalized_name": "吴家庄",
+          "distance_m": "39503",
+          "location_gcj02": "102.520804,23.711953",
+          "address": "",
+          "typecode": "150200",
+          "type": "交通设施服务;火车站;火车站",
+          "official_station_name": "",
+          "official_telecode": "",
+          "fuzzy_official_candidates": [
+            {
+              "name": "花家庄",
+              "telecode": "HJM"
+            },
+            {
+              "name": "秦家庄",
+              "telecode": "QZV"
+            },
+            {
+              "name": "石家庄",
+              "telecode": "SJP"
+            }
+          ],
+          "service_check": null
+        },
+        {
+          "amap_name": "团山车站",
+          "normalized_name": "团山车",
+          "distance_m": "45105",
+          "location_gcj02": "102.744007,23.645559",
+          "address": "",
+          "typecode": "150200",
+          "type": "交通设施服务;火车站;火车站",
+          "official_station_name": "",
+          "official_telecode": "",
+          "fuzzy_official_candidates": [],
+          "service_check": null
+        }
+      ]
+    },
+    {
+      "area": "云南·陇川县",
+      "reference_anchor": "云南省德宏傣族景颇族自治州陇川县人民政府",
+      "reference_point_gcj02": "97.793593,24.183833",
+      "search_radius_m": 50000,
+      "amap_poi_total_count": 3,
+      "amap_poi_returned_count": 3,
+      "status": "NO_EXACT_12306_CODE_MATCH",
+      "pois": [
+        {
+          "amap_name": "瑞丽站(建设中)",
+          "normalized_name": "瑞丽",
+          "distance_m": "20308",
+          "location_gcj02": "97.875648,24.017480",
+          "address": "",
+          "typecode": "150200",
+          "type": "交通设施服务;火车站;火车站",
+          "official_station_name": "",
+          "official_telecode": "",
+          "fuzzy_official_candidates": [],
+          "service_check": null
+        },
+        {
+          "amap_name": "畹町站(建设中)",
+          "normalized_name": "畹町",
+          "distance_m": "27179",
+          "location_gcj02": "98.032104,24.073231",
+          "address": "",
+          "typecode": "150200",
+          "type": "交通设施服务;火车站;火车站",
+          "official_station_name": "",
+          "official_telecode": "",
+          "fuzzy_official_candidates": [],
+          "service_check": null
+        },
+        {
+          "amap_name": "遮放站(建设中)",
+          "normalized_name": "遮放",
+          "distance_m": "45298",
+          "location_gcj02": "98.238224,24.217216",
+          "address": "",
+          "typecode": "150200",
+          "type": "交通设施服务;火车站;火车站",
+          "official_station_name": "",
+          "official_telecode": "",
+          "fuzzy_official_candidates": [],
+          "service_check": null
+        }
+      ]
+    },
+    {
+      "area": "四川·宁南县",
+      "reference_anchor": "四川省凉山彝族自治州宁南县人民政府",
+      "reference_point_gcj02": "102.750539,27.063692",
+      "search_radius_m": 50000,
+      "amap_poi_total_count": 2,
+      "amap_poi_returned_count": 2,
+      "status": "NO_EXACT_12306_CODE_MATCH",
+      "pois": [
+        {
+          "amap_name": "蒲坝站",
+          "normalized_name": "蒲坝",
+          "distance_m": "47571",
+          "location_gcj02": "102.306306,27.226033",
+          "address": "锦川乡蒲坝村",
+          "typecode": "150200",
+          "type": "交通设施服务;火车站;火车站",
+          "official_station_name": "",
+          "official_telecode": "",
+          "fuzzy_official_candidates": [],
+          "service_check": null
+        },
+        {
+          "amap_name": "乐跃站",
+          "normalized_name": "乐跃",
+          "distance_m": "49566",
+          "location_gcj02": "102.322719,27.294817",
+          "address": "德昌县乐跃乡",
+          "typecode": "150200",
+          "type": "交通设施服务;火车站;火车站",
+          "official_station_name": "",
+          "official_telecode": "",
+          "fuzzy_official_candidates": [],
+          "service_check": null
+        }
+      ]
+    }
+  ]
+}
