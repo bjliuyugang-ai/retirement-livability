@@ -1,0 +1,46 @@
+name: "Anju targeted 9-area HSR station-code audit"
+on:
+  push:
+    branches: [anju-production-pharmacy-20261125]
+    paths:
+      - '.github/workflows/anju-hsr-9-station-code-audit.yml'
+  workflow_dispatch:
+jobs:
+  audit-nine-unmatched:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    env:
+      AMAP_WEB_KEY: \${{ secrets.AMAP_WEB_SERVICE_KEY || secrets.AMAP_WEB_KEY || secrets.AMAP_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Run targeted 9-area AMap and official 12306 audit
+        shell: bash
+        run: |
+          set -eu
+          python -m py_compile anju/scripts/hsr_9_station_code_audit.py
+          python anju/scripts/hsr_9_station_code_audit.py
+      - name: Commit targeted evidence
+        if: success()
+        shell: bash
+        run: |
+          set -eu
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add anju/results/transport_hsr_v3/station_code_audit_9.csv anju/results/transport_hsr_v3/station_code_audit_9.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Audit nine unmatched HSR station POIs against official 12306'
+            git push origin HEAD:anju-production-pharmacy-20261125
+          fi
+      - name: Upload targeted evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: anju-hsr-nine-station-code-audit
+          path: |
+            anju/results/transport_hsr_v3/station_code_audit_9.csv
+            anju/results/transport_hsr_v3/station_code_audit_9.json
+          retention-days: 30
