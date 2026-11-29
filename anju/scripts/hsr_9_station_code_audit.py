@@ -15,6 +15,7 @@ import json
 import os
 import pathlib
 import re
+import ssl
 import time
 import urllib.error
 import urllib.parse
@@ -38,7 +39,7 @@ AREAS = [
 SERVICE_DATES = ("20261201", "20261205")
 AMAP_REQUESTS = 0
 RAIL_REQUESTS = 0
-AMAP_LIMIT = 12
+AMAP_LIMIT = 27
 RAIL_LIMIT = 60
 USER_AGENT = "Anju-Second-Stage-Research/1.0 (read-only targeted audit)"
 BOARD_CACHE = {}
@@ -48,6 +49,19 @@ def http_json(url, headers=None, timeout=25):
     with urllib.request.urlopen(req, timeout=timeout) as response:
         raw = response.read(2_000_000)
     return json.loads(raw.decode("utf-8", "replace"))
+
+def http_text(url, headers=None, timeout=25, attempts=3):
+    last_error = None
+    for attempt in range(attempts):
+        try:
+            req = urllib.request.Request(url, headers=headers or {})
+            with urllib.request.urlopen(req, timeout=timeout) as response:
+                return response.read(3_000_000).decode("utf-8", "replace")
+        except (urllib.error.URLError, TimeoutError, ssl.SSLError, OSError) as exc:
+            last_error = exc
+            if attempt + 1 < attempts:
+                time.sleep(1.5 * (attempt + 1))
+    raise RuntimeError("HTTP_TEXT_RETRIES_EXHAUSTED_" + type(last_error).__name__)
 
 def normalize_station_name(value):
     s = str(value or "").strip()
@@ -60,15 +74,15 @@ def normalize_station_name(value):
 
 def station_dictionary():
     url = "https://kyfw.12306.cn/otn/resources/js/framework/station_name.js"
-    req = urllib.request.Request(
+    raw = http_text(
         url,
         headers={
             "User-Agent": USER_AGENT,
             "Referer": "https://kyfw.12306.cn/otn/czxx/init/",
         },
+        timeout=25,
+        attempts=3,
     )
-    with urllib.request.urlopen(req, timeout=25) as response:
-        raw = response.read(3_000_000).decode("utf-8", "replace")
     if "=" not in raw:
         raise RuntimeError("12306_STATION_DICTIONARY_BAD_FORMAT")
     payload = raw.split("=", 1)[1].strip().rstrip(";").strip()
@@ -104,11 +118,23 @@ def amap_pois(location):
         "page_num": "1",
     }
     url = AMAP_BASE + "/v5/place/around?" + urllib.parse.urlencode(params)
-    AMAP_REQUESTS += 1
-    try:
-        data = http_json(url, headers={"User-Agent": USER_AGENT})
-    finally:
-        time.sleep(0.25)
+    data = None
+    last_error = None
+    for attempt in range(3):
+        if AMAP_REQUESTS >= AMAP_LIMIT:
+            raise RuntimeError("AMAP_REQUEST_CAP")
+        AMAP_REQUESTS += 1
+        try:
+            data = http_json(url, headers={"User-Agent": USER_AGENT}, timeout=25)
+            break
+        except (urllib.error.URLError, TimeoutError, ssl.SSLError, OSError) as exc:
+            last_error = exc
+            if attempt + 1 < 3:
+                time.sleep(2.0 * (attempt + 1))
+        finally:
+            time.sleep(0.25)
+    if data is None:
+        raise RuntimeError("AMAP_NETWORK_RETRIES_EXHAUSTED_" + type(last_error).__name__)
     if not isinstance(data, dict) or str(data.get("status")) != "1":
         raise RuntimeError("AMAP_POI_ERROR_" + str((data or {}).get("infocode", "BAD_RESPONSE")))
     pois = data.get("pois") or []
@@ -211,7 +237,12 @@ def main():
             "pois": [],
         }
         output_rows.append(row)
-        total, pois = amap_pois(row["reference_point_gcj02"])
+        try:
+            total, pois = amap_pois(row["reference_point_gcj02"])
+        except Exception as exc:
+            row["status"] = "AMAP_QUERY_ERROR_" + type(exc).__name__
+            row["error"] = str(exc)[:180]
+            continue
         row["amap_poi_total_count"] = total
         row["amap_poi_returned_count"] = len(pois)
         for poi in pois:
