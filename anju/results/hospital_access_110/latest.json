@@ -1,10 +1,10 @@
 {
   "schema": "anju_hospital_access_110_v1",
-  "generated_utc": "2026-11-30T23:57:08.634284+00:00",
+  "generated_utc": "2026-11-30T23:59:24.819911+00:00",
   "source_input": "anju/inputs/hospital_candidates_35_110.json",
   "hospital_master_total": 35,
   "hospital_geocode_status_counts": {
-    "AMAP_PROVIDER_ERROR_10001": 35
+    "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY": 35
   },
   "hospital_geocoded_ok": 0,
   "areas_total": 110,
@@ -12,7 +12,7 @@
   "areas_without_candidates": 2,
   "amap_requests": 1,
   "amap_request_cap": 300,
-  "halt_reason": "AMAP_PROVIDER_ERROR_10001",
+  "halt_reason": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
   "status_counts": {
     "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP": 108,
     "NO_CANDIDATE_UNKNOWN": 2
@@ -35,7 +35,7 @@
       "grade_url": "https://ynswsjkw.yn.gov.cn/html/2026/gongshigonggao_0630/4025138.html",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "UNKNOWN"
     },
     {
@@ -46,7 +46,7 @@
       "grade_url": "https://ynswsjkw.yn.gov.cn/html/2020/gongzuodongtai_0307/7318.html",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -57,7 +57,7 @@
       "grade_url": "https://www.cxs.gov.cn/info/9125/850039.htm",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -68,7 +68,7 @@
       "grade_url": "https://csp.ncmi.cn/UsersInfo/UserUnit/UserUnitDetailWeb?uid=00985",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -79,7 +79,7 @@
       "grade_url": "https://ynswsjkw.yn.gov.cn/html/2026/gongzuodongtai_0904/4025472.html",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -90,7 +90,7 @@
       "grade_url": "https://baoshan.gov.cn/info/4953/1532374.htm",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -101,7 +101,7 @@
       "grade_url": "https://ynswsjkw.yn.gov.cn/html/2026/gongzuodongtai_0904/4025472.html",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -112,7 +112,7 @@
       "grade_url": "https://ynswsjkw.yn.gov.cn/html/2026/gongzuodongtai_0904/4025472.html",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -123,7 +123,7 @@
       "grade_url": "https://www.hhmz.gov.cn/virtual_attach_file.vsb?afc=Tn7ltPnRCZnNrVUjmvaUzM2U4fVnlnwVMR6knNlbnmvYLRl0gihFp2hmCIa0MkybLkh7USyYUmv4n7VRM4V2U87snllbMmGPolUDM4N4L4TFUN-bU4f7LRQFLzA2LzlJv2ntuDlhgjfNQmOeEQt7bgJDL_3ytJIJtJ_kJ_ILJ3_IT3qvJJq_AoIUm_IMTSbaQ2CeoDiEvsWx_tC0qIbtpYyYLzLPg4-bMzUZLSbw62X8c",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -134,7 +134,7 @@
       "grade_url": "https://www.hhgj.gov.cn/info/11911/543881.htm",
       "old_emergency": "胸痛、卒中、创伤等五大中心",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -145,7 +145,7 @@
       "grade_url": "https://ynswsjkw.yn.gov.cn/html/2026/gongzuodongtai_0904/4025472.html",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -156,7 +156,7 @@
       "grade_url": "https://www.yuxi.gov.cn/yxs/ywdtsy/20250818/1617739.html",
       "old_emergency": "承担市级急危重症救治",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -167,7 +167,7 @@
       "grade_url": "https://lincang.gov.cn/zfxxgk_lcs_czj/artview/959/333458.html",
       "old_emergency": "市急救中心；多个院区",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -178,7 +178,7 @@
       "grade_url": "https://ynswsjkw.yn.gov.cn/html/2026/gongzuodongtai_0904/4025472.html",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -189,7 +189,7 @@
       "grade_url": "https://csp.bibd.org.cn/WebManage/StrokeRecognition/CzdtUUDetailWeb?type=&uid=03029",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -200,7 +200,7 @@
       "grade_url": "https://www.wsnews.com.cn/2026/09-16/Zr5WMQlk.html",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -211,7 +211,7 @@
       "grade_url": "https://www.dh.gov.cn/czj/Web/_F0_0_6FGIBT8U110E2DF430A0469FA1.htm",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -222,7 +222,7 @@
       "grade_url": "https://yn.wsrczp.com/common/job/getJobByJobId.action?jobId=aIfD56xCzKu0IRY5AcrbOuEU3lDJZLhK48idlM0SnIErRu0fhqNUgw%3D%3D",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -233,7 +233,7 @@
       "grade_url": "https://www.qj.gov.cn/html/2025/czxx_0923/274382.html",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -244,7 +244,7 @@
       "grade_url": "https://www.cpch1965.cn/",
       "old_emergency": "华山院区24小时急诊0812-2238148；花城院区24小时急诊0812-2251120",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -255,7 +255,7 @@
       "grade_url": "https://pgjtzyy.umcare.cn/yygk/yyjj/",
       "old_emergency": "国家胸痛中心（标准版）",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -266,7 +266,7 @@
       "grade_url": "https://s.dayi.org.cn/mip/s/hospital/1155599.html",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -277,7 +277,7 @@
       "grade_url": "https://kyxy.pzhu.edu.cn/info/1621/11825.htm",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -288,7 +288,7 @@
       "grade_url": "https://www.xinhui.gov.cn/gzjg/qzfgzbm/jmsxhqwsjkj/gzdt/content/post_3331040.html",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -299,7 +299,7 @@
       "grade_url": "https://www.shantou.gov.cn/cnst/zwgk/jcxxgk/rsxx/zkly/content/post_2450477.html",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -310,7 +310,7 @@
       "grade_url": "https://wjw.fujian.gov.cn/xxgk/zfxxgkzl/zfxxgkml/wszh/yzgl/202501/t20250106_6605206.htm",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -321,7 +321,7 @@
       "grade_url": "https://wjw.fujian.gov.cn/xxgk/fgwj/zxwj/202507/t20250703_6961418.htm",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -332,7 +332,7 @@
       "grade_url": "https://wjw.fujian.gov.cn/xxgk/fgwj/zxwj/202507/t20250703_6961418.htm",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -343,7 +343,7 @@
       "grade_url": "https://wjw.fj.gov.cn/xxgk/zfxxgkzl/zfxxgkml/wszh/yzgl/202510/t20251023_7024748.htm",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -354,7 +354,7 @@
       "grade_url": "https://wjw.fujian.gov.cn/xxgk/zfxxgkzl/zfxxgkml/wszh/yzgl/202611/t20261102_7243687.htm",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -365,7 +365,7 @@
       "grade_url": "https://wzhosp.cn/about/1233.html",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -376,7 +376,7 @@
       "grade_url": "https://paper.wlxww.com/html/2026-04/17/content_3070567.htm?div=1",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -387,7 +387,7 @@
       "grade_url": "https://csp.ncmi.cn/UsersInfo/UserUnit/UserUnitDetailWeb?uid=00871",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -398,7 +398,7 @@
       "grade_url": "https://ws.sanya.gov.cn/wjwsite/xsdw/202111/0d50d897ef63498d8472652ffd1dd74c.shtml",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     },
     {
@@ -409,7 +409,7 @@
       "grade_url": "https://ws.sanya.gov.cn/wjwsite/xsdw/202111/343a54d12a8f4f158991eed329ffbc14.shtml",
       "old_emergency": "急诊及疑难危重症",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
       "geocode_quality": "NOT_ATTEMPTED"
     }
   ],
@@ -424,11 +424,11 @@
       "candidate_routes": [
         {
           "hospital_id": "HN01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "HN02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -449,11 +449,11 @@
       "candidate_routes": [
         {
           "hospital_id": "D01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "D02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -474,11 +474,11 @@
       "candidate_routes": [
         {
           "hospital_id": "D01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "D02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -499,11 +499,11 @@
       "candidate_routes": [
         {
           "hospital_id": "D01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "D02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -524,11 +524,11 @@
       "candidate_routes": [
         {
           "hospital_id": "B03",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "B01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -549,11 +549,11 @@
       "candidate_routes": [
         {
           "hospital_id": "H01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "H02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -574,7 +574,7 @@
       "candidate_routes": [
         {
           "hospital_id": "C01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -595,11 +595,11 @@
       "candidate_routes": [
         {
           "hospital_id": "B01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "R01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -620,11 +620,11 @@
       "candidate_routes": [
         {
           "hospital_id": "D01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "D02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -645,11 +645,11 @@
       "candidate_routes": [
         {
           "hospital_id": "D01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "D02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -670,7 +670,7 @@
       "candidate_routes": [
         {
           "hospital_id": "C01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -691,7 +691,7 @@
       "candidate_routes": [
         {
           "hospital_id": "C01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -712,7 +712,7 @@
       "candidate_routes": [
         {
           "hospital_id": "C01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -733,7 +733,7 @@
       "candidate_routes": [
         {
           "hospital_id": "P01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -754,7 +754,7 @@
       "candidate_routes": [
         {
           "hospital_id": "C01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -775,11 +775,11 @@
       "candidate_routes": [
         {
           "hospital_id": "S03",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "S04",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -800,11 +800,11 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "K02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -825,11 +825,11 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "C01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -850,11 +850,11 @@
       "candidate_routes": [
         {
           "hospital_id": "D01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "D02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -875,7 +875,7 @@
       "candidate_routes": [
         {
           "hospital_id": "C01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -896,7 +896,7 @@
       "candidate_routes": [
         {
           "hospital_id": "P01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -917,7 +917,7 @@
       "candidate_routes": [
         {
           "hospital_id": "P01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -938,7 +938,7 @@
       "candidate_routes": [
         {
           "hospital_id": "P01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -959,11 +959,11 @@
       "candidate_routes": [
         {
           "hospital_id": "H01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "H02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -984,7 +984,7 @@
       "candidate_routes": [
         {
           "hospital_id": "R01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1005,11 +1005,11 @@
       "candidate_routes": [
         {
           "hospital_id": "B01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "B02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1030,11 +1030,11 @@
       "candidate_routes": [
         {
           "hospital_id": "S03",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "S04",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1055,7 +1055,7 @@
       "candidate_routes": [
         {
           "hospital_id": "Y01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1076,11 +1076,11 @@
       "candidate_routes": [
         {
           "hospital_id": "S01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "C01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1101,7 +1101,7 @@
       "candidate_routes": [
         {
           "hospital_id": "Y01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1122,11 +1122,11 @@
       "candidate_routes": [
         {
           "hospital_id": "S01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "S02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1147,11 +1147,11 @@
       "candidate_routes": [
         {
           "hospital_id": "H01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "H02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1172,7 +1172,7 @@
       "candidate_routes": [
         {
           "hospital_id": "W01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1193,11 +1193,11 @@
       "candidate_routes": [
         {
           "hospital_id": "L01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "L02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1218,11 +1218,11 @@
       "candidate_routes": [
         {
           "hospital_id": "D01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "D02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1243,11 +1243,11 @@
       "candidate_routes": [
         {
           "hospital_id": "C01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1268,7 +1268,7 @@
       "candidate_routes": [
         {
           "hospital_id": "P01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1305,11 +1305,11 @@
       "candidate_routes": [
         {
           "hospital_id": "S03",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "S04",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1330,11 +1330,11 @@
       "candidate_routes": [
         {
           "hospital_id": "L02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "L01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1355,7 +1355,7 @@
       "candidate_routes": [
         {
           "hospital_id": "P01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1376,11 +1376,11 @@
       "candidate_routes": [
         {
           "hospital_id": "S03",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "S04",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1401,7 +1401,7 @@
       "candidate_routes": [
         {
           "hospital_id": "Y01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1422,11 +1422,11 @@
       "candidate_routes": [
         {
           "hospital_id": "S01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "B01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1447,11 +1447,11 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "K02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1472,7 +1472,7 @@
       "candidate_routes": [
         {
           "hospital_id": "Q01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1493,7 +1493,7 @@
       "candidate_routes": [
         {
           "hospital_id": "Q01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1514,11 +1514,11 @@
       "candidate_routes": [
         {
           "hospital_id": "D02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "D01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1539,11 +1539,11 @@
       "candidate_routes": [
         {
           "hospital_id": "H01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "H02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1564,7 +1564,7 @@
       "candidate_routes": [
         {
           "hospital_id": "X01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1585,7 +1585,7 @@
       "candidate_routes": [
         {
           "hospital_id": "W01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1606,7 +1606,7 @@
       "candidate_routes": [
         {
           "hospital_id": "P01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1627,7 +1627,7 @@
       "candidate_routes": [
         {
           "hospital_id": "R01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1648,7 +1648,7 @@
       "candidate_routes": [
         {
           "hospital_id": "Y01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1669,11 +1669,11 @@
       "candidate_routes": [
         {
           "hospital_id": "B01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "B02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1694,11 +1694,11 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "K02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1719,7 +1719,7 @@
       "candidate_routes": [
         {
           "hospital_id": "X01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1740,11 +1740,11 @@
       "candidate_routes": [
         {
           "hospital_id": "H01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "H02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1765,11 +1765,11 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "K02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1790,11 +1790,11 @@
       "candidate_routes": [
         {
           "hospital_id": "B01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "R01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1815,7 +1815,7 @@
       "candidate_routes": [
         {
           "hospital_id": "P01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1836,11 +1836,11 @@
       "candidate_routes": [
         {
           "hospital_id": "B01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "B02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1861,11 +1861,11 @@
       "candidate_routes": [
         {
           "hospital_id": "S03",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "S04",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1886,11 +1886,11 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "K02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1911,11 +1911,11 @@
       "candidate_routes": [
         {
           "hospital_id": "D01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "D02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1936,11 +1936,11 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "Y01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1961,7 +1961,7 @@
       "candidate_routes": [
         {
           "hospital_id": "R01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -1982,11 +1982,11 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "K02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2007,11 +2007,11 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "K02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2032,7 +2032,7 @@
       "candidate_routes": [
         {
           "hospital_id": "P01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2053,11 +2053,11 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "K02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2078,7 +2078,7 @@
       "candidate_routes": [
         {
           "hospital_id": "Y01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2099,11 +2099,11 @@
       "candidate_routes": [
         {
           "hospital_id": "H03",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "H01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2124,7 +2124,7 @@
       "candidate_routes": [
         {
           "hospital_id": "P01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2145,11 +2145,11 @@
       "candidate_routes": [
         {
           "hospital_id": "L01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "L02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2170,7 +2170,7 @@
       "candidate_routes": [
         {
           "hospital_id": "Y01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2191,11 +2191,11 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "K02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2216,7 +2216,7 @@
       "candidate_routes": [
         {
           "hospital_id": "W01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2237,7 +2237,7 @@
       "candidate_routes": [
         {
           "hospital_id": "Q01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2258,7 +2258,7 @@
       "candidate_routes": [
         {
           "hospital_id": "FJ01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2279,11 +2279,11 @@
       "candidate_routes": [
         {
           "hospital_id": "L01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "L02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2304,11 +2304,11 @@
       "candidate_routes": [
         {
           "hospital_id": "L01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "L02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2329,11 +2329,11 @@
       "candidate_routes": [
         {
           "hospital_id": "L02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "L01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2354,7 +2354,7 @@
       "candidate_routes": [
         {
           "hospital_id": "Y01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2375,11 +2375,11 @@
       "candidate_routes": [
         {
           "hospital_id": "L01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "L02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2400,11 +2400,11 @@
       "candidate_routes": [
         {
           "hospital_id": "H01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "H02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2425,7 +2425,7 @@
       "candidate_routes": [
         {
           "hospital_id": "R01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2446,7 +2446,7 @@
       "candidate_routes": [
         {
           "hospital_id": "W01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2467,7 +2467,7 @@
       "candidate_routes": [
         {
           "hospital_id": "R01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2504,11 +2504,11 @@
       "candidate_routes": [
         {
           "hospital_id": "L01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "L02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2529,11 +2529,11 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "K02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2554,11 +2554,11 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "K02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2579,11 +2579,11 @@
       "candidate_routes": [
         {
           "hospital_id": "H02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "H01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2604,11 +2604,11 @@
       "candidate_routes": [
         {
           "hospital_id": "S01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "C01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2629,11 +2629,11 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "K02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2654,11 +2654,11 @@
       "candidate_routes": [
         {
           "hospital_id": "S01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "S02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2679,11 +2679,11 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "K02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2704,11 +2704,11 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "K02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2729,11 +2729,11 @@
       "candidate_routes": [
         {
           "hospital_id": "H03",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "H01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2754,11 +2754,11 @@
       "candidate_routes": [
         {
           "hospital_id": "H03",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "H01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2779,11 +2779,11 @@
       "candidate_routes": [
         {
           "hospital_id": "S01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "S02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2804,7 +2804,7 @@
       "candidate_routes": [
         {
           "hospital_id": "Q01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2825,7 +2825,7 @@
       "candidate_routes": [
         {
           "hospital_id": "GD01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2846,7 +2846,7 @@
       "candidate_routes": [
         {
           "hospital_id": "GD02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2867,7 +2867,7 @@
       "candidate_routes": [
         {
           "hospital_id": "FJ01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2888,7 +2888,7 @@
       "candidate_routes": [
         {
           "hospital_id": "ZJ01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2909,7 +2909,7 @@
       "candidate_routes": [
         {
           "hospital_id": "ZJ02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2930,11 +2930,11 @@
       "candidate_routes": [
         {
           "hospital_id": "ZJ02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "ZJ03",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
@@ -2955,11 +2955,11 @@
       "candidate_routes": [
         {
           "hospital_id": "FJ02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         },
         {
           "hospital_id": "FJ04",
-          "route_status": "AMAP_PROVIDER_ERROR_10001"
+          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
         }
       ],
       "route_success_count": 0,
