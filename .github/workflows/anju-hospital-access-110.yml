@@ -1,0 +1,57 @@
+name: Anju hospital access 110-area production
+
+on:
+  push:
+    branches:
+      - anju-production-pharmacy-20261125
+    paths:
+      - "anju/inputs/hospital_candidates_35_110.json"
+      - "anju/scripts/hospital_access_110.py"
+      - ".github/workflows/anju-hospital-access-110.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  hospital-access:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Compile and run one-pass hospital routing
+        env:
+          AMAP_WEB_KEY: \${{ secrets.AMAP_WEB_KEY }}
+          ANJU_MAX_REQUESTS: "300"
+        run: |
+          set -eu
+          python -m py_compile anju/scripts/hospital_access_110.py
+          python anju/scripts/hospital_access_110.py
+
+      - name: Persist aggregate evidence
+        run: |
+          set -eu
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add anju/results/hospital_access_110/hospital_master.json anju/results/hospital_access_110/latest.json anju/results/hospital_access_110/latest.csv
+          if ! git diff --cached --quiet; then
+            git commit -m 'Persist 110-area hospital access route evidence'
+            git push origin HEAD:anju-production-pharmacy-20261125
+          fi
+
+      - name: Upload sanitized evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: anju-hospital-access-110-evidence
+          path: |
+            anju/results/hospital_access_110/hospital_master.json
+            anju/results/hospital_access_110/latest.json
+            anju/results/hospital_access_110/latest.csv
+          retention-days: 30
