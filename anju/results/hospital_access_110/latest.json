@@ -1,0 +1,2974 @@
+{
+  "schema": "anju_hospital_access_110_v1",
+  "generated_utc": "2026-11-30T23:57:08.634284+00:00",
+  "source_input": "anju/inputs/hospital_candidates_35_110.json",
+  "hospital_master_total": 35,
+  "hospital_geocode_status_counts": {
+    "AMAP_PROVIDER_ERROR_10001": 35
+  },
+  "hospital_geocoded_ok": 0,
+  "areas_total": 110,
+  "areas_with_candidates": 108,
+  "areas_without_candidates": 2,
+  "amap_requests": 1,
+  "amap_request_cap": 300,
+  "halt_reason": "AMAP_PROVIDER_ERROR_10001",
+  "status_counts": {
+    "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP": 108,
+    "NO_CANDIDATE_UNKNOWN": 2
+  },
+  "route_selection_rule": "Among the existing one or two candidate hospitals for each area, select the shortest successful AMap driving duration; do not infer the nearest hospital nationally.",
+  "limitations": [
+    "Origin is an existing county/district government reference point, not a verified residential location.",
+    "Only the one or two pre-existing candidate hospitals per area are routed; the result is not a nationwide exhaustive nearest-hospital search.",
+    "Hospital POI or known address may not be the exact emergency entrance; multi-campus and ambiguous POI results remain flagged.",
+    "Driving time is ordinary AMap driving route time, not ambulance response time or guaranteed emergency travel time.",
+    "No 24-hour emergency, chest-pain, stroke or other clinical capability is inferred from a route result.",
+    "No formal medical grade or V12.4 score is changed by this production run."
+  ],
+  "hospital_master": [
+    {
+      "id": "K01",
+      "n": "云南省第一人民医院",
+      "city": "昆明市",
+      "addr": "昆明市金碧路157号",
+      "grade_url": "https://ynswsjkw.yn.gov.cn/html/2026/gongshigonggao_0630/4025138.html",
+      "old_emergency": "未逐院核实，不代表没有急诊",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "UNKNOWN"
+    },
+    {
+      "id": "K02",
+      "n": "昆明医科大学第一附属医院",
+      "city": "昆明市",
+      "addr": "昆明市西昌路295号",
+      "grade_url": "https://ynswsjkw.yn.gov.cn/html/2020/gongzuodongtai_0307/7318.html",
+      "old_emergency": "未逐院核实，不代表没有急诊",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "C01",
+      "n": "楚雄州人民医院",
+      "city": "楚雄市",
+      "addr": "楚雄市鹿城街道南路318号（老院）；楚雄市荷花村（新院）",
+      "grade_url": "https://www.cxs.gov.cn/info/9125/850039.htm",
+      "old_emergency": "未逐院核实，不代表没有急诊",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "D01",
+      "n": "大理白族自治州人民医院",
+      "city": "大理市",
+      "addr": "",
+      "grade_url": "https://csp.ncmi.cn/UsersInfo/UserUnit/UserUnitDetailWeb?uid=00985",
+      "old_emergency": "未逐院核实，不代表没有急诊",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "D02",
+      "n": "大理州第三人民医院（祥云县人民医院）",
+      "city": "祥云县",
+      "addr": "",
+      "grade_url": "https://ynswsjkw.yn.gov.cn/html/2026/gongzuodongtai_0904/4025472.html",
+      "old_emergency": "未逐院核实，不代表没有急诊",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "B01",
+      "n": "保山市人民医院",
+      "city": "隆阳区",
+      "addr": "",
+      "grade_url": "https://baoshan.gov.cn/info/4953/1532374.htm",
+      "old_emergency": "未逐院核实，不代表没有急诊",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "B02",
+      "n": "保山市第二人民医院",
+      "city": "隆阳区",
+      "addr": "",
+      "grade_url": "https://ynswsjkw.yn.gov.cn/html/2026/gongzuodongtai_0904/4025472.html",
+      "old_emergency": "未逐院核实，不代表没有急诊",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "B03",
+      "n": "腾冲市人民医院",
+      "city": "腾冲市",
+      "addr": "腾冲市腾越镇天成社区明和小区139号",
+      "grade_url": "https://ynswsjkw.yn.gov.cn/html/2026/gongzuodongtai_0904/4025472.html",
+      "old_emergency": "未逐院核实，不代表没有急诊",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "H01",
+      "n": "红河州第一人民医院（滇南中心医院）",
+      "city": "个旧市",
+      "addr": "个旧市大屯街道锡缘路1号",
+      "grade_url": "https://www.hhmz.gov.cn/virtual_attach_file.vsb?afc=Tn7ltPnRCZnNrVUjmvaUzM2U4fVnlnwVMR6knNlbnmvYLRl0gihFp2hmCIa0MkybLkh7USyYUmv4n7VRM4V2U87snllbMmGPolUDM4N4L4TFUN-bU4f7LRQFLzA2LzlJv2ntuDlhgjfNQmOeEQt7bgJDL_3ytJIJtJ_kJ_ILJ3_IT3qvJJq_AoIUm_IMTSbaQ2CeoDiEvsWx_tC0qIbtpYyYLzLPg4-bMzUZLSbw62X8c",
+      "old_emergency": "未逐院核实，不代表没有急诊",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "H02",
+      "n": "个旧市人民医院",
+      "city": "个旧市",
+      "addr": "个旧市金湖南岸（具体入口待核）",
+      "grade_url": "https://www.hhgj.gov.cn/info/11911/543881.htm",
+      "old_emergency": "胸痛、卒中、创伤等五大中心",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "H03",
+      "n": "开远市人民医院",
+      "city": "开远市",
+      "addr": "",
+      "grade_url": "https://ynswsjkw.yn.gov.cn/html/2026/gongzuodongtai_0904/4025472.html",
+      "old_emergency": "未逐院核实，不代表没有急诊",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "Y01",
+      "n": "玉溪市人民医院",
+      "city": "红塔区",
+      "addr": "玉溪市聂耳路21号",
+      "grade_url": "https://www.yuxi.gov.cn/yxs/ywdtsy/20250818/1617739.html",
+      "old_emergency": "承担市级急危重症救治",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "L01",
+      "n": "临沧市人民医院",
+      "city": "临翔区",
+      "addr": "",
+      "grade_url": "https://lincang.gov.cn/zfxxgk_lcs_czj/artview/959/333458.html",
+      "old_emergency": "市急救中心；多个院区",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "L02",
+      "n": "云县人民医院",
+      "city": "云县",
+      "addr": "",
+      "grade_url": "https://ynswsjkw.yn.gov.cn/html/2026/gongzuodongtai_0904/4025472.html",
+      "old_emergency": "未逐院核实，不代表没有急诊",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "P01",
+      "n": "普洱市人民医院",
+      "city": "思茅区",
+      "addr": "思茅区振兴大道44号",
+      "grade_url": "https://csp.bibd.org.cn/WebManage/StrokeRecognition/CzdtUUDetailWeb?type=&uid=03029",
+      "old_emergency": "未逐院核实，不代表没有急诊",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "W01",
+      "n": "文山州人民医院",
+      "city": "文山市",
+      "addr": "文山市总院/开化院区/东山院区（各院区门牌待核）",
+      "grade_url": "https://www.wsnews.com.cn/2026/09-16/Zr5WMQlk.html",
+      "old_emergency": "未逐院核实，不代表没有急诊",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "R01",
+      "n": "德宏州人民医院",
+      "city": "芒市",
+      "addr": "芒市勇罕街13号（老院参考）；西院区开诊状态待核",
+      "grade_url": "https://www.dh.gov.cn/czj/Web/_F0_0_6FGIBT8U110E2DF430A0469FA1.htm",
+      "old_emergency": "未逐院核实，不代表没有急诊",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "X01",
+      "n": "西双版纳州人民医院",
+      "city": "景洪市",
+      "addr": "景洪市嘎兰南路4号",
+      "grade_url": "https://yn.wsrczp.com/common/job/getJobByJobId.action?jobId=aIfD56xCzKu0IRY5AcrbOuEU3lDJZLhK48idlM0SnIErRu0fhqNUgw%3D%3D",
+      "old_emergency": "未逐院核实，不代表没有急诊",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "Q01",
+      "n": "曲靖市第一人民医院",
+      "city": "麒麟区",
+      "addr": "曲靖市麒麟区（主院地址待核）",
+      "grade_url": "https://www.qj.gov.cn/html/2025/czxx_0923/274382.html",
+      "old_emergency": "未逐院核实，不代表没有急诊",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "S01",
+      "n": "攀枝花市中心医院",
+      "city": "攀枝花市",
+      "addr": "华山院区：东区益康街34号；花城院区：仁和区白兰花街59号",
+      "grade_url": "https://www.cpch1965.cn/",
+      "old_emergency": "华山院区24小时急诊0812-2238148；花城院区24小时急诊0812-2251120",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "S02",
+      "n": "攀钢集团总医院",
+      "city": "攀枝花市",
+      "addr": "长寿路院区：东区木棉路284号；密地院区：东区隆庆路279号",
+      "grade_url": "https://pgjtzyy.umcare.cn/yygk/yyjj/",
+      "old_emergency": "国家胸痛中心（标准版）",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "S03",
+      "n": "西昌市人民医院",
+      "city": "西昌市",
+      "addr": "西昌市顺河路169号",
+      "grade_url": "https://s.dayi.org.cn/mip/s/hospital/1155599.html",
+      "old_emergency": "未逐院核实，不代表没有急诊",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "S04",
+      "n": "凉山州第一人民医院",
+      "city": "西昌市",
+      "addr": "西昌市顺城街院本部；长安/马道院区（功能待核）",
+      "grade_url": "https://kyxy.pzhu.edu.cn/info/1621/11825.htm",
+      "old_emergency": "未逐院核实，不代表没有急诊",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "GD01",
+      "n": "中山六院粤西医院（信宜市人民医院）",
+      "city": "信宜市",
+      "addr": "",
+      "grade_url": "https://www.xinhui.gov.cn/gzjg/qzfgzbm/jmsxhqwsjkj/gzdt/content/post_3331040.html",
+      "old_emergency": "未逐院核实，不代表没有急诊",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "GD02",
+      "n": "汕头市中心医院",
+      "city": "汕头市",
+      "addr": "汕头市金平区外马路114号（医院地址另见专业医疗平台）",
+      "grade_url": "https://www.shantou.gov.cn/cnst/zwgk/jcxxgk/rsxx/zkly/content/post_2450477.html",
+      "old_emergency": "未逐院核实，不代表没有急诊",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "FJ01",
+      "n": "泉州市第一医院",
+      "city": "泉州市",
+      "addr": "",
+      "grade_url": "https://wjw.fujian.gov.cn/xxgk/zfxxgkzl/zfxxgkml/wszh/yzgl/202501/t20250106_6605206.htm",
+      "old_emergency": "未逐院核实，不代表没有急诊",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "FJ02",
+      "n": "厦门大学附属第一医院",
+      "city": "厦门市",
+      "addr": "",
+      "grade_url": "https://wjw.fujian.gov.cn/xxgk/fgwj/zxwj/202507/t20250703_6961418.htm",
+      "old_emergency": "未逐院核实，不代表没有急诊",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "FJ03",
+      "n": "厦门大学附属中山医院",
+      "city": "厦门市",
+      "addr": "",
+      "grade_url": "https://wjw.fujian.gov.cn/xxgk/fgwj/zxwj/202507/t20250703_6961418.htm",
+      "old_emergency": "未逐院核实，不代表没有急诊",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "FJ04",
+      "n": "厦门市第五医院",
+      "city": "厦门市",
+      "addr": "",
+      "grade_url": "https://wjw.fj.gov.cn/xxgk/zfxxgkzl/zfxxgkml/wszh/yzgl/202510/t20251023_7024748.htm",
+      "old_emergency": "未逐院核实，不代表没有急诊",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "FJ05",
+      "n": "厦门弘爱医院",
+      "city": "厦门市",
+      "addr": "",
+      "grade_url": "https://wjw.fujian.gov.cn/xxgk/zfxxgkzl/zfxxgkml/wszh/yzgl/202611/t20261102_7243687.htm",
+      "old_emergency": "未逐院核实，不代表没有急诊",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "ZJ01",
+      "n": "温州市中心医院",
+      "city": "温州市",
+      "addr": "温州市鹿城区百里东路252号（百里坊院区）",
+      "grade_url": "https://wzhosp.cn/about/1233.html",
+      "old_emergency": "未逐院核实，不代表没有急诊",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "ZJ02",
+      "n": "温岭市第一人民医院",
+      "city": "温岭市",
+      "addr": "温岭市城西街道川安南路333号",
+      "grade_url": "https://paper.wlxww.com/html/2026-04/17/content_3070567.htm?div=1",
+      "old_emergency": "未逐院核实，不代表没有急诊",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "ZJ03",
+      "n": "浙江省台州医院",
+      "city": "台州市临海市",
+      "addr": "台州市临海市西门街150号",
+      "grade_url": "https://csp.ncmi.cn/UsersInfo/UserUnit/UserUnitDetailWeb?uid=00871",
+      "old_emergency": "未逐院核实，不代表没有急诊",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "HN01",
+      "n": "三亚市人民医院",
+      "city": "三亚市",
+      "addr": "",
+      "grade_url": "https://ws.sanya.gov.cn/wjwsite/xsdw/202111/0d50d897ef63498d8472652ffd1dd74c.shtml",
+      "old_emergency": "未逐院核实，不代表没有急诊",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "HN02",
+      "n": "三亚中心医院（海南省第三人民医院）",
+      "city": "三亚市",
+      "addr": "三亚市天涯区解放路1154号",
+      "grade_url": "https://ws.sanya.gov.cn/wjwsite/xsdw/202111/343a54d12a8f4f158991eed329ffbc14.shtml",
+      "old_emergency": "急诊及疑难危重症",
+      "location_gcj02": "",
+      "geocode_status": "AMAP_PROVIDER_ERROR_10001",
+      "geocode_quality": "NOT_ATTEMPTED"
+    }
+  ],
+  "rows": [
+    {
+      "area": "海南·五指山市",
+      "phase_grade": "A",
+      "reference_description": "五指山市通什城区/国家气象站参考",
+      "reference_point_gcj02": "109.516784,18.774827",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "HN01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "HN02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·云龙县",
+      "phase_grade": "A",
+      "reference_description": "云龙诺邓镇县城",
+      "reference_point_gcj02": "99.370216,25.885278",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "D01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "D02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·漾濞县",
+      "phase_grade": "A",
+      "reference_description": "漾濞苍山西镇城区（县气象站代理）",
+      "reference_point_gcj02": "99.956554,25.669714",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "D01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "D02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·大理市",
+      "phase_grade": "A",
+      "reference_description": "大理古城/洱海湖滨盆地样点",
+      "reference_point_gcj02": "100.301620,25.678190",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "D01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "D02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·腾冲市",
+      "phase_grade": "A",
+      "reference_description": "保山腾冲市腾越街道/城区",
+      "reference_point_gcj02": "98.490276,25.020283",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "B03",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "B01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·绿春县",
+      "phase_grade": "A",
+      "reference_description": "绿春大兴镇县城",
+      "reference_point_gcj02": "102.390028,22.994840",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "H01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "H02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·楚雄市",
+      "phase_grade": "A",
+      "reference_description": "楚雄市鹿城镇样点",
+      "reference_point_gcj02": "101.546242,25.032945",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "C01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·泸水市",
+      "phase_grade": "A",
+      "reference_description": "泸水六库城区",
+      "reference_point_gcj02": "98.857723,25.822579",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "B01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "R01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·巍山县",
+      "phase_grade": "A",
+      "reference_description": "巍山南诏镇县城",
+      "reference_point_gcj02": "100.306977,25.227065",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "D01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "D02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·永平县",
+      "phase_grade": "A",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "99.543335,25.464367",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "D01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "D02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·牟定县",
+      "phase_grade": "A",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "101.546274,25.312125",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "C01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·姚安县",
+      "phase_grade": "A",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "101.242378,25.503171",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "C01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·大姚县",
+      "phase_grade": "A",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "101.337428,25.729588",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "C01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·江城县",
+      "phase_grade": "A",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "101.862344,22.585851",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "P01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·南华县",
+      "phase_grade": "A",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "101.283264,25.200182",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "C01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "四川·德昌县",
+      "phase_grade": "A",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "102.177950,27.409585",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "S03",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "S04",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·禄劝彝族苗族自治县",
+      "phase_grade": "A",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "102.472663,25.552884",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "K01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "K02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·武定县",
+      "phase_grade": "A",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "102.404693,25.531823",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "K01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "C01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·弥渡县",
+      "phase_grade": "A",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "100.491038,25.343778",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "D01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "D02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·双柏县",
+      "phase_grade": "A",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "101.643004,24.689528",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "C01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·墨江哈尼族自治县",
+      "phase_grade": "A",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "101.692500,23.431936",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "P01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·宁洱县",
+      "phase_grade": "A",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "101.045743,23.048809",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "P01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·思茅区",
+      "phase_grade": "B",
+      "reference_description": "普洱市思茅区城市成熟社区",
+      "reference_point_gcj02": "100.977069,22.786769",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "P01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·蒙自市",
+      "phase_grade": "B",
+      "reference_description": "蒙自坝区/城区样点",
+      "reference_point_gcj02": "103.364936,23.396111",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "H01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "H02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·芒市",
+      "phase_grade": "B",
+      "reference_description": "芒市城区",
+      "reference_point_gcj02": "98.588237,24.433727",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "R01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·隆阳区",
+      "phase_grade": "B",
+      "reference_description": "保山市隆阳区中心城区",
+      "reference_point_gcj02": "99.177576,25.019359",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "B01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "B02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "四川·西昌市",
+      "phase_grade": "B",
+      "reference_description": "西昌城区样点",
+      "reference_point_gcj02": "102.264478,27.894662",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "S03",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "S04",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·红塔区",
+      "phase_grade": "B",
+      "reference_description": "玉溪红塔区中心城区",
+      "reference_point_gcj02": "102.527978,24.344442",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "Y01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·永仁县",
+      "phase_grade": "B",
+      "reference_description": "永仁县永定镇县城及低海拔成熟居住片区",
+      "reference_point_gcj02": "101.666795,26.049522",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "S01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "C01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·新平彝族傣族自治县",
+      "phase_grade": "B",
+      "reference_description": "新平县桂山街道/县城参考；河谷、半山、高山差异较大",
+      "reference_point_gcj02": "101.989899,24.070653",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "Y01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "四川·米易县",
+      "phase_grade": "B",
+      "reference_description": "米易县攀莲镇/安宁河两侧成熟居住片区",
+      "reference_point_gcj02": "102.113591,26.897415",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "S01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "S02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·建水县",
+      "phase_grade": "B",
+      "reference_description": "建水坝区/古城周边成熟区",
+      "reference_point_gcj02": "102.826178,23.635824",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "H01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "H02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·文山市",
+      "phase_grade": "B",
+      "reference_description": "文山市城区",
+      "reference_point_gcj02": "104.233237,23.386830",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "W01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·临翔区",
+      "phase_grade": "B",
+      "reference_description": "临沧市临翔区城区参考值",
+      "reference_point_gcj02": "100.082864,23.896481",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "L01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "L02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·南涧县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "100.512180,25.030124",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "D01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "D02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·禄丰市",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "102.078882,25.150451",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "C01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "K01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·镇沅县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "101.108058,24.004116",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "P01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "广东·陆河县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "115.661239,23.301391",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 0,
+      "candidate_routes": [],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "NO_CANDIDATE_UNKNOWN"
+    },
+    {
+      "area": "四川·会东县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "102.578381,26.634564",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "S03",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "S04",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·凤庆县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "99.928730,24.580559",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "L02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "L01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·景东县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "100.834031,24.447794",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "P01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "四川·宁南县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "102.750539,27.063692",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "S03",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "S04",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·易门县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "102.161947,24.672156",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "Y01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·华坪县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "101.265846,26.630661",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "S01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "B01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·寻甸回族县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "103.256219,25.558512",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "K01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "K02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·麒麟区",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "103.808461,25.493114",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "Q01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·沾益区",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "103.891232,25.749777",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "Q01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·祥云县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "100.549980,25.483758",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "D02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "D01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·红河县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "102.420975,23.369096",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "H01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "H02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·勐海县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "100.452667,21.957509",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "X01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·马关县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "104.396351,23.012941",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "W01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·西盟佤族自治县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "99.589875,22.644066",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "P01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·梁河县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "98.297472,24.805924",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "R01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·峨山县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "102.406144,24.168921",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "Y01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·昌宁县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "99.605802,24.827292",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "B01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "B02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·富民县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "102.497599,25.223664",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "K01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "K02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·勐腊县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "101.565033,21.460581",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "X01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·元阳县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "102.836126,23.219810",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "H01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "H02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·五华区",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "102.707766,25.043890",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "K01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "K02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·龙陵县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "98.690084,24.587029",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "B01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "R01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·澜沧拉祜族自治县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "99.932674,22.556568",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "P01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·施甸县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "99.188583,24.722968",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "B01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "B02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "四川·会理市",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "102.244617,26.655163",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "S03",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "S04",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·西山区",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "102.664077,25.039092",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "K01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "K02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·宾川县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "100.590473,25.829828",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "D01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "D02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·澄江市",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "102.904290,24.675797",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "K01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "Y01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·盈江县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "97.940124,24.691686",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "R01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·东川区",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "103.187135,26.082204",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "K01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "K02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·盘龙区",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "102.724226,25.051123",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "K01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "K02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·孟连傣族拉祜族佤族自治县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "99.584071,22.329655",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "P01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·安宁市",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "102.479083,24.918204",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "K01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "K02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·江川区",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "102.748048,24.299848",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "Y01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·泸西县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "103.766879,24.532436",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "H03",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "H01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·景谷傣族县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "100.703022,23.496761",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "P01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·沧源佤族自治县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "99.246350,23.146167",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "L01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "L02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·通海县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "102.725443,24.111033",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "Y01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·晋宁区",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "102.594590,24.669223",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "K01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "K02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·丘北县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "104.167868,24.049500",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "W01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·陆良县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "103.666732,25.030069",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "Q01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "福建·泉港区",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "118.915804,25.120399",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "FJ01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·永德县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "99.260184,24.020912",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "L01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "L02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·镇康县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "98.822105,23.764638",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "L01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "L02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·云县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "100.130300,24.444461",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "L02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "L01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·华宁县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "102.929893,24.193440",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "Y01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·双江拉祜族佤族布朗族傣族自治县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "99.819912,23.482084",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "L01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "L02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·石屏县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "102.497755,23.705568",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "H01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "H02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·陇川县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "97.793593,24.183833",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "R01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·砚山县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "104.337865,23.605300",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "W01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·瑞丽市",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "97.855423,24.018377",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "R01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·巧家县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "102.930074,26.909106",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 0,
+      "candidate_routes": [],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "NO_CANDIDATE_UNKNOWN"
+    },
+    {
+      "area": "云南·耿马傣族佤族自治县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "99.395125,23.536810",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "L01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "L02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·嵩明县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "103.043839,25.326878",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "K01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "K02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·官渡区",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "102.748493,24.949416",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "K01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "K02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·个旧市",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "103.153586,23.376859",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "H02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "H01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·元谋县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "101.874734,25.704346",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "S01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "C01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·呈贡区",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "102.822130,24.885973",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "K01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "K02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "四川·盐边县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "101.856405,26.680670",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "S01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "S02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·宜良县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "103.141613,24.919864",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "K01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "K02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·石林县",
+      "phase_grade": "B",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "103.290536,24.771761",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "K01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "K02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·弥勒市",
+      "phase_grade": "C",
+      "reference_description": "弥勒城区/湖泉周边成熟区",
+      "reference_point_gcj02": "103.414817,24.411774",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "H03",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "H01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·开远市",
+      "phase_grade": "C",
+      "reference_description": "开远城区/凤凰生态片区",
+      "reference_point_gcj02": "103.266908,23.714518",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "H03",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "H01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "四川·西区",
+      "phase_grade": "C",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "101.630557,26.597700",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "S01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "S02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "云南·宣威市",
+      "phase_grade": "待核",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "104.106330,26.220508",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "Q01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "广东·信宜市",
+      "phase_grade": "待核",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "110.946866,22.354887",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "GD01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "广东·南澳县",
+      "phase_grade": "待核",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "117.024057,23.421789",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "GD02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "福建·洛江区",
+      "phase_grade": "待核",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "118.670213,24.938554",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "FJ01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "浙江·洞头区",
+      "phase_grade": "待核",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "121.155709,27.834680",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "ZJ01",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "浙江·温岭市",
+      "phase_grade": "待核",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "121.357489,28.394481",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 1,
+      "candidate_routes": [
+        {
+          "hospital_id": "ZJ02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "浙江·玉环市",
+      "phase_grade": "待核",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "121.233310,28.138568",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "ZJ02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "ZJ03",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    },
+    {
+      "area": "福建·集美区",
+      "phase_grade": "待核",
+      "reference_description": "县城／城区（尚未精确定位住宅）",
+      "reference_point_gcj02": "118.097407,24.575976",
+      "reference_point_type": "COUNTY_OR_DISTRICT_GOVERNMENT_PROXY",
+      "mapped_candidate_count": 2,
+      "candidate_routes": [
+        {
+          "hospital_id": "FJ02",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        },
+        {
+          "hospital_id": "FJ04",
+          "route_status": "AMAP_PROVIDER_ERROR_10001"
+        }
+      ],
+      "route_success_count": 0,
+      "best_hospital_id": "",
+      "best_hospital_name": "",
+      "best_hospital_area": "",
+      "best_distance_m": "",
+      "best_duration_s": "",
+      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+    }
+  ]
+}
