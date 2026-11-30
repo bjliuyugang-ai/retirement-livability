@@ -41,9 +41,10 @@ def amap_json(path, params):
             return None, "BAD_JSON_BODY"
         if str(data.get("status")) != "1":
             code = str(data.get("infocode", "UNKNOWN"))[:20]
+            info = str(data.get("info", ""))[:120]
             if code.startswith("100"):
-                HALT = "AMAP_PROVIDER_ERROR_" + code
-            return None, "AMAP_" + code
+                HALT = "AMAP_PROVIDER_ERROR_" + code + "_" + info
+            return None, "AMAP_" + code + "_" + info
         return data, None
     except Exception as exc:
         return None, "AMAP_" + type(exc).__name__
