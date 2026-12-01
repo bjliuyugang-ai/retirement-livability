@@ -1,0 +1,43 @@
+name: Anju residential supply proxy 110-area validation
+on:
+  push:
+    branches: [anju-production-pharmacy-20261125]
+    paths: [".github/workflows/anju-residential-supply-proxy.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      AMAP_WEB_KEY: ${{ secrets.AMAP_WEB_SERVICE_KEY || secrets.AMAP_WEB_KEY || secrets.AMAP_KEY }}
+      ANJU_MAX_REQUESTS: "115"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: One-pass residential POI validation
+        run: |
+          python -m py_compile anju/scripts/residential_supply_proxy_110.py
+          python anju/scripts/residential_supply_proxy_110.py
+      - name: Persist evidence
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if [ -f anju/results/residential_supply_2km/latest.json ]; then
+            git add anju/results/residential_supply_2km/latest.json
+            if ! git diff --cached --quiet; then
+              git commit -m 'Persist residential proxy validation evidence'
+              git push origin HEAD:anju-production-pharmacy-20261125
+            fi
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: anju-residential-proxy-evidence
+          path: anju/results/residential_supply_2km/latest.json
+          if-no-files-found: warn
+          retention-days: 30
