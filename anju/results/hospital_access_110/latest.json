@@ -1,20 +1,24 @@
 {
   "schema": "anju_hospital_access_110_v1",
-  "generated_utc": "2026-12-01T00:14:51.418586+00:00",
+  "generated_utc": "2026-12-01T00:35:04.548352+00:00",
   "source_input": "anju/inputs/hospital_candidates_35_110.json",
   "hospital_master_total": 35,
   "hospital_geocode_status_counts": {
-    "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY": 35
+    "OK": 21,
+    "GEOCODE_TOO_COARSE_乡镇": 1,
+    "AMBIGUOUS_MULTIPLE_POI": 13
   },
-  "hospital_geocoded_ok": 0,
+  "hospital_geocoded_ok": 21,
   "areas_total": 110,
   "areas_with_candidates": 108,
   "areas_without_candidates": 2,
-  "amap_requests": 1,
+  "amap_requests": 131,
   "amap_request_cap": 300,
-  "halt_reason": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
+  "halt_reason": "",
   "status_counts": {
-    "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP": 108,
+    "ROUTE_OK_TWO_CANDIDATES": 20,
+    "ROUTE_OK_ONE_CANDIDATE": 55,
+    "UNKNOWN_HOSPITAL_LOCATION": 33,
     "NO_CANDIDATE_UNKNOWN": 2
   },
   "route_selection_rule": "Among the existing one or two candidate hospitals for each area, select the shortest successful AMap driving duration; do not infer the nearest hospital nationally.",
@@ -34,9 +38,15 @@
       "addr": "昆明市金碧路157号",
       "grade_url": "https://ynswsjkw.yn.gov.cn/html/2026/gongshigonggao_0630/4025138.html",
       "old_emergency": "未逐院核实，不代表没有急诊",
-      "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "UNKNOWN"
+      "location_gcj02": "102.707470,25.031723",
+      "geocode_status": "OK",
+      "geocode_quality": "EXACT_OR_ALIAS_POI",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "POI",
+      "formatted_address": "金碧路157号",
+      "adcode": "530112",
+      "matched_poi_name": "云南省第一人民医院",
+      "campus_note": "多院区描述存在时，本点位仍需确认是否为实际急诊院区"
     },
     {
       "id": "K02",
@@ -45,9 +55,15 @@
       "addr": "昆明市西昌路295号",
       "grade_url": "https://ynswsjkw.yn.gov.cn/html/2020/gongzuodongtai_0307/7318.html",
       "old_emergency": "未逐院核实，不代表没有急诊",
-      "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "location_gcj02": "102.693049,25.042449",
+      "geocode_status": "OK",
+      "geocode_quality": "EXACT_OR_ALIAS_POI",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "POI",
+      "formatted_address": "西昌路295号",
+      "adcode": "530102",
+      "matched_poi_name": "昆明医科大学第一附属医院(西昌路院区)",
+      "campus_note": "多院区描述存在时，本点位仍需确认是否为实际急诊院区"
     },
     {
       "id": "C01",
@@ -57,8 +73,11 @@
       "grade_url": "https://www.cxs.gov.cn/info/9125/850039.htm",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "geocode_status": "GEOCODE_TOO_COARSE_乡镇",
+      "geocode_quality": "COARSE",
+      "geocode_source": "AMap v3 geocode",
+      "geocode_level": "乡镇",
+      "formatted_address": "云南省楚雄彝族自治州楚雄市鹿城街道"
     },
     {
       "id": "D01",
@@ -67,9 +86,15 @@
       "addr": "",
       "grade_url": "https://csp.ncmi.cn/UsersInfo/UserUnit/UserUnitDetailWeb?uid=00985",
       "old_emergency": "未逐院核实，不代表没有急诊",
-      "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "location_gcj02": "100.220024,25.578031",
+      "geocode_status": "OK",
+      "geocode_quality": "EXACT_OR_ALIAS_POI",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "POI",
+      "formatted_address": "人民南路",
+      "adcode": "532901",
+      "matched_poi_name": "大理白族自治州人民医院",
+      "campus_note": "多院区描述存在时，本点位仍需确认是否为实际急诊院区"
     },
     {
       "id": "D02",
@@ -79,8 +104,33 @@
       "grade_url": "https://ynswsjkw.yn.gov.cn/html/2026/gongzuodongtai_0904/4025472.html",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+      "geocode_quality": "AMBIGUOUS",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "",
+      "formatted_address": "",
+      "candidate_pois": [
+        {
+          "name": "祥云县人民医院停车场",
+          "address": "清红路223号大理白族自治州第三人民医院",
+          "location": "100.554272,25.484609"
+        },
+        {
+          "name": "祥云县人民医院急诊科",
+          "address": "清红路223号大理白族自治州第三人民医院",
+          "location": "100.553580,25.486380"
+        },
+        {
+          "name": "祥云县人民医院外科门诊",
+          "address": "清红路223号大理白族自治州第三人民医院",
+          "location": "100.554110,25.484640"
+        },
+        {
+          "name": "祥云县人民医院1号住院楼",
+          "address": "清红路223号大理白族自治州第三人民医院",
+          "location": "100.554099,25.485360"
+        }
+      ]
     },
     {
       "id": "B01",
@@ -90,8 +140,38 @@
       "grade_url": "https://baoshan.gov.cn/info/4953/1532374.htm",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+      "geocode_quality": "AMBIGUOUS",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "",
+      "formatted_address": "",
+      "candidate_pois": [
+        {
+          "name": "保山市人民医院(西院区)",
+          "address": "保岫西路94号",
+          "location": "99.158968,25.115862"
+        },
+        {
+          "name": "保山市人民医院(东院区)",
+          "address": "青阳路与龙泉路交叉口",
+          "location": "99.234091,25.089221"
+        },
+        {
+          "name": "保山市人民医院(分院)",
+          "address": "永昌路358号",
+          "location": "99.181565,25.126431"
+        },
+        {
+          "name": "保山市人民医院(东院区2号住院楼)",
+          "address": "保山市人民医院(东院区)",
+          "location": "99.233925,25.089875"
+        },
+        {
+          "name": "保山市人民医院新院区停车场",
+          "address": "保山市人民医院(东院区)",
+          "location": "99.231618,25.089185"
+        }
+      ]
     },
     {
       "id": "B02",
@@ -100,9 +180,15 @@
       "addr": "",
       "grade_url": "https://ynswsjkw.yn.gov.cn/html/2026/gongzuodongtai_0904/4025472.html",
       "old_emergency": "未逐院核实，不代表没有急诊",
-      "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "location_gcj02": "99.165264,25.110254",
+      "geocode_status": "OK",
+      "geocode_quality": "EXACT_OR_ALIAS_POI",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "POI",
+      "formatted_address": "永昌镇正阳南路13号",
+      "adcode": "530502",
+      "matched_poi_name": "保山市第二人民医院",
+      "campus_note": "多院区描述存在时，本点位仍需确认是否为实际急诊院区"
     },
     {
       "id": "B03",
@@ -112,8 +198,23 @@
       "grade_url": "https://ynswsjkw.yn.gov.cn/html/2026/gongzuodongtai_0904/4025472.html",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+      "geocode_quality": "AMBIGUOUS",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "",
+      "formatted_address": "",
+      "candidate_pois": [
+        {
+          "name": "腾冲市人民医院小西分院",
+          "address": "",
+          "location": "98.503868,25.053332"
+        },
+        {
+          "name": "腾冲市人民医院急诊",
+          "address": "腾越镇天成社区明和小区139号",
+          "location": "98.489175,25.026825"
+        }
+      ]
     },
     {
       "id": "H01",
@@ -123,8 +224,23 @@
       "grade_url": "https://www.hhmz.gov.cn/virtual_attach_file.vsb?afc=Tn7ltPnRCZnNrVUjmvaUzM2U4fVnlnwVMR6knNlbnmvYLRl0gihFp2hmCIa0MkybLkh7USyYUmv4n7VRM4V2U87snllbMmGPolUDM4N4L4TFUN-bU4f7LRQFLzA2LzlJv2ntuDlhgjfNQmOeEQt7bgJDL_3ytJIJtJ_kJ_ILJ3_IT3qvJJq_AoIUm_IMTSbaQ2CeoDiEvsWx_tC0qIbtpYyYLzLPg4-bMzUZLSbw62X8c",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+      "geocode_quality": "AMBIGUOUS",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "",
+      "formatted_address": "",
+      "candidate_pois": [
+        {
+          "name": "云南省滇南中心医院",
+          "address": "大屯街道锡缘路1号",
+          "location": "103.344264,23.374420"
+        },
+        {
+          "name": "云南省滇南中心医院体检中心",
+          "address": "大屯街道锡缘路1号",
+          "location": "103.342263,23.374515"
+        }
+      ]
     },
     {
       "id": "H02",
@@ -133,9 +249,15 @@
       "addr": "个旧市金湖南岸（具体入口待核）",
       "grade_url": "https://www.hhgj.gov.cn/info/11911/543881.htm",
       "old_emergency": "胸痛、卒中、创伤等五大中心",
-      "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "location_gcj02": "103.158139,23.362657",
+      "geocode_status": "OK",
+      "geocode_quality": "EXACT_OR_ALIAS_POI",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "POI",
+      "formatted_address": "金湖南路17号",
+      "adcode": "532501",
+      "matched_poi_name": "个旧市人民医院",
+      "campus_note": "多院区描述存在时，本点位仍需确认是否为实际急诊院区"
     },
     {
       "id": "H03",
@@ -144,9 +266,15 @@
       "addr": "",
       "grade_url": "https://ynswsjkw.yn.gov.cn/html/2026/gongzuodongtai_0904/4025472.html",
       "old_emergency": "未逐院核实，不代表没有急诊",
-      "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "location_gcj02": "103.272986,23.700218",
+      "geocode_status": "OK",
+      "geocode_quality": "EXACT_OR_ALIAS_POI",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "POI",
+      "formatted_address": "智源路",
+      "adcode": "532502",
+      "matched_poi_name": "开远市人民医院",
+      "campus_note": "多院区描述存在时，本点位仍需确认是否为实际急诊院区"
     },
     {
       "id": "Y01",
@@ -155,9 +283,15 @@
       "addr": "玉溪市聂耳路21号",
       "grade_url": "https://www.yuxi.gov.cn/yxs/ywdtsy/20250818/1617739.html",
       "old_emergency": "承担市级急危重症救治",
-      "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "location_gcj02": "102.546007,24.355548",
+      "geocode_status": "OK",
+      "geocode_quality": "EXACT_OR_ALIAS_POI",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "POI",
+      "formatted_address": "聂耳路21号",
+      "adcode": "530402",
+      "matched_poi_name": "玉溪市人民医院",
+      "campus_note": "多院区描述存在时，本点位仍需确认是否为实际急诊院区"
     },
     {
       "id": "L01",
@@ -167,8 +301,38 @@
       "grade_url": "https://lincang.gov.cn/zfxxgk_lcs_czj/artview/959/333458.html",
       "old_emergency": "市急救中心；多个院区",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+      "geocode_quality": "AMBIGUOUS",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "",
+      "formatted_address": "",
+      "candidate_pois": [
+        {
+          "name": "临沧市人民医院(新院)",
+          "address": "忙畔街道青华社区西河北路1000号",
+          "location": "100.097719,23.915188"
+        },
+        {
+          "name": "临沧市人民医院(老院)",
+          "address": "南塘街116号",
+          "location": "100.085420,23.874994"
+        },
+        {
+          "name": "临沧市人民医院(老院)门诊楼",
+          "address": "南塘街116号临沧市人民医院(老院)",
+          "location": "100.085105,23.876253"
+        },
+        {
+          "name": "临沧市人民医院(新院)门诊",
+          "address": "忙畔街道青华社区西河北路1000号临沧市人民医院(新院)",
+          "location": "100.098987,23.914884"
+        },
+        {
+          "name": "临沧市人民医院(老院)住院部",
+          "address": "南塘街116号临沧市人民医院(老院)",
+          "location": "100.086066,23.875178"
+        }
+      ]
     },
     {
       "id": "L02",
@@ -178,8 +342,38 @@
       "grade_url": "https://ynswsjkw.yn.gov.cn/html/2026/gongzuodongtai_0904/4025472.html",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+      "geocode_quality": "AMBIGUOUS",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "",
+      "formatted_address": "",
+      "candidate_pois": [
+        {
+          "name": "云县人民医院官庄河院区",
+          "address": "新兴街256号",
+          "location": "100.112899,24.423174"
+        },
+        {
+          "name": "云县人民医院停车场",
+          "address": "迎新路与草皮街交叉口东60米",
+          "location": "100.139101,24.437699"
+        },
+        {
+          "name": "云县人民医院停车场(出入口)",
+          "address": "迎新路与草皮街交叉口东南60米",
+          "location": "100.138948,24.437393"
+        },
+        {
+          "name": "云县人民医院地上停车场",
+          "address": "新兴街256号云县人民医院官庄河院区",
+          "location": "100.113625,24.423975"
+        },
+        {
+          "name": "云县人民医院视光配镜中心",
+          "address": "云县人民医院(官庄河院区)二号楼和三号楼连廊处三楼",
+          "location": "100.112925,24.423125"
+        }
+      ]
     },
     {
       "id": "P01",
@@ -188,9 +382,15 @@
       "addr": "思茅区振兴大道44号",
       "grade_url": "https://csp.bibd.org.cn/WebManage/StrokeRecognition/CzdtUUDetailWeb?type=&uid=03029",
       "old_emergency": "未逐院核实，不代表没有急诊",
-      "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "location_gcj02": "100.972725,22.782275",
+      "geocode_status": "OK",
+      "geocode_quality": "EXACT_OR_ALIAS_POI",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "POI",
+      "formatted_address": "振兴大道44号",
+      "adcode": "530802",
+      "matched_poi_name": "普洱市人民医院本部院区体检",
+      "campus_note": "多院区描述存在时，本点位仍需确认是否为实际急诊院区"
     },
     {
       "id": "W01",
@@ -199,9 +399,15 @@
       "addr": "文山市总院/开化院区/东山院区（各院区门牌待核）",
       "grade_url": "https://www.wsnews.com.cn/2026/09-16/Zr5WMQlk.html",
       "old_emergency": "未逐院核实，不代表没有急诊",
-      "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "location_gcj02": "104.250586,23.364003",
+      "geocode_status": "OK",
+      "geocode_quality": "EXACT_OR_ALIAS_POI",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "POI",
+      "formatted_address": "开化中路228号",
+      "adcode": "532601",
+      "matched_poi_name": "文山州人民医院",
+      "campus_note": "多院区描述存在时，本点位仍需确认是否为实际急诊院区"
     },
     {
       "id": "R01",
@@ -211,8 +417,33 @@
       "grade_url": "https://www.dh.gov.cn/czj/Web/_F0_0_6FGIBT8U110E2DF430A0469FA1.htm",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+      "geocode_quality": "AMBIGUOUS",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "",
+      "formatted_address": "",
+      "candidate_pois": [
+        {
+          "name": "德宏州人民医院新院区",
+          "address": "云南建投第一建设有限公司建设项目职工驿站东侧230米",
+          "location": "98.526116,24.435335"
+        },
+        {
+          "name": "德宏州人民医院新家属区",
+          "address": "芒罕路26号",
+          "location": "98.593263,24.430225"
+        },
+        {
+          "name": "德宏州人民医院西院区门诊部",
+          "address": "德宏州人民医院新院区",
+          "location": "98.525525,24.436225"
+        },
+        {
+          "name": "德宏州人民医院健康管理中心",
+          "address": "德宏州人民医院西院区门诊部西南侧170米",
+          "location": "98.525525,24.434875"
+        }
+      ]
     },
     {
       "id": "X01",
@@ -222,8 +453,23 @@
       "grade_url": "https://yn.wsrczp.com/common/job/getJobByJobId.action?jobId=aIfD56xCzKu0IRY5AcrbOuEU3lDJZLhK48idlM0SnIErRu0fhqNUgw%3D%3D",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+      "geocode_quality": "AMBIGUOUS",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "",
+      "formatted_address": "",
+      "candidate_pois": [
+        {
+          "name": "西双版纳州人民医院体检中心",
+          "address": "万景大道2号西双版纳州人民医院新院区",
+          "location": "100.760790,22.012780"
+        },
+        {
+          "name": "西双版纳州人民医院新门诊楼",
+          "address": "允景洪街道嘎兰南路4号西双版纳傣族自治州人民医院主院区",
+          "location": "100.801420,22.005789"
+        }
+      ]
     },
     {
       "id": "Q01",
@@ -232,9 +478,15 @@
       "addr": "曲靖市麒麟区（主院地址待核）",
       "grade_url": "https://www.qj.gov.cn/html/2025/czxx_0923/274382.html",
       "old_emergency": "未逐院核实，不代表没有急诊",
-      "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "location_gcj02": "103.788955,25.490564",
+      "geocode_status": "OK",
+      "geocode_quality": "EXACT_OR_ALIAS_POI",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "POI",
+      "formatted_address": "",
+      "adcode": "530302",
+      "matched_poi_name": "曲靖市第一人民医院",
+      "campus_note": "多院区描述存在时，本点位仍需确认是否为实际急诊院区"
     },
     {
       "id": "S01",
@@ -243,9 +495,15 @@
       "addr": "华山院区：东区益康街34号；花城院区：仁和区白兰花街59号",
       "grade_url": "https://www.cpch1965.cn/",
       "old_emergency": "华山院区24小时急诊0812-2238148；花城院区24小时急诊0812-2251120",
-      "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "location_gcj02": "101.706980,26.540467",
+      "geocode_status": "OK",
+      "geocode_quality": "EXACT_OR_ALIAS_POI",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "POI",
+      "formatted_address": "攀枝花大道中段益康街34号",
+      "adcode": "510402",
+      "matched_poi_name": "攀枝花市中心医院",
+      "campus_note": "多院区描述存在时，本点位仍需确认是否为实际急诊院区"
     },
     {
       "id": "S02",
@@ -254,9 +512,15 @@
       "addr": "长寿路院区：东区木棉路284号；密地院区：东区隆庆路279号",
       "grade_url": "https://pgjtzyy.umcare.cn/yygk/yyjj/",
       "old_emergency": "国家胸痛中心（标准版）",
-      "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "location_gcj02": "101.703604,26.572243",
+      "geocode_status": "OK",
+      "geocode_quality": "EXACT_OR_ALIAS_POI",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "POI",
+      "formatted_address": "东风村木棉路284号",
+      "adcode": "510402",
+      "matched_poi_name": "攀钢集团总医院",
+      "campus_note": "多院区描述存在时，本点位仍需确认是否为实际急诊院区"
     },
     {
       "id": "S03",
@@ -266,8 +530,23 @@
       "grade_url": "https://s.dayi.org.cn/mip/s/hospital/1155599.html",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+      "geocode_quality": "AMBIGUOUS",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "",
+      "formatted_address": "",
+      "candidate_pois": [
+        {
+          "name": "西昌市人民医院",
+          "address": "顺河路101号",
+          "location": "102.268420,27.887395"
+        },
+        {
+          "name": "西昌市人民医院",
+          "address": "东城街道顺河街169号",
+          "location": "102.266692,27.884684"
+        }
+      ]
     },
     {
       "id": "S04",
@@ -277,8 +556,23 @@
       "grade_url": "https://kyxy.pzhu.edu.cn/info/1621/11825.htm",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+      "geocode_quality": "AMBIGUOUS",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "",
+      "formatted_address": "",
+      "candidate_pois": [
+        {
+          "name": "凉山州第一人民医院新院区(建设中)",
+          "address": "小庙乡西昌亿联五金机电汽配城正东侧约300米处",
+          "location": "102.212725,27.932425"
+        },
+        {
+          "name": "凉山州第一人民医院健康管理体检中心",
+          "address": "光彩小区附近",
+          "location": "102.254000,27.884011"
+        }
+      ]
     },
     {
       "id": "GD01",
@@ -287,9 +581,15 @@
       "addr": "",
       "grade_url": "https://www.xinhui.gov.cn/gzjg/qzfgzbm/jmsxhqwsjkj/gzdt/content/post_3331040.html",
       "old_emergency": "未逐院核实，不代表没有急诊",
-      "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "location_gcj02": "110.939419,22.337524",
+      "geocode_status": "OK",
+      "geocode_quality": "EXACT_OR_ALIAS_POI",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "POI",
+      "formatted_address": "银湖西路",
+      "adcode": "440983",
+      "matched_poi_name": "信宜市人民医院",
+      "campus_note": "多院区描述存在时，本点位仍需确认是否为实际急诊院区"
     },
     {
       "id": "GD02",
@@ -298,9 +598,15 @@
       "addr": "汕头市金平区外马路114号（医院地址另见专业医疗平台）",
       "grade_url": "https://www.shantou.gov.cn/cnst/zwgk/jcxxgk/rsxx/zkly/content/post_2450477.html",
       "old_emergency": "未逐院核实，不代表没有急诊",
-      "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "location_gcj02": "116.693829,23.355933",
+      "geocode_status": "OK",
+      "geocode_quality": "EXACT_OR_ALIAS_POI",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "POI",
+      "formatted_address": "外马路114号",
+      "adcode": "440511",
+      "matched_poi_name": "汕头市中心医院",
+      "campus_note": "多院区描述存在时，本点位仍需确认是否为实际急诊院区"
     },
     {
       "id": "FJ01",
@@ -310,8 +616,38 @@
       "grade_url": "https://wjw.fujian.gov.cn/xxgk/zfxxgkzl/zfxxgkml/wszh/yzgl/202501/t20250106_6605206.htm",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+      "geocode_quality": "AMBIGUOUS",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "",
+      "formatted_address": "",
+      "candidate_pois": [
+        {
+          "name": "福建省泉州市第一医院东街院区",
+          "address": "东街248-252号",
+          "location": "118.597931,24.912494"
+        },
+        {
+          "name": "福建省泉州市第一医院(城东分院)",
+          "address": "安吉南路1028号",
+          "location": "118.668008,24.922574"
+        },
+        {
+          "name": "福建省泉州市第一医院东街院区门诊部",
+          "address": "东街248-252号福建省泉州市第一医院内",
+          "location": "118.597828,24.912402"
+        },
+        {
+          "name": "泉州市第一医院老年病分院",
+          "address": "田淮街51号(友徳大酒店斜对面)",
+          "location": "118.608396,24.897490"
+        },
+        {
+          "name": "福建省泉州市第一医院城东分院门诊部",
+          "address": "安吉路海峡体育中心正对面",
+          "location": "118.665976,24.923845"
+        }
+      ]
     },
     {
       "id": "FJ02",
@@ -320,9 +656,15 @@
       "addr": "",
       "grade_url": "https://wjw.fujian.gov.cn/xxgk/fgwj/zxwj/202507/t20250703_6961418.htm",
       "old_emergency": "未逐院核实，不代表没有急诊",
-      "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "location_gcj02": "118.088180,24.450940",
+      "geocode_status": "OK",
+      "geocode_quality": "EXACT_OR_ALIAS_POI",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "POI",
+      "formatted_address": "镇海路55号(镇海路地铁站2号口步行330米)",
+      "adcode": "350203",
+      "matched_poi_name": "厦门大学附属第一医院",
+      "campus_note": "多院区描述存在时，本点位仍需确认是否为实际急诊院区"
     },
     {
       "id": "FJ03",
@@ -331,9 +673,15 @@
       "addr": "",
       "grade_url": "https://wjw.fujian.gov.cn/xxgk/fgwj/zxwj/202507/t20250703_6961418.htm",
       "old_emergency": "未逐院核实，不代表没有急诊",
-      "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "location_gcj02": "118.097611,24.471519",
+      "geocode_status": "OK",
+      "geocode_quality": "EXACT_OR_ALIAS_POI",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "POI",
+      "formatted_address": "湖滨南路201-209号",
+      "adcode": "350203",
+      "matched_poi_name": "厦门大学附属中山医院",
+      "campus_note": "多院区描述存在时，本点位仍需确认是否为实际急诊院区"
     },
     {
       "id": "FJ04",
@@ -342,9 +690,15 @@
       "addr": "",
       "grade_url": "https://wjw.fj.gov.cn/xxgk/zfxxgkzl/zfxxgkml/wszh/yzgl/202510/t20251023_7024748.htm",
       "old_emergency": "未逐院核实，不代表没有急诊",
-      "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "location_gcj02": "118.248300,24.659610",
+      "geocode_status": "OK",
+      "geocode_quality": "EXACT_OR_ALIAS_POI",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "POI",
+      "formatted_address": "马巷街道民安路101号",
+      "adcode": "350213",
+      "matched_poi_name": "厦门市第五医院",
+      "campus_note": "多院区描述存在时，本点位仍需确认是否为实际急诊院区"
     },
     {
       "id": "FJ05",
@@ -353,9 +707,15 @@
       "addr": "",
       "grade_url": "https://wjw.fujian.gov.cn/xxgk/zfxxgkzl/zfxxgkml/wszh/yzgl/202611/t20261102_7243687.htm",
       "old_emergency": "未逐院核实，不代表没有急诊",
-      "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "location_gcj02": "118.171482,24.506175",
+      "geocode_status": "OK",
+      "geocode_quality": "EXACT_OR_ALIAS_POI",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "POI",
+      "formatted_address": "仙岳路3777号",
+      "adcode": "350206",
+      "matched_poi_name": "厦门弘爱医院",
+      "campus_note": "多院区描述存在时，本点位仍需确认是否为实际急诊院区"
     },
     {
       "id": "ZJ01",
@@ -365,8 +725,38 @@
       "grade_url": "https://wzhosp.cn/about/1233.html",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+      "geocode_quality": "AMBIGUOUS",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "",
+      "formatted_address": "",
+      "candidate_pois": [
+        {
+          "name": "温州市中心医院百里坊院区",
+          "address": "五马街道百里东路252号",
+          "location": "120.657536,28.020847"
+        },
+        {
+          "name": "温州市中心医院百里坊院区停车场",
+          "address": "五马街道百里东路252号温州市中心医院百里坊院区",
+          "location": "120.657417,28.020892"
+        },
+        {
+          "name": "温州市中心医院双屿院区",
+          "address": "鹿城路990弄52号",
+          "location": "120.618066,28.014524"
+        },
+        {
+          "name": "温州市中心医院杨府山分部",
+          "address": "学院东路1388号(杨府山景区南门旁)",
+          "location": "120.705344,28.005033"
+        },
+        {
+          "name": "温州市中心医院-门诊大厅",
+          "address": "解放街北路大简巷32号",
+          "location": "120.657516,28.020441"
+        }
+      ]
     },
     {
       "id": "ZJ02",
@@ -376,8 +766,38 @@
       "grade_url": "https://paper.wlxww.com/html/2026-04/17/content_3070567.htm?div=1",
       "old_emergency": "未逐院核实，不代表没有急诊",
       "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+      "geocode_quality": "AMBIGUOUS",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "",
+      "formatted_address": "",
+      "candidate_pois": [
+        {
+          "name": "温岭市第一人民医院(总院区)",
+          "address": "城西街道川安南路333号(会展中心对面)",
+          "location": "121.348148,28.402420"
+        },
+        {
+          "name": "温岭市第一人民医院总院区地面停车场",
+          "address": "城西街道川安南路333号温岭市第一人民医院(总院区)",
+          "location": "121.349196,28.402028"
+        },
+        {
+          "name": "温岭市第一人民医院滨海新城院区",
+          "address": "松门镇育英西路158号",
+          "location": "121.596150,28.349161"
+        },
+        {
+          "name": "浙江省温岭市第一人民医院综合楼",
+          "address": "人民中路246号",
+          "location": "121.370303,28.366422"
+        },
+        {
+          "name": "温岭市第一人民医院总院区门诊部",
+          "address": "城西街道川安南路333号温岭市第一人民医院(总院区)",
+          "location": "121.348591,28.402408"
+        }
+      ]
     },
     {
       "id": "ZJ03",
@@ -386,9 +806,15 @@
       "addr": "台州市临海市西门街150号",
       "grade_url": "https://csp.ncmi.cn/UsersInfo/UserUnit/UserUnitDetailWeb?uid=00871",
       "old_emergency": "未逐院核实，不代表没有急诊",
-      "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "location_gcj02": "121.113816,28.846924",
+      "geocode_status": "OK",
+      "geocode_quality": "EXACT_OR_ALIAS_POI",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "POI",
+      "formatted_address": "西门街150号",
+      "adcode": "331082",
+      "matched_poi_name": "浙江省台州医院",
+      "campus_note": "多院区描述存在时，本点位仍需确认是否为实际急诊院区"
     },
     {
       "id": "HN01",
@@ -397,9 +823,15 @@
       "addr": "",
       "grade_url": "https://ws.sanya.gov.cn/wjwsite/xsdw/202111/0d50d897ef63498d8472652ffd1dd74c.shtml",
       "old_emergency": "未逐院核实，不代表没有急诊",
-      "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "location_gcj02": "109.505577,18.253085",
+      "geocode_status": "OK",
+      "geocode_quality": "EXACT_OR_ALIAS_POI",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "POI",
+      "formatted_address": "解放路558号",
+      "adcode": "460204",
+      "matched_poi_name": "三亚市人民医院",
+      "campus_note": "多院区描述存在时，本点位仍需确认是否为实际急诊院区"
     },
     {
       "id": "HN02",
@@ -408,9 +840,15 @@
       "addr": "三亚市天涯区解放路1154号",
       "grade_url": "https://ws.sanya.gov.cn/wjwsite/xsdw/202111/343a54d12a8f4f158991eed329ffbc14.shtml",
       "old_emergency": "急诊及疑难危重症",
-      "location_gcj02": "",
-      "geocode_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY",
-      "geocode_quality": "NOT_ATTEMPTED"
+      "location_gcj02": "109.494472,18.269387",
+      "geocode_status": "OK",
+      "geocode_quality": "EXACT_OR_ALIAS_POI",
+      "geocode_source": "AMap v5 place text",
+      "geocode_level": "POI",
+      "formatted_address": "解放路1154号",
+      "adcode": "460204",
+      "matched_poi_name": "海南省农垦三亚中心医院综合门诊楼",
+      "campus_note": "多院区描述存在时，本点位仍需确认是否为实际急诊院区"
     }
   ],
   "rows": [
@@ -424,20 +862,39 @@
       "candidate_routes": [
         {
           "hospital_id": "HN01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "三亚市人民医院",
+          "hospital_area": "三亚市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "解放路558号",
+          "route_status": "OK",
+          "distance_m": 99540,
+          "duration_s": 5558,
+          "duration_min": 92.6
         },
         {
           "hospital_id": "HN02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "三亚中心医院（海南省第三人民医院）",
+          "hospital_area": "三亚市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "解放路1154号",
+          "route_status": "OK",
+          "distance_m": 98370,
+          "duration_s": 5576,
+          "duration_min": 92.9
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 2,
+      "best_hospital_id": "HN01",
+      "best_hospital_name": "三亚市人民医院",
+      "best_hospital_area": "三亚市",
+      "best_distance_m": 99540,
+      "best_duration_s": 5558,
+      "status": "ROUTE_OK_TWO_CANDIDATES",
+      "best_duration_min": 92.6
     },
     {
       "area": "云南·云龙县",
@@ -449,20 +906,36 @@
       "candidate_routes": [
         {
           "hospital_id": "D01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "大理白族自治州人民医院",
+          "hospital_area": "大理市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "人民南路",
+          "route_status": "OK",
+          "distance_m": 130332,
+          "duration_s": 5752,
+          "duration_min": 95.9
         },
         {
           "hospital_id": "D02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "大理州第三人民医院（祥云县人民医院）",
+          "hospital_area": "祥云县",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "D01",
+      "best_hospital_name": "大理白族自治州人民医院",
+      "best_hospital_area": "大理市",
+      "best_distance_m": 130332,
+      "best_duration_s": 5752,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 95.9
     },
     {
       "area": "云南·漾濞县",
@@ -474,20 +947,36 @@
       "candidate_routes": [
         {
           "hospital_id": "D01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "大理白族自治州人民医院",
+          "hospital_area": "大理市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "人民南路",
+          "route_status": "OK",
+          "distance_m": 44445,
+          "duration_s": 2459,
+          "duration_min": 41.0
         },
         {
           "hospital_id": "D02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "大理州第三人民医院（祥云县人民医院）",
+          "hospital_area": "祥云县",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "D01",
+      "best_hospital_name": "大理白族自治州人民医院",
+      "best_hospital_area": "大理市",
+      "best_distance_m": 44445,
+      "best_duration_s": 2459,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 41.0
     },
     {
       "area": "云南·大理市",
@@ -499,20 +988,36 @@
       "candidate_routes": [
         {
           "hospital_id": "D01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "大理白族自治州人民医院",
+          "hospital_area": "大理市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "人民南路",
+          "route_status": "OK",
+          "distance_m": 17916,
+          "duration_s": 2314,
+          "duration_min": 38.6
         },
         {
           "hospital_id": "D02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "大理州第三人民医院（祥云县人民医院）",
+          "hospital_area": "祥云县",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "D01",
+      "best_hospital_name": "大理白族自治州人民医院",
+      "best_hospital_area": "大理市",
+      "best_distance_m": 17916,
+      "best_duration_s": 2314,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 38.6
     },
     {
       "area": "云南·腾冲市",
@@ -524,11 +1029,23 @@
       "candidate_routes": [
         {
           "hospital_id": "B03",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "腾冲市人民医院",
+          "hospital_area": "腾冲市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "腾冲市腾越镇天成社区明和小区139号",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         },
         {
           "hospital_id": "B01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "保山市人民医院",
+          "hospital_area": "隆阳区",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -537,7 +1054,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "云南·绿春县",
@@ -549,20 +1066,36 @@
       "candidate_routes": [
         {
           "hospital_id": "H01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "红河州第一人民医院（滇南中心医院）",
+          "hospital_area": "个旧市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "个旧市大屯街道锡缘路1号",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         },
         {
           "hospital_id": "H02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "个旧市人民医院",
+          "hospital_area": "个旧市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "金湖南路17号",
+          "route_status": "OK",
+          "distance_m": 133567,
+          "duration_s": 6614,
+          "duration_min": 110.2
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "H02",
+      "best_hospital_name": "个旧市人民医院",
+      "best_hospital_area": "个旧市",
+      "best_distance_m": 133567,
+      "best_duration_s": 6614,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 110.2
     },
     {
       "area": "云南·楚雄市",
@@ -574,7 +1107,13 @@
       "candidate_routes": [
         {
           "hospital_id": "C01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "楚雄州人民医院",
+          "hospital_area": "楚雄市",
+          "geocode_status": "GEOCODE_TOO_COARSE_乡镇",
+          "geocode_quality": "COARSE",
+          "geocode_level": "乡镇",
+          "hospital_address": "云南省楚雄彝族自治州楚雄市鹿城街道",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -583,7 +1122,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "云南·泸水市",
@@ -595,11 +1134,23 @@
       "candidate_routes": [
         {
           "hospital_id": "B01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "保山市人民医院",
+          "hospital_area": "隆阳区",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         },
         {
           "hospital_id": "R01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "德宏州人民医院",
+          "hospital_area": "芒市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "芒市勇罕街13号（老院参考）；西院区开诊状态待核",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -608,7 +1159,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "云南·巍山县",
@@ -620,20 +1171,36 @@
       "candidate_routes": [
         {
           "hospital_id": "D01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "大理白族自治州人民医院",
+          "hospital_area": "大理市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "人民南路",
+          "route_status": "OK",
+          "distance_m": 50260,
+          "duration_s": 2699,
+          "duration_min": 45.0
         },
         {
           "hospital_id": "D02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "大理州第三人民医院（祥云县人民医院）",
+          "hospital_area": "祥云县",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "D01",
+      "best_hospital_name": "大理白族自治州人民医院",
+      "best_hospital_area": "大理市",
+      "best_distance_m": 50260,
+      "best_duration_s": 2699,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 45.0
     },
     {
       "area": "云南·永平县",
@@ -645,20 +1212,36 @@
       "candidate_routes": [
         {
           "hospital_id": "D01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "大理白族自治州人民医院",
+          "hospital_area": "大理市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "人民南路",
+          "route_status": "OK",
+          "distance_m": 100015,
+          "duration_s": 5708,
+          "duration_min": 95.1
         },
         {
           "hospital_id": "D02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "大理州第三人民医院（祥云县人民医院）",
+          "hospital_area": "祥云县",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "D01",
+      "best_hospital_name": "大理白族自治州人民医院",
+      "best_hospital_area": "大理市",
+      "best_distance_m": 100015,
+      "best_duration_s": 5708,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 95.1
     },
     {
       "area": "云南·牟定县",
@@ -670,7 +1253,13 @@
       "candidate_routes": [
         {
           "hospital_id": "C01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "楚雄州人民医院",
+          "hospital_area": "楚雄市",
+          "geocode_status": "GEOCODE_TOO_COARSE_乡镇",
+          "geocode_quality": "COARSE",
+          "geocode_level": "乡镇",
+          "hospital_address": "云南省楚雄彝族自治州楚雄市鹿城街道",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -679,7 +1268,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "云南·姚安县",
@@ -691,7 +1280,13 @@
       "candidate_routes": [
         {
           "hospital_id": "C01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "楚雄州人民医院",
+          "hospital_area": "楚雄市",
+          "geocode_status": "GEOCODE_TOO_COARSE_乡镇",
+          "geocode_quality": "COARSE",
+          "geocode_level": "乡镇",
+          "hospital_address": "云南省楚雄彝族自治州楚雄市鹿城街道",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -700,7 +1295,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "云南·大姚县",
@@ -712,7 +1307,13 @@
       "candidate_routes": [
         {
           "hospital_id": "C01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "楚雄州人民医院",
+          "hospital_area": "楚雄市",
+          "geocode_status": "GEOCODE_TOO_COARSE_乡镇",
+          "geocode_quality": "COARSE",
+          "geocode_level": "乡镇",
+          "hospital_address": "云南省楚雄彝族自治州楚雄市鹿城街道",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -721,7 +1322,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "云南·江城县",
@@ -733,16 +1334,26 @@
       "candidate_routes": [
         {
           "hospital_id": "P01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "普洱市人民医院",
+          "hospital_area": "思茅区",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "振兴大道44号",
+          "route_status": "OK",
+          "distance_m": 143589,
+          "duration_s": 11368,
+          "duration_min": 189.5
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "P01",
+      "best_hospital_name": "普洱市人民医院",
+      "best_hospital_area": "思茅区",
+      "best_distance_m": 143589,
+      "best_duration_s": 11368,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 189.5
     },
     {
       "area": "云南·南华县",
@@ -754,7 +1365,13 @@
       "candidate_routes": [
         {
           "hospital_id": "C01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "楚雄州人民医院",
+          "hospital_area": "楚雄市",
+          "geocode_status": "GEOCODE_TOO_COARSE_乡镇",
+          "geocode_quality": "COARSE",
+          "geocode_level": "乡镇",
+          "hospital_address": "云南省楚雄彝族自治州楚雄市鹿城街道",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -763,7 +1380,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "四川·德昌县",
@@ -775,11 +1392,23 @@
       "candidate_routes": [
         {
           "hospital_id": "S03",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "西昌市人民医院",
+          "hospital_area": "西昌市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "西昌市顺河路169号",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         },
         {
           "hospital_id": "S04",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "凉山州第一人民医院",
+          "hospital_area": "西昌市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "西昌市顺城街院本部；长安/马道院区（功能待核）",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -788,7 +1417,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "云南·禄劝彝族苗族自治县",
@@ -800,20 +1429,39 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "云南省第一人民医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "金碧路157号",
+          "route_status": "OK",
+          "distance_m": 82988,
+          "duration_s": 5023,
+          "duration_min": 83.7
         },
         {
           "hospital_id": "K02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "昆明医科大学第一附属医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "西昌路295号",
+          "route_status": "OK",
+          "distance_m": 80516,
+          "duration_s": 4866,
+          "duration_min": 81.1
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 2,
+      "best_hospital_id": "K02",
+      "best_hospital_name": "昆明医科大学第一附属医院",
+      "best_hospital_area": "昆明市",
+      "best_distance_m": 80516,
+      "best_duration_s": 4866,
+      "status": "ROUTE_OK_TWO_CANDIDATES",
+      "best_duration_min": 81.1
     },
     {
       "area": "云南·武定县",
@@ -825,20 +1473,36 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "云南省第一人民医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "金碧路157号",
+          "route_status": "OK",
+          "distance_m": 75748,
+          "duration_s": 4330,
+          "duration_min": 72.2
         },
         {
           "hospital_id": "C01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "楚雄州人民医院",
+          "hospital_area": "楚雄市",
+          "geocode_status": "GEOCODE_TOO_COARSE_乡镇",
+          "geocode_quality": "COARSE",
+          "geocode_level": "乡镇",
+          "hospital_address": "云南省楚雄彝族自治州楚雄市鹿城街道",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "K01",
+      "best_hospital_name": "云南省第一人民医院",
+      "best_hospital_area": "昆明市",
+      "best_distance_m": 75748,
+      "best_duration_s": 4330,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 72.2
     },
     {
       "area": "云南·弥渡县",
@@ -850,20 +1514,36 @@
       "candidate_routes": [
         {
           "hospital_id": "D01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "大理白族自治州人民医院",
+          "hospital_area": "大理市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "人民南路",
+          "route_status": "OK",
+          "distance_m": 64985,
+          "duration_s": 3203,
+          "duration_min": 53.4
         },
         {
           "hospital_id": "D02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "大理州第三人民医院（祥云县人民医院）",
+          "hospital_area": "祥云县",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "D01",
+      "best_hospital_name": "大理白族自治州人民医院",
+      "best_hospital_area": "大理市",
+      "best_distance_m": 64985,
+      "best_duration_s": 3203,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 53.4
     },
     {
       "area": "云南·双柏县",
@@ -875,7 +1555,13 @@
       "candidate_routes": [
         {
           "hospital_id": "C01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "楚雄州人民医院",
+          "hospital_area": "楚雄市",
+          "geocode_status": "GEOCODE_TOO_COARSE_乡镇",
+          "geocode_quality": "COARSE",
+          "geocode_level": "乡镇",
+          "hospital_address": "云南省楚雄彝族自治州楚雄市鹿城街道",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -884,7 +1570,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "云南·墨江哈尼族自治县",
@@ -896,16 +1582,26 @@
       "candidate_routes": [
         {
           "hospital_id": "P01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "普洱市人民医院",
+          "hospital_area": "思茅区",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "振兴大道44号",
+          "route_status": "OK",
+          "distance_m": 155486,
+          "duration_s": 8500,
+          "duration_min": 141.7
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "P01",
+      "best_hospital_name": "普洱市人民医院",
+      "best_hospital_area": "思茅区",
+      "best_distance_m": 155486,
+      "best_duration_s": 8500,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 141.7
     },
     {
       "area": "云南·宁洱县",
@@ -917,16 +1613,26 @@
       "candidate_routes": [
         {
           "hospital_id": "P01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "普洱市人民医院",
+          "hospital_area": "思茅区",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "振兴大道44号",
+          "route_status": "OK",
+          "distance_m": 43803,
+          "duration_s": 3049,
+          "duration_min": 50.8
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "P01",
+      "best_hospital_name": "普洱市人民医院",
+      "best_hospital_area": "思茅区",
+      "best_distance_m": 43803,
+      "best_duration_s": 3049,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 50.8
     },
     {
       "area": "云南·思茅区",
@@ -938,16 +1644,26 @@
       "candidate_routes": [
         {
           "hospital_id": "P01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "普洱市人民医院",
+          "hospital_area": "思茅区",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "振兴大道44号",
+          "route_status": "OK",
+          "distance_m": 1558,
+          "duration_s": 584,
+          "duration_min": 9.7
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "P01",
+      "best_hospital_name": "普洱市人民医院",
+      "best_hospital_area": "思茅区",
+      "best_distance_m": 1558,
+      "best_duration_s": 584,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 9.7
     },
     {
       "area": "云南·蒙自市",
@@ -959,20 +1675,36 @@
       "candidate_routes": [
         {
           "hospital_id": "H01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "红河州第一人民医院（滇南中心医院）",
+          "hospital_area": "个旧市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "个旧市大屯街道锡缘路1号",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         },
         {
           "hospital_id": "H02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "个旧市人民医院",
+          "hospital_area": "个旧市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "金湖南路17号",
+          "route_status": "OK",
+          "distance_m": 34228,
+          "duration_s": 2952,
+          "duration_min": 49.2
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "H02",
+      "best_hospital_name": "个旧市人民医院",
+      "best_hospital_area": "个旧市",
+      "best_distance_m": 34228,
+      "best_duration_s": 2952,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 49.2
     },
     {
       "area": "云南·芒市",
@@ -984,7 +1716,13 @@
       "candidate_routes": [
         {
           "hospital_id": "R01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "德宏州人民医院",
+          "hospital_area": "芒市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "芒市勇罕街13号（老院参考）；西院区开诊状态待核",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -993,7 +1731,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "云南·隆阳区",
@@ -1005,20 +1743,36 @@
       "candidate_routes": [
         {
           "hospital_id": "B01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "保山市人民医院",
+          "hospital_area": "隆阳区",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         },
         {
           "hospital_id": "B02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "保山市第二人民医院",
+          "hospital_area": "隆阳区",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "永昌镇正阳南路13号",
+          "route_status": "OK",
+          "distance_m": 15320,
+          "duration_s": 1322,
+          "duration_min": 22.0
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "B02",
+      "best_hospital_name": "保山市第二人民医院",
+      "best_hospital_area": "隆阳区",
+      "best_distance_m": 15320,
+      "best_duration_s": 1322,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 22.0
     },
     {
       "area": "四川·西昌市",
@@ -1030,11 +1784,23 @@
       "candidate_routes": [
         {
           "hospital_id": "S03",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "西昌市人民医院",
+          "hospital_area": "西昌市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "西昌市顺河路169号",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         },
         {
           "hospital_id": "S04",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "凉山州第一人民医院",
+          "hospital_area": "西昌市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "西昌市顺城街院本部；长安/马道院区（功能待核）",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -1043,7 +1809,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "云南·红塔区",
@@ -1055,16 +1821,26 @@
       "candidate_routes": [
         {
           "hospital_id": "Y01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "玉溪市人民医院",
+          "hospital_area": "红塔区",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "聂耳路21号",
+          "route_status": "OK",
+          "distance_m": 3688,
+          "duration_s": 863,
+          "duration_min": 14.4
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "Y01",
+      "best_hospital_name": "玉溪市人民医院",
+      "best_hospital_area": "红塔区",
+      "best_distance_m": 3688,
+      "best_duration_s": 863,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 14.4
     },
     {
       "area": "云南·永仁县",
@@ -1076,20 +1852,36 @@
       "candidate_routes": [
         {
           "hospital_id": "S01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "攀枝花市中心医院",
+          "hospital_area": "攀枝花市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "攀枝花大道中段益康街34号",
+          "route_status": "OK",
+          "distance_m": 74578,
+          "duration_s": 4578,
+          "duration_min": 76.3
         },
         {
           "hospital_id": "C01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "楚雄州人民医院",
+          "hospital_area": "楚雄市",
+          "geocode_status": "GEOCODE_TOO_COARSE_乡镇",
+          "geocode_quality": "COARSE",
+          "geocode_level": "乡镇",
+          "hospital_address": "云南省楚雄彝族自治州楚雄市鹿城街道",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "S01",
+      "best_hospital_name": "攀枝花市中心医院",
+      "best_hospital_area": "攀枝花市",
+      "best_distance_m": 74578,
+      "best_duration_s": 4578,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 76.3
     },
     {
       "area": "云南·新平彝族傣族自治县",
@@ -1101,16 +1893,26 @@
       "candidate_routes": [
         {
           "hospital_id": "Y01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "玉溪市人民医院",
+          "hospital_area": "红塔区",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "聂耳路21号",
+          "route_status": "OK",
+          "distance_m": 84636,
+          "duration_s": 4372,
+          "duration_min": 72.9
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "Y01",
+      "best_hospital_name": "玉溪市人民医院",
+      "best_hospital_area": "红塔区",
+      "best_distance_m": 84636,
+      "best_duration_s": 4372,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 72.9
     },
     {
       "area": "四川·米易县",
@@ -1122,20 +1924,39 @@
       "candidate_routes": [
         {
           "hospital_id": "S01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "攀枝花市中心医院",
+          "hospital_area": "攀枝花市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "攀枝花大道中段益康街34号",
+          "route_status": "OK",
+          "distance_m": 85750,
+          "duration_s": 4797,
+          "duration_min": 80.0
         },
         {
           "hospital_id": "S02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "攀钢集团总医院",
+          "hospital_area": "攀枝花市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "东风村木棉路284号",
+          "route_status": "OK",
+          "distance_m": 85549,
+          "duration_s": 4632,
+          "duration_min": 77.2
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 2,
+      "best_hospital_id": "S02",
+      "best_hospital_name": "攀钢集团总医院",
+      "best_hospital_area": "攀枝花市",
+      "best_distance_m": 85549,
+      "best_duration_s": 4632,
+      "status": "ROUTE_OK_TWO_CANDIDATES",
+      "best_duration_min": 77.2
     },
     {
       "area": "云南·建水县",
@@ -1147,20 +1968,36 @@
       "candidate_routes": [
         {
           "hospital_id": "H01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "红河州第一人民医院（滇南中心医院）",
+          "hospital_area": "个旧市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "个旧市大屯街道锡缘路1号",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         },
         {
           "hospital_id": "H02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "个旧市人民医院",
+          "hospital_area": "个旧市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "金湖南路17号",
+          "route_status": "OK",
+          "distance_m": 72895,
+          "duration_s": 3956,
+          "duration_min": 65.9
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "H02",
+      "best_hospital_name": "个旧市人民医院",
+      "best_hospital_area": "个旧市",
+      "best_distance_m": 72895,
+      "best_duration_s": 3956,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 65.9
     },
     {
       "area": "云南·文山市",
@@ -1172,16 +2009,26 @@
       "candidate_routes": [
         {
           "hospital_id": "W01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "文山州人民医院",
+          "hospital_area": "文山市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "开化中路228号",
+          "route_status": "OK",
+          "distance_m": 4238,
+          "duration_s": 871,
+          "duration_min": 14.5
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "W01",
+      "best_hospital_name": "文山州人民医院",
+      "best_hospital_area": "文山市",
+      "best_distance_m": 4238,
+      "best_duration_s": 871,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 14.5
     },
     {
       "area": "云南·临翔区",
@@ -1193,11 +2040,23 @@
       "candidate_routes": [
         {
           "hospital_id": "L01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "临沧市人民医院",
+          "hospital_area": "临翔区",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         },
         {
           "hospital_id": "L02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "云县人民医院",
+          "hospital_area": "云县",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -1206,7 +2065,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "云南·南涧县",
@@ -1218,20 +2077,36 @@
       "candidate_routes": [
         {
           "hospital_id": "D01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "大理白族自治州人民医院",
+          "hospital_area": "大理市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "人民南路",
+          "route_status": "OK",
+          "distance_m": 85465,
+          "duration_s": 3826,
+          "duration_min": 63.8
         },
         {
           "hospital_id": "D02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "大理州第三人民医院（祥云县人民医院）",
+          "hospital_area": "祥云县",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "D01",
+      "best_hospital_name": "大理白族自治州人民医院",
+      "best_hospital_area": "大理市",
+      "best_distance_m": 85465,
+      "best_duration_s": 3826,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 63.8
     },
     {
       "area": "云南·禄丰市",
@@ -1243,20 +2118,36 @@
       "candidate_routes": [
         {
           "hospital_id": "C01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "楚雄州人民医院",
+          "hospital_area": "楚雄市",
+          "geocode_status": "GEOCODE_TOO_COARSE_乡镇",
+          "geocode_quality": "COARSE",
+          "geocode_level": "乡镇",
+          "hospital_address": "云南省楚雄彝族自治州楚雄市鹿城街道",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         },
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "云南省第一人民医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "金碧路157号",
+          "route_status": "OK",
+          "distance_m": 86637,
+          "duration_s": 4813,
+          "duration_min": 80.2
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "K01",
+      "best_hospital_name": "云南省第一人民医院",
+      "best_hospital_area": "昆明市",
+      "best_distance_m": 86637,
+      "best_duration_s": 4813,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 80.2
     },
     {
       "area": "云南·镇沅县",
@@ -1268,16 +2159,26 @@
       "candidate_routes": [
         {
           "hospital_id": "P01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "普洱市人民医院",
+          "hospital_area": "思茅区",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "振兴大道44号",
+          "route_status": "OK",
+          "distance_m": 176453,
+          "duration_s": 10631,
+          "duration_min": 177.2
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "P01",
+      "best_hospital_name": "普洱市人民医院",
+      "best_hospital_area": "思茅区",
+      "best_distance_m": 176453,
+      "best_duration_s": 10631,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 177.2
     },
     {
       "area": "广东·陆河县",
@@ -1305,11 +2206,23 @@
       "candidate_routes": [
         {
           "hospital_id": "S03",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "西昌市人民医院",
+          "hospital_area": "西昌市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "西昌市顺河路169号",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         },
         {
           "hospital_id": "S04",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "凉山州第一人民医院",
+          "hospital_area": "西昌市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "西昌市顺城街院本部；长安/马道院区（功能待核）",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -1318,7 +2231,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "云南·凤庆县",
@@ -1330,11 +2243,23 @@
       "candidate_routes": [
         {
           "hospital_id": "L02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "云县人民医院",
+          "hospital_area": "云县",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         },
         {
           "hospital_id": "L01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "临沧市人民医院",
+          "hospital_area": "临翔区",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -1343,7 +2268,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "云南·景东县",
@@ -1355,16 +2280,26 @@
       "candidate_routes": [
         {
           "hospital_id": "P01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "普洱市人民医院",
+          "hospital_area": "思茅区",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "振兴大道44号",
+          "route_status": "OK",
+          "distance_m": 240528,
+          "duration_s": 13462,
+          "duration_min": 224.4
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "P01",
+      "best_hospital_name": "普洱市人民医院",
+      "best_hospital_area": "思茅区",
+      "best_distance_m": 240528,
+      "best_duration_s": 13462,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 224.4
     },
     {
       "area": "四川·宁南县",
@@ -1376,11 +2311,23 @@
       "candidate_routes": [
         {
           "hospital_id": "S03",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "西昌市人民医院",
+          "hospital_area": "西昌市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "西昌市顺河路169号",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         },
         {
           "hospital_id": "S04",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "凉山州第一人民医院",
+          "hospital_area": "西昌市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "西昌市顺城街院本部；长安/马道院区（功能待核）",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -1389,7 +2336,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "云南·易门县",
@@ -1401,16 +2348,26 @@
       "candidate_routes": [
         {
           "hospital_id": "Y01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "玉溪市人民医院",
+          "hospital_area": "红塔区",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "聂耳路21号",
+          "route_status": "OK",
+          "distance_m": 94350,
+          "duration_s": 4528,
+          "duration_min": 75.5
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "Y01",
+      "best_hospital_name": "玉溪市人民医院",
+      "best_hospital_area": "红塔区",
+      "best_distance_m": 94350,
+      "best_duration_s": 4528,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 75.5
     },
     {
       "area": "云南·华坪县",
@@ -1422,20 +2379,36 @@
       "candidate_routes": [
         {
           "hospital_id": "S01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "攀枝花市中心医院",
+          "hospital_area": "攀枝花市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "攀枝花大道中段益康街34号",
+          "route_status": "OK",
+          "distance_m": 60962,
+          "duration_s": 3940,
+          "duration_min": 65.7
         },
         {
           "hospital_id": "B01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "保山市人民医院",
+          "hospital_area": "隆阳区",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "S01",
+      "best_hospital_name": "攀枝花市中心医院",
+      "best_hospital_area": "攀枝花市",
+      "best_distance_m": 60962,
+      "best_duration_s": 3940,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 65.7
     },
     {
       "area": "云南·寻甸回族县",
@@ -1447,20 +2420,39 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "云南省第一人民医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "金碧路157号",
+          "route_status": "OK",
+          "distance_m": 100642,
+          "duration_s": 5805,
+          "duration_min": 96.8
         },
         {
           "hospital_id": "K02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "昆明医科大学第一附属医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "西昌路295号",
+          "route_status": "OK",
+          "distance_m": 98877,
+          "duration_s": 5677,
+          "duration_min": 94.6
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 2,
+      "best_hospital_id": "K02",
+      "best_hospital_name": "昆明医科大学第一附属医院",
+      "best_hospital_area": "昆明市",
+      "best_distance_m": 98877,
+      "best_duration_s": 5677,
+      "status": "ROUTE_OK_TWO_CANDIDATES",
+      "best_duration_min": 94.6
     },
     {
       "area": "云南·麒麟区",
@@ -1472,16 +2464,26 @@
       "candidate_routes": [
         {
           "hospital_id": "Q01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "曲靖市第一人民医院",
+          "hospital_area": "麒麟区",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "曲靖市麒麟区（主院地址待核）",
+          "route_status": "OK",
+          "distance_m": 3406,
+          "duration_s": 657,
+          "duration_min": 10.9
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "Q01",
+      "best_hospital_name": "曲靖市第一人民医院",
+      "best_hospital_area": "麒麟区",
+      "best_distance_m": 3406,
+      "best_duration_s": 657,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 10.9
     },
     {
       "area": "云南·沾益区",
@@ -1493,16 +2495,26 @@
       "candidate_routes": [
         {
           "hospital_id": "Q01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "曲靖市第一人民医院",
+          "hospital_area": "麒麟区",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "曲靖市麒麟区（主院地址待核）",
+          "route_status": "OK",
+          "distance_m": 38134,
+          "duration_s": 2351,
+          "duration_min": 39.2
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "Q01",
+      "best_hospital_name": "曲靖市第一人民医院",
+      "best_hospital_area": "麒麟区",
+      "best_distance_m": 38134,
+      "best_duration_s": 2351,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 39.2
     },
     {
       "area": "云南·祥云县",
@@ -1514,20 +2526,36 @@
       "candidate_routes": [
         {
           "hospital_id": "D02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "大理州第三人民医院（祥云县人民医院）",
+          "hospital_area": "祥云县",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         },
         {
           "hospital_id": "D01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "大理白族自治州人民医院",
+          "hospital_area": "大理市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "人民南路",
+          "route_status": "OK",
+          "distance_m": 48046,
+          "duration_s": 2571,
+          "duration_min": 42.9
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "D01",
+      "best_hospital_name": "大理白族自治州人民医院",
+      "best_hospital_area": "大理市",
+      "best_distance_m": 48046,
+      "best_duration_s": 2571,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 42.9
     },
     {
       "area": "云南·红河县",
@@ -1539,20 +2567,36 @@
       "candidate_routes": [
         {
           "hospital_id": "H01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "红河州第一人民医院（滇南中心医院）",
+          "hospital_area": "个旧市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "个旧市大屯街道锡缘路1号",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         },
         {
           "hospital_id": "H02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "个旧市人民医院",
+          "hospital_area": "个旧市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "金湖南路17号",
+          "route_status": "OK",
+          "distance_m": 105327,
+          "duration_s": 5424,
+          "duration_min": 90.4
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "H02",
+      "best_hospital_name": "个旧市人民医院",
+      "best_hospital_area": "个旧市",
+      "best_distance_m": 105327,
+      "best_duration_s": 5424,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 90.4
     },
     {
       "area": "云南·勐海县",
@@ -1564,7 +2608,13 @@
       "candidate_routes": [
         {
           "hospital_id": "X01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "西双版纳州人民医院",
+          "hospital_area": "景洪市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "景洪市嘎兰南路4号",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -1573,7 +2623,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "云南·马关县",
@@ -1585,16 +2635,26 @@
       "candidate_routes": [
         {
           "hospital_id": "W01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "文山州人民医院",
+          "hospital_area": "文山市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "开化中路228号",
+          "route_status": "OK",
+          "distance_m": 48425,
+          "duration_s": 2970,
+          "duration_min": 49.5
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "W01",
+      "best_hospital_name": "文山州人民医院",
+      "best_hospital_area": "文山市",
+      "best_distance_m": 48425,
+      "best_duration_s": 2970,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 49.5
     },
     {
       "area": "云南·西盟佤族自治县",
@@ -1606,16 +2666,26 @@
       "candidate_routes": [
         {
           "hospital_id": "P01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "普洱市人民医院",
+          "hospital_area": "思茅区",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "振兴大道44号",
+          "route_status": "OK",
+          "distance_m": 213932,
+          "duration_s": 10580,
+          "duration_min": 176.3
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "P01",
+      "best_hospital_name": "普洱市人民医院",
+      "best_hospital_area": "思茅区",
+      "best_distance_m": 213932,
+      "best_duration_s": 10580,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 176.3
     },
     {
       "area": "云南·梁河县",
@@ -1627,7 +2697,13 @@
       "candidate_routes": [
         {
           "hospital_id": "R01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "德宏州人民医院",
+          "hospital_area": "芒市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "芒市勇罕街13号（老院参考）；西院区开诊状态待核",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -1636,7 +2712,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "云南·峨山县",
@@ -1648,16 +2724,26 @@
       "candidate_routes": [
         {
           "hospital_id": "Y01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "玉溪市人民医院",
+          "hospital_area": "红塔区",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "聂耳路21号",
+          "route_status": "OK",
+          "distance_m": 28723,
+          "duration_s": 2104,
+          "duration_min": 35.1
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "Y01",
+      "best_hospital_name": "玉溪市人民医院",
+      "best_hospital_area": "红塔区",
+      "best_distance_m": 28723,
+      "best_duration_s": 2104,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 35.1
     },
     {
       "area": "云南·昌宁县",
@@ -1669,20 +2755,36 @@
       "candidate_routes": [
         {
           "hospital_id": "B01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "保山市人民医院",
+          "hospital_area": "隆阳区",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         },
         {
           "hospital_id": "B02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "保山市第二人民医院",
+          "hospital_area": "隆阳区",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "永昌镇正阳南路13号",
+          "route_status": "OK",
+          "distance_m": 91087,
+          "duration_s": 4123,
+          "duration_min": 68.7
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "B02",
+      "best_hospital_name": "保山市第二人民医院",
+      "best_hospital_area": "隆阳区",
+      "best_distance_m": 91087,
+      "best_duration_s": 4123,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 68.7
     },
     {
       "area": "云南·富民县",
@@ -1694,20 +2796,39 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "云南省第一人民医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "金碧路157号",
+          "route_status": "OK",
+          "distance_m": 40979,
+          "duration_s": 2878,
+          "duration_min": 48.0
         },
         {
           "hospital_id": "K02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "昆明医科大学第一附属医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "西昌路295号",
+          "route_status": "OK",
+          "distance_m": 35811,
+          "duration_s": 2814,
+          "duration_min": 46.9
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 2,
+      "best_hospital_id": "K02",
+      "best_hospital_name": "昆明医科大学第一附属医院",
+      "best_hospital_area": "昆明市",
+      "best_distance_m": 35811,
+      "best_duration_s": 2814,
+      "status": "ROUTE_OK_TWO_CANDIDATES",
+      "best_duration_min": 46.9
     },
     {
       "area": "云南·勐腊县",
@@ -1719,7 +2840,13 @@
       "candidate_routes": [
         {
           "hospital_id": "X01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "西双版纳州人民医院",
+          "hospital_area": "景洪市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "景洪市嘎兰南路4号",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -1728,7 +2855,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "云南·元阳县",
@@ -1740,20 +2867,36 @@
       "candidate_routes": [
         {
           "hospital_id": "H01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "红河州第一人民医院（滇南中心医院）",
+          "hospital_area": "个旧市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "个旧市大屯街道锡缘路1号",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         },
         {
           "hospital_id": "H02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "个旧市人民医院",
+          "hospital_area": "个旧市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "金湖南路17号",
+          "route_status": "OK",
+          "distance_m": 53823,
+          "duration_s": 3926,
+          "duration_min": 65.4
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "H02",
+      "best_hospital_name": "个旧市人民医院",
+      "best_hospital_area": "个旧市",
+      "best_distance_m": 53823,
+      "best_duration_s": 3926,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 65.4
     },
     {
       "area": "云南·五华区",
@@ -1765,20 +2908,39 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "云南省第一人民医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "金碧路157号",
+          "route_status": "OK",
+          "distance_m": 2064,
+          "duration_s": 803,
+          "duration_min": 13.4
         },
         {
           "hospital_id": "K02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "昆明医科大学第一附属医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "西昌路295号",
+          "route_status": "OK",
+          "distance_m": 2615,
+          "duration_s": 1148,
+          "duration_min": 19.1
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 2,
+      "best_hospital_id": "K01",
+      "best_hospital_name": "云南省第一人民医院",
+      "best_hospital_area": "昆明市",
+      "best_distance_m": 2064,
+      "best_duration_s": 803,
+      "status": "ROUTE_OK_TWO_CANDIDATES",
+      "best_duration_min": 13.4
     },
     {
       "area": "云南·龙陵县",
@@ -1790,11 +2952,23 @@
       "candidate_routes": [
         {
           "hospital_id": "B01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "保山市人民医院",
+          "hospital_area": "隆阳区",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         },
         {
           "hospital_id": "R01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "德宏州人民医院",
+          "hospital_area": "芒市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "芒市勇罕街13号（老院参考）；西院区开诊状态待核",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -1803,7 +2977,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "云南·澜沧拉祜族自治县",
@@ -1815,16 +2989,26 @@
       "candidate_routes": [
         {
           "hospital_id": "P01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "普洱市人民医院",
+          "hospital_area": "思茅区",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "振兴大道44号",
+          "route_status": "OK",
+          "distance_m": 146701,
+          "duration_s": 6968,
+          "duration_min": 116.1
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "P01",
+      "best_hospital_name": "普洱市人民医院",
+      "best_hospital_area": "思茅区",
+      "best_distance_m": 146701,
+      "best_duration_s": 6968,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 116.1
     },
     {
       "area": "云南·施甸县",
@@ -1836,20 +3020,36 @@
       "candidate_routes": [
         {
           "hospital_id": "B01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "保山市人民医院",
+          "hospital_area": "隆阳区",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         },
         {
           "hospital_id": "B02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "保山市第二人民医院",
+          "hospital_area": "隆阳区",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "永昌镇正阳南路13号",
+          "route_status": "OK",
+          "distance_m": 56141,
+          "duration_s": 2957,
+          "duration_min": 49.3
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "B02",
+      "best_hospital_name": "保山市第二人民医院",
+      "best_hospital_area": "隆阳区",
+      "best_distance_m": 56141,
+      "best_duration_s": 2957,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 49.3
     },
     {
       "area": "四川·会理市",
@@ -1861,11 +3061,23 @@
       "candidate_routes": [
         {
           "hospital_id": "S03",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "西昌市人民医院",
+          "hospital_area": "西昌市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "西昌市顺河路169号",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         },
         {
           "hospital_id": "S04",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "凉山州第一人民医院",
+          "hospital_area": "西昌市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "西昌市顺城街院本部；长安/马道院区（功能待核）",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -1874,7 +3086,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "云南·西山区",
@@ -1886,20 +3098,39 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "云南省第一人民医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "金碧路157号",
+          "route_status": "OK",
+          "distance_m": 6259,
+          "duration_s": 1332,
+          "duration_min": 22.2
         },
         {
           "hospital_id": "K02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "昆明医科大学第一附属医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "西昌路295号",
+          "route_status": "OK",
+          "distance_m": 4376,
+          "duration_s": 1299,
+          "duration_min": 21.6
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 2,
+      "best_hospital_id": "K02",
+      "best_hospital_name": "昆明医科大学第一附属医院",
+      "best_hospital_area": "昆明市",
+      "best_distance_m": 4376,
+      "best_duration_s": 1299,
+      "status": "ROUTE_OK_TWO_CANDIDATES",
+      "best_duration_min": 21.6
     },
     {
       "area": "云南·宾川县",
@@ -1911,20 +3142,36 @@
       "candidate_routes": [
         {
           "hospital_id": "D01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "大理白族自治州人民医院",
+          "hospital_area": "大理市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "人民南路",
+          "route_status": "OK",
+          "distance_m": 60619,
+          "duration_s": 3357,
+          "duration_min": 56.0
         },
         {
           "hospital_id": "D02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "大理州第三人民医院（祥云县人民医院）",
+          "hospital_area": "祥云县",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "D01",
+      "best_hospital_name": "大理白族自治州人民医院",
+      "best_hospital_area": "大理市",
+      "best_distance_m": 60619,
+      "best_duration_s": 3357,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 56.0
     },
     {
       "area": "云南·澄江市",
@@ -1936,20 +3183,39 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "云南省第一人民医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "金碧路157号",
+          "route_status": "OK",
+          "distance_m": 62049,
+          "duration_s": 4027,
+          "duration_min": 67.1
         },
         {
           "hospital_id": "Y01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "玉溪市人民医院",
+          "hospital_area": "红塔区",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "聂耳路21号",
+          "route_status": "OK",
+          "distance_m": 72779,
+          "duration_s": 3401,
+          "duration_min": 56.7
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 2,
+      "best_hospital_id": "Y01",
+      "best_hospital_name": "玉溪市人民医院",
+      "best_hospital_area": "红塔区",
+      "best_distance_m": 72779,
+      "best_duration_s": 3401,
+      "status": "ROUTE_OK_TWO_CANDIDATES",
+      "best_duration_min": 56.7
     },
     {
       "area": "云南·盈江县",
@@ -1961,7 +3227,13 @@
       "candidate_routes": [
         {
           "hospital_id": "R01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "德宏州人民医院",
+          "hospital_area": "芒市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "芒市勇罕街13号（老院参考）；西院区开诊状态待核",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -1970,7 +3242,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "云南·东川区",
@@ -1982,20 +3254,39 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "云南省第一人民医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "金碧路157号",
+          "route_status": "OK",
+          "distance_m": 158192,
+          "duration_s": 7644,
+          "duration_min": 127.4
         },
         {
           "hospital_id": "K02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "昆明医科大学第一附属医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "西昌路295号",
+          "route_status": "OK",
+          "distance_m": 156427,
+          "duration_s": 7561,
+          "duration_min": 126.0
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 2,
+      "best_hospital_id": "K02",
+      "best_hospital_name": "昆明医科大学第一附属医院",
+      "best_hospital_area": "昆明市",
+      "best_distance_m": 156427,
+      "best_duration_s": 7561,
+      "status": "ROUTE_OK_TWO_CANDIDATES",
+      "best_duration_min": 126.0
     },
     {
       "area": "云南·盘龙区",
@@ -2007,20 +3298,39 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "云南省第一人民医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "金碧路157号",
+          "route_status": "OK",
+          "distance_m": 4753,
+          "duration_s": 1289,
+          "duration_min": 21.5
         },
         {
           "hospital_id": "K02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "昆明医科大学第一附属医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "西昌路295号",
+          "route_status": "OK",
+          "distance_m": 5940,
+          "duration_s": 1428,
+          "duration_min": 23.8
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 2,
+      "best_hospital_id": "K01",
+      "best_hospital_name": "云南省第一人民医院",
+      "best_hospital_area": "昆明市",
+      "best_distance_m": 4753,
+      "best_duration_s": 1289,
+      "status": "ROUTE_OK_TWO_CANDIDATES",
+      "best_duration_min": 21.5
     },
     {
       "area": "云南·孟连傣族拉祜族佤族自治县",
@@ -2032,16 +3342,26 @@
       "candidate_routes": [
         {
           "hospital_id": "P01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "普洱市人民医院",
+          "hospital_area": "思茅区",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "振兴大道44号",
+          "route_status": "OK",
+          "distance_m": 193449,
+          "duration_s": 9753,
+          "duration_min": 162.6
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "P01",
+      "best_hospital_name": "普洱市人民医院",
+      "best_hospital_area": "思茅区",
+      "best_distance_m": 193449,
+      "best_duration_s": 9753,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 162.6
     },
     {
       "area": "云南·安宁市",
@@ -2053,20 +3373,39 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "云南省第一人民医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "金碧路157号",
+          "route_status": "OK",
+          "distance_m": 36872,
+          "duration_s": 3000,
+          "duration_min": 50.0
         },
         {
           "hospital_id": "K02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "昆明医科大学第一附属医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "西昌路295号",
+          "route_status": "OK",
+          "distance_m": 36651,
+          "duration_s": 2933,
+          "duration_min": 48.9
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 2,
+      "best_hospital_id": "K02",
+      "best_hospital_name": "昆明医科大学第一附属医院",
+      "best_hospital_area": "昆明市",
+      "best_distance_m": 36651,
+      "best_duration_s": 2933,
+      "status": "ROUTE_OK_TWO_CANDIDATES",
+      "best_duration_min": 48.9
     },
     {
       "area": "云南·江川区",
@@ -2078,16 +3417,26 @@
       "candidate_routes": [
         {
           "hospital_id": "Y01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "玉溪市人民医院",
+          "hospital_area": "红塔区",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "聂耳路21号",
+          "route_status": "OK",
+          "distance_m": 25934,
+          "duration_s": 2032,
+          "duration_min": 33.9
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "Y01",
+      "best_hospital_name": "玉溪市人民医院",
+      "best_hospital_area": "红塔区",
+      "best_distance_m": 25934,
+      "best_duration_s": 2032,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 33.9
     },
     {
       "area": "云南·泸西县",
@@ -2099,20 +3448,36 @@
       "candidate_routes": [
         {
           "hospital_id": "H03",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "开远市人民医院",
+          "hospital_area": "开远市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "智源路",
+          "route_status": "OK",
+          "distance_m": 130347,
+          "duration_s": 5801,
+          "duration_min": 96.7
         },
         {
           "hospital_id": "H01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "红河州第一人民医院（滇南中心医院）",
+          "hospital_area": "个旧市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "个旧市大屯街道锡缘路1号",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "H03",
+      "best_hospital_name": "开远市人民医院",
+      "best_hospital_area": "开远市",
+      "best_distance_m": 130347,
+      "best_duration_s": 5801,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 96.7
     },
     {
       "area": "云南·景谷傣族县",
@@ -2124,16 +3489,26 @@
       "candidate_routes": [
         {
           "hospital_id": "P01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "普洱市人民医院",
+          "hospital_area": "思茅区",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "振兴大道44号",
+          "route_status": "OK",
+          "distance_m": 132672,
+          "duration_s": 9158,
+          "duration_min": 152.6
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "P01",
+      "best_hospital_name": "普洱市人民医院",
+      "best_hospital_area": "思茅区",
+      "best_distance_m": 132672,
+      "best_duration_s": 9158,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 152.6
     },
     {
       "area": "云南·沧源佤族自治县",
@@ -2145,11 +3520,23 @@
       "candidate_routes": [
         {
           "hospital_id": "L01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "临沧市人民医院",
+          "hospital_area": "临翔区",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         },
         {
           "hospital_id": "L02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "云县人民医院",
+          "hospital_area": "云县",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -2158,7 +3545,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "云南·通海县",
@@ -2170,16 +3557,26 @@
       "candidate_routes": [
         {
           "hospital_id": "Y01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "玉溪市人民医院",
+          "hospital_area": "红塔区",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "聂耳路21号",
+          "route_status": "OK",
+          "distance_m": 51914,
+          "duration_s": 3117,
+          "duration_min": 52.0
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "Y01",
+      "best_hospital_name": "玉溪市人民医院",
+      "best_hospital_area": "红塔区",
+      "best_distance_m": 51914,
+      "best_duration_s": 3117,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 52.0
     },
     {
       "area": "云南·晋宁区",
@@ -2191,20 +3588,39 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "云南省第一人民医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "金碧路157号",
+          "route_status": "OK",
+          "distance_m": 58890,
+          "duration_s": 3649,
+          "duration_min": 60.8
         },
         {
           "hospital_id": "K02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "昆明医科大学第一附属医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "西昌路295号",
+          "route_status": "OK",
+          "distance_m": 58669,
+          "duration_s": 3533,
+          "duration_min": 58.9
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 2,
+      "best_hospital_id": "K02",
+      "best_hospital_name": "昆明医科大学第一附属医院",
+      "best_hospital_area": "昆明市",
+      "best_distance_m": 58669,
+      "best_duration_s": 3533,
+      "status": "ROUTE_OK_TWO_CANDIDATES",
+      "best_duration_min": 58.9
     },
     {
       "area": "云南·丘北县",
@@ -2216,16 +3632,26 @@
       "candidate_routes": [
         {
           "hospital_id": "W01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "文山州人民医院",
+          "hospital_area": "文山市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "开化中路228号",
+          "route_status": "OK",
+          "distance_m": 105534,
+          "duration_s": 5648,
+          "duration_min": 94.1
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "W01",
+      "best_hospital_name": "文山州人民医院",
+      "best_hospital_area": "文山市",
+      "best_distance_m": 105534,
+      "best_duration_s": 5648,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 94.1
     },
     {
       "area": "云南·陆良县",
@@ -2237,16 +3663,26 @@
       "candidate_routes": [
         {
           "hospital_id": "Q01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "曲靖市第一人民医院",
+          "hospital_area": "麒麟区",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "曲靖市麒麟区（主院地址待核）",
+          "route_status": "OK",
+          "distance_m": 63272,
+          "duration_s": 3395,
+          "duration_min": 56.6
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "Q01",
+      "best_hospital_name": "曲靖市第一人民医院",
+      "best_hospital_area": "麒麟区",
+      "best_distance_m": 63272,
+      "best_duration_s": 3395,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 56.6
     },
     {
       "area": "福建·泉港区",
@@ -2258,7 +3694,13 @@
       "candidate_routes": [
         {
           "hospital_id": "FJ01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "泉州市第一医院",
+          "hospital_area": "泉州市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -2267,7 +3709,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "云南·永德县",
@@ -2279,11 +3721,23 @@
       "candidate_routes": [
         {
           "hospital_id": "L01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "临沧市人民医院",
+          "hospital_area": "临翔区",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         },
         {
           "hospital_id": "L02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "云县人民医院",
+          "hospital_area": "云县",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -2292,7 +3746,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "云南·镇康县",
@@ -2304,11 +3758,23 @@
       "candidate_routes": [
         {
           "hospital_id": "L01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "临沧市人民医院",
+          "hospital_area": "临翔区",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         },
         {
           "hospital_id": "L02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "云县人民医院",
+          "hospital_area": "云县",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -2317,7 +3783,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "云南·云县",
@@ -2329,11 +3795,23 @@
       "candidate_routes": [
         {
           "hospital_id": "L02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "云县人民医院",
+          "hospital_area": "云县",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         },
         {
           "hospital_id": "L01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "临沧市人民医院",
+          "hospital_area": "临翔区",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -2342,7 +3820,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "云南·华宁县",
@@ -2354,16 +3832,26 @@
       "candidate_routes": [
         {
           "hospital_id": "Y01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "玉溪市人民医院",
+          "hospital_area": "红塔区",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "聂耳路21号",
+          "route_status": "OK",
+          "distance_m": 51388,
+          "duration_s": 3169,
+          "duration_min": 52.8
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "Y01",
+      "best_hospital_name": "玉溪市人民医院",
+      "best_hospital_area": "红塔区",
+      "best_distance_m": 51388,
+      "best_duration_s": 3169,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 52.8
     },
     {
       "area": "云南·双江拉祜族佤族布朗族傣族自治县",
@@ -2375,11 +3863,23 @@
       "candidate_routes": [
         {
           "hospital_id": "L01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "临沧市人民医院",
+          "hospital_area": "临翔区",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         },
         {
           "hospital_id": "L02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "云县人民医院",
+          "hospital_area": "云县",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -2388,7 +3888,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "云南·石屏县",
@@ -2400,20 +3900,36 @@
       "candidate_routes": [
         {
           "hospital_id": "H01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "红河州第一人民医院（滇南中心医院）",
+          "hospital_area": "个旧市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "个旧市大屯街道锡缘路1号",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         },
         {
           "hospital_id": "H02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "个旧市人民医院",
+          "hospital_area": "个旧市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "金湖南路17号",
+          "route_status": "OK",
+          "distance_m": 117609,
+          "duration_s": 5678,
+          "duration_min": 94.6
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "H02",
+      "best_hospital_name": "个旧市人民医院",
+      "best_hospital_area": "个旧市",
+      "best_distance_m": 117609,
+      "best_duration_s": 5678,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 94.6
     },
     {
       "area": "云南·陇川县",
@@ -2425,7 +3941,13 @@
       "candidate_routes": [
         {
           "hospital_id": "R01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "德宏州人民医院",
+          "hospital_area": "芒市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "芒市勇罕街13号（老院参考）；西院区开诊状态待核",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -2434,7 +3956,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "云南·砚山县",
@@ -2446,16 +3968,26 @@
       "candidate_routes": [
         {
           "hospital_id": "W01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "文山州人民医院",
+          "hospital_area": "文山市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "开化中路228号",
+          "route_status": "OK",
+          "distance_m": 34367,
+          "duration_s": 2396,
+          "duration_min": 39.9
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "W01",
+      "best_hospital_name": "文山州人民医院",
+      "best_hospital_area": "文山市",
+      "best_distance_m": 34367,
+      "best_duration_s": 2396,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 39.9
     },
     {
       "area": "云南·瑞丽市",
@@ -2467,7 +3999,13 @@
       "candidate_routes": [
         {
           "hospital_id": "R01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "德宏州人民医院",
+          "hospital_area": "芒市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "芒市勇罕街13号（老院参考）；西院区开诊状态待核",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -2476,7 +4014,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "云南·巧家县",
@@ -2504,11 +4042,23 @@
       "candidate_routes": [
         {
           "hospital_id": "L01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "临沧市人民医院",
+          "hospital_area": "临翔区",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         },
         {
           "hospital_id": "L02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "云县人民医院",
+          "hospital_area": "云县",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -2517,7 +4067,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "云南·嵩明县",
@@ -2529,20 +4079,39 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "云南省第一人民医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "金碧路157号",
+          "route_status": "OK",
+          "distance_m": 58503,
+          "duration_s": 4127,
+          "duration_min": 68.8
         },
         {
           "hospital_id": "K02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "昆明医科大学第一附属医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "西昌路295号",
+          "route_status": "OK",
+          "distance_m": 55279,
+          "duration_s": 4054,
+          "duration_min": 67.6
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 2,
+      "best_hospital_id": "K02",
+      "best_hospital_name": "昆明医科大学第一附属医院",
+      "best_hospital_area": "昆明市",
+      "best_distance_m": 55279,
+      "best_duration_s": 4054,
+      "status": "ROUTE_OK_TWO_CANDIDATES",
+      "best_duration_min": 67.6
     },
     {
       "area": "云南·官渡区",
@@ -2554,20 +4123,39 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "云南省第一人民医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "金碧路157号",
+          "route_status": "OK",
+          "distance_m": 11833,
+          "duration_s": 2527,
+          "duration_min": 42.1
         },
         {
           "hospital_id": "K02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "昆明医科大学第一附属医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "西昌路295号",
+          "route_status": "OK",
+          "distance_m": 27685,
+          "duration_s": 2633,
+          "duration_min": 43.9
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 2,
+      "best_hospital_id": "K01",
+      "best_hospital_name": "云南省第一人民医院",
+      "best_hospital_area": "昆明市",
+      "best_distance_m": 11833,
+      "best_duration_s": 2527,
+      "status": "ROUTE_OK_TWO_CANDIDATES",
+      "best_duration_min": 42.1
     },
     {
       "area": "云南·个旧市",
@@ -2579,20 +4167,36 @@
       "candidate_routes": [
         {
           "hospital_id": "H02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "个旧市人民医院",
+          "hospital_area": "个旧市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "金湖南路17号",
+          "route_status": "OK",
+          "distance_m": 2929,
+          "duration_s": 579,
+          "duration_min": 9.7
         },
         {
           "hospital_id": "H01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "红河州第一人民医院（滇南中心医院）",
+          "hospital_area": "个旧市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "个旧市大屯街道锡缘路1号",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "H02",
+      "best_hospital_name": "个旧市人民医院",
+      "best_hospital_area": "个旧市",
+      "best_distance_m": 2929,
+      "best_duration_s": 579,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 9.7
     },
     {
       "area": "云南·元谋县",
@@ -2604,20 +4208,36 @@
       "candidate_routes": [
         {
           "hospital_id": "S01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "攀枝花市中心医院",
+          "hospital_area": "攀枝花市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "攀枝花大道中段益康街34号",
+          "route_status": "OK",
+          "distance_m": 116772,
+          "duration_s": 6209,
+          "duration_min": 103.5
         },
         {
           "hospital_id": "C01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "楚雄州人民医院",
+          "hospital_area": "楚雄市",
+          "geocode_status": "GEOCODE_TOO_COARSE_乡镇",
+          "geocode_quality": "COARSE",
+          "geocode_level": "乡镇",
+          "hospital_address": "云南省楚雄彝族自治州楚雄市鹿城街道",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "S01",
+      "best_hospital_name": "攀枝花市中心医院",
+      "best_hospital_area": "攀枝花市",
+      "best_distance_m": 116772,
+      "best_duration_s": 6209,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 103.5
     },
     {
       "area": "云南·呈贡区",
@@ -2629,20 +4249,39 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "云南省第一人民医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "金碧路157号",
+          "route_status": "OK",
+          "distance_m": 24177,
+          "duration_s": 3300,
+          "duration_min": 55.0
         },
         {
           "hospital_id": "K02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "昆明医科大学第一附属医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "西昌路295号",
+          "route_status": "OK",
+          "distance_m": 36921,
+          "duration_s": 3033,
+          "duration_min": 50.5
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 2,
+      "best_hospital_id": "K02",
+      "best_hospital_name": "昆明医科大学第一附属医院",
+      "best_hospital_area": "昆明市",
+      "best_distance_m": 36921,
+      "best_duration_s": 3033,
+      "status": "ROUTE_OK_TWO_CANDIDATES",
+      "best_duration_min": 50.5
     },
     {
       "area": "四川·盐边县",
@@ -2654,20 +4293,39 @@
       "candidate_routes": [
         {
           "hospital_id": "S01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "攀枝花市中心医院",
+          "hospital_area": "攀枝花市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "攀枝花大道中段益康街34号",
+          "route_status": "OK",
+          "distance_m": 32223,
+          "duration_s": 2677,
+          "duration_min": 44.6
         },
         {
           "hospital_id": "S02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "攀钢集团总医院",
+          "hospital_area": "攀枝花市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "东风村木棉路284号",
+          "route_status": "OK",
+          "distance_m": 32022,
+          "duration_s": 2513,
+          "duration_min": 41.9
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 2,
+      "best_hospital_id": "S02",
+      "best_hospital_name": "攀钢集团总医院",
+      "best_hospital_area": "攀枝花市",
+      "best_distance_m": 32022,
+      "best_duration_s": 2513,
+      "status": "ROUTE_OK_TWO_CANDIDATES",
+      "best_duration_min": 41.9
     },
     {
       "area": "云南·宜良县",
@@ -2679,20 +4337,39 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "云南省第一人民医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "金碧路157号",
+          "route_status": "OK",
+          "distance_m": 64129,
+          "duration_s": 4420,
+          "duration_min": 73.7
         },
         {
           "hospital_id": "K02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "昆明医科大学第一附属医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "西昌路295号",
+          "route_status": "OK",
+          "distance_m": 66731,
+          "duration_s": 4658,
+          "duration_min": 77.6
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 2,
+      "best_hospital_id": "K01",
+      "best_hospital_name": "云南省第一人民医院",
+      "best_hospital_area": "昆明市",
+      "best_distance_m": 64129,
+      "best_duration_s": 4420,
+      "status": "ROUTE_OK_TWO_CANDIDATES",
+      "best_duration_min": 73.7
     },
     {
       "area": "云南·石林县",
@@ -2704,20 +4381,39 @@
       "candidate_routes": [
         {
           "hospital_id": "K01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "云南省第一人民医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "金碧路157号",
+          "route_status": "OK",
+          "distance_m": 92271,
+          "duration_s": 5373,
+          "duration_min": 89.5
         },
         {
           "hospital_id": "K02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "昆明医科大学第一附属医院",
+          "hospital_area": "昆明市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "西昌路295号",
+          "route_status": "OK",
+          "distance_m": 94873,
+          "duration_s": 5574,
+          "duration_min": 92.9
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 2,
+      "best_hospital_id": "K01",
+      "best_hospital_name": "云南省第一人民医院",
+      "best_hospital_area": "昆明市",
+      "best_distance_m": 92271,
+      "best_duration_s": 5373,
+      "status": "ROUTE_OK_TWO_CANDIDATES",
+      "best_duration_min": 89.5
     },
     {
       "area": "云南·弥勒市",
@@ -2729,20 +4425,36 @@
       "candidate_routes": [
         {
           "hospital_id": "H03",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "开远市人民医院",
+          "hospital_area": "开远市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "智源路",
+          "route_status": "OK",
+          "distance_m": 92670,
+          "duration_s": 4377,
+          "duration_min": 73.0
         },
         {
           "hospital_id": "H01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "红河州第一人民医院（滇南中心医院）",
+          "hospital_area": "个旧市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "个旧市大屯街道锡缘路1号",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "H03",
+      "best_hospital_name": "开远市人民医院",
+      "best_hospital_area": "开远市",
+      "best_distance_m": 92670,
+      "best_duration_s": 4377,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 73.0
     },
     {
       "area": "云南·开远市",
@@ -2754,20 +4466,36 @@
       "candidate_routes": [
         {
           "hospital_id": "H03",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "开远市人民医院",
+          "hospital_area": "开远市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "智源路",
+          "route_status": "OK",
+          "distance_m": 3355,
+          "duration_s": 576,
+          "duration_min": 9.6
         },
         {
           "hospital_id": "H01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "红河州第一人民医院（滇南中心医院）",
+          "hospital_area": "个旧市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "个旧市大屯街道锡缘路1号",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "H03",
+      "best_hospital_name": "开远市人民医院",
+      "best_hospital_area": "开远市",
+      "best_distance_m": 3355,
+      "best_duration_s": 576,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 9.6
     },
     {
       "area": "四川·西区",
@@ -2779,20 +4507,39 @@
       "candidate_routes": [
         {
           "hospital_id": "S01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "攀枝花市中心医院",
+          "hospital_area": "攀枝花市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "攀枝花大道中段益康街34号",
+          "route_status": "OK",
+          "distance_m": 13404,
+          "duration_s": 1543,
+          "duration_min": 25.7
         },
         {
           "hospital_id": "S02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "攀钢集团总医院",
+          "hospital_area": "攀枝花市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "东风村木棉路284号",
+          "route_status": "OK",
+          "distance_m": 11938,
+          "duration_s": 1194,
+          "duration_min": 19.9
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 2,
+      "best_hospital_id": "S02",
+      "best_hospital_name": "攀钢集团总医院",
+      "best_hospital_area": "攀枝花市",
+      "best_distance_m": 11938,
+      "best_duration_s": 1194,
+      "status": "ROUTE_OK_TWO_CANDIDATES",
+      "best_duration_min": 19.9
     },
     {
       "area": "云南·宣威市",
@@ -2804,16 +4551,26 @@
       "candidate_routes": [
         {
           "hospital_id": "Q01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "曲靖市第一人民医院",
+          "hospital_area": "麒麟区",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "曲靖市麒麟区（主院地址待核）",
+          "route_status": "OK",
+          "distance_m": 126101,
+          "duration_s": 5755,
+          "duration_min": 95.9
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "Q01",
+      "best_hospital_name": "曲靖市第一人民医院",
+      "best_hospital_area": "麒麟区",
+      "best_distance_m": 126101,
+      "best_duration_s": 5755,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 95.9
     },
     {
       "area": "广东·信宜市",
@@ -2825,16 +4582,26 @@
       "candidate_routes": [
         {
           "hospital_id": "GD01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "中山六院粤西医院（信宜市人民医院）",
+          "hospital_area": "信宜市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "银湖西路",
+          "route_status": "OK",
+          "distance_m": 2442,
+          "duration_s": 536,
+          "duration_min": 8.9
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "GD01",
+      "best_hospital_name": "中山六院粤西医院（信宜市人民医院）",
+      "best_hospital_area": "信宜市",
+      "best_distance_m": 2442,
+      "best_duration_s": 536,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 8.9
     },
     {
       "area": "广东·南澳县",
@@ -2846,16 +4613,26 @@
       "candidate_routes": [
         {
           "hospital_id": "GD02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "汕头市中心医院",
+          "hospital_area": "汕头市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "外马路114号",
+          "route_status": "OK",
+          "distance_m": 45862,
+          "duration_s": 3561,
+          "duration_min": 59.4
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "GD02",
+      "best_hospital_name": "汕头市中心医院",
+      "best_hospital_area": "汕头市",
+      "best_distance_m": 45862,
+      "best_duration_s": 3561,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 59.4
     },
     {
       "area": "福建·洛江区",
@@ -2867,7 +4644,13 @@
       "candidate_routes": [
         {
           "hospital_id": "FJ01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "泉州市第一医院",
+          "hospital_area": "泉州市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -2876,7 +4659,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "浙江·洞头区",
@@ -2888,7 +4671,13 @@
       "candidate_routes": [
         {
           "hospital_id": "ZJ01",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "温州市中心医院",
+          "hospital_area": "温州市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "温州市鹿城区百里东路252号（百里坊院区）",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -2897,7 +4686,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "浙江·温岭市",
@@ -2909,7 +4698,13 @@
       "candidate_routes": [
         {
           "hospital_id": "ZJ02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "温岭市第一人民医院",
+          "hospital_area": "温岭市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "温岭市城西街道川安南路333号",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         }
       ],
       "route_success_count": 0,
@@ -2918,7 +4713,7 @@
       "best_hospital_area": "",
       "best_distance_m": "",
       "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "status": "UNKNOWN_HOSPITAL_LOCATION"
     },
     {
       "area": "浙江·玉环市",
@@ -2930,20 +4725,36 @@
       "candidate_routes": [
         {
           "hospital_id": "ZJ02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "温岭市第一人民医院",
+          "hospital_area": "温岭市",
+          "geocode_status": "AMBIGUOUS_MULTIPLE_POI",
+          "geocode_quality": "AMBIGUOUS",
+          "geocode_level": "",
+          "hospital_address": "温岭市城西街道川安南路333号",
+          "route_status": "HOSPITAL_LOCATION_UNCERTAIN"
         },
         {
           "hospital_id": "ZJ03",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "浙江省台州医院",
+          "hospital_area": "台州市临海市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "西门街150号",
+          "route_status": "OK",
+          "distance_m": 133164,
+          "duration_s": 6418,
+          "duration_min": 107.0
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 1,
+      "best_hospital_id": "ZJ03",
+      "best_hospital_name": "浙江省台州医院",
+      "best_hospital_area": "台州市临海市",
+      "best_distance_m": 133164,
+      "best_duration_s": 6418,
+      "status": "ROUTE_OK_ONE_CANDIDATE",
+      "best_duration_min": 107.0
     },
     {
       "area": "福建·集美区",
@@ -2955,20 +4766,39 @@
       "candidate_routes": [
         {
           "hospital_id": "FJ02",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "厦门大学附属第一医院",
+          "hospital_area": "厦门市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "镇海路55号(镇海路地铁站2号口步行330米)",
+          "route_status": "OK",
+          "distance_m": 21640,
+          "duration_s": 2338,
+          "duration_min": 39.0
         },
         {
           "hospital_id": "FJ04",
-          "route_status": "AMAP_PROVIDER_ERROR_10001_INVALID_USER_KEY"
+          "hospital_name": "厦门市第五医院",
+          "hospital_area": "厦门市",
+          "geocode_status": "OK",
+          "geocode_quality": "EXACT_OR_ALIAS_POI",
+          "geocode_level": "POI",
+          "hospital_address": "马巷街道民安路101号",
+          "route_status": "OK",
+          "distance_m": 27117,
+          "duration_s": 1919,
+          "duration_min": 32.0
         }
       ],
-      "route_success_count": 0,
-      "best_hospital_id": "",
-      "best_hospital_name": "",
-      "best_hospital_area": "",
-      "best_distance_m": "",
-      "best_duration_s": "",
-      "status": "PARTIAL_REQUEST_CAP_OR_PROVIDER_STOP"
+      "route_success_count": 2,
+      "best_hospital_id": "FJ04",
+      "best_hospital_name": "厦门市第五医院",
+      "best_hospital_area": "厦门市",
+      "best_distance_m": 27117,
+      "best_duration_s": 1919,
+      "status": "ROUTE_OK_TWO_CANDIDATES",
+      "best_duration_min": 32.0
     }
   ]
 }
