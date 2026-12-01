@@ -36,17 +36,21 @@ jobs:
           python anju/scripts/hospital_access_110.py
 
       - name: Persist aggregate evidence
+        if: always()
         run: |
           set -eu
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add anju/results/hospital_access_110/hospital_master.json anju/results/hospital_access_110/latest.json anju/results/hospital_access_110/latest.csv
-          if ! git diff --cached --quiet; then
-            git commit -m 'Persist 110-area hospital access route evidence'
-            git push origin HEAD:anju-production-pharmacy-20261125
+          if [ -f anju/results/hospital_access_110/hospital_master.json ] && [ -f anju/results/hospital_access_110/latest.json ] && [ -f anju/results/hospital_access_110/latest.csv ]; then
+            git add anju/results/hospital_access_110/hospital_master.json anju/results/hospital_access_110/latest.json anju/results/hospital_access_110/latest.csv
+            if ! git diff --cached --quiet; then
+              git commit -m 'Persist 110-area hospital access route evidence'
+              git push origin HEAD:anju-production-pharmacy-20261125
+            fi
           fi
 
       - name: Upload sanitized evidence
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: anju-hospital-access-110-evidence
@@ -55,3 +59,4 @@ jobs:
             anju/results/hospital_access_110/latest.json
             anju/results/hospital_access_110/latest.csv
           retention-days: 30
+          if-no-files-found: ignore

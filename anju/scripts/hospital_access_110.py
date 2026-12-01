@@ -337,6 +337,8 @@ def main():
         "amap_requests": REQUESTS, "halt": HALT,
         "unmapped_areas": [x["area"] for x in results if x["mapped_candidate_count"] == 0]
     }, ensure_ascii=False, indent=2))
+    if HALT:
+        raise SystemExit(2)
 
 if __name__ == "__main__":
     main()
