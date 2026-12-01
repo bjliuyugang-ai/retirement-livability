@@ -1,0 +1,43 @@
+name: Anju hospital campus targeted repair
+on:
+  push:
+    branches: [anju-production-pharmacy-20261125]
+    paths: [".github/workflows/anju-hospital-targeted.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      AMAP_WEB_KEY: ${{ secrets.AMAP_WEB_SERVICE_KEY || secrets.AMAP_WEB_KEY || secrets.AMAP_KEY }}
+      ANJU_MAX_REQUESTS: "180"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Targeted campus repair only
+        run: |
+          python -m py_compile anju/scripts/hospital_access_targeted.py
+          python anju/scripts/hospital_access_targeted.py
+      - name: Persist results separately from successful baseline
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if [ -f anju/results/hospital_access_110_targeted/latest.json ]; then
+            git add anju/results/hospital_access_110_targeted
+            if ! git diff --cached --quiet; then
+              git commit -m 'Persist targeted hospital campus and route evidence'
+              git push origin HEAD:anju-production-pharmacy-20261125
+            fi
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: anju-hospital-targeted-evidence
+          path: anju/results/hospital_access_110_targeted/
+          if-no-files-found: warn
+          retention-days: 30
