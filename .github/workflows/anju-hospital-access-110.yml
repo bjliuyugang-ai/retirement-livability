@@ -28,7 +28,7 @@ jobs:
 
       - name: Compile and run one-pass hospital routing
         env:
-          AMAP_WEB_KEY: \${{ secrets.AMAP_WEB_KEY }}
+          AMAP_WEB_KEY: ${{ secrets.AMAP_WEB_SERVICE_KEY || secrets.AMAP_WEB_KEY || secrets.AMAP_KEY }}
           ANJU_MAX_REQUESTS: "300"
         run: |
           set -eu
