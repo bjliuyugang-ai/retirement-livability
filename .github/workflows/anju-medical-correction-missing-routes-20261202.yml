@@ -1,0 +1,83 @@
+name: Anju targeted missing medical routes 20261202
+on:
+  push:
+    branches: [anju-production-pharmacy-20261125]
+    paths: [".github/workflows/anju-medical-correction-missing-routes-20261202.yml"]
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      AMAP_WEB_KEY: ${{ secrets.AMAP_WEB_SERVICE_KEY || secrets.AMAP_WEB_KEY || secrets.AMAP_KEY }}
+      ANJU_MAX_REQUESTS: "60"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect evidence without score changes
+        run: |
+          PYTHONPATH=anju/scripts python - <<'PY'
+          import hospital_access_110 as api
+          import json,pathlib,datetime,math,re
+          source=json.loads(pathlib.Path("anju/results/hospital_access_110/latest.json").read_text())
+          origin={r["area"]:r["reference_point_gcj02"] for r in source["rows"]}
+          previous=json.loads(pathlib.Path("anju/results/residential_evidence_closure_20261202/latest.json").read_text())
+          for r in previous["rows"]:
+            if r.get("center") and r["area"]=="云南·盈江县":origin[r["area"]]=r["center"]
+          specs={
+            "C01old":("楚雄州人民医院南路院区","532301",["楚雄州人民医院南路院区急诊","楚雄彝族自治州人民医院鹿城南路318号","楚雄州人民医院老院区"],["318号","鹿城南路"],"https://www.cxs.gov.cn/info/9125/850039.htm"),
+            "C01new":("楚雄州人民医院新区院区","532301",["楚雄州人民医院新区急诊","楚雄州人民医院新区","楚雄州人民医院荷花村"],["荷花","新区","新院"],"https://www.cxs.gov.cn/info/9125/850039.htm"),
+            "R01old":("德宏州人民医院老院区","533103",["德宏州人民医院急诊科勇罕街13号","德宏州人民医院老院区","德宏州人民医院勇罕街13号"],["勇罕街13号","勇罕街"],"https://www.dayi.org.cn/hospital/1156281?from=sg"),
+            "R01new":("德宏州人民医院西院区","533103",["德宏州人民医院西院区急诊","德宏州人民医院新院区急诊"],["西院区","新院区"],"https://www.edehong.com/dehongyaowen/2025/1201/236583.html"),
+            "ZT01":("昭通市第一人民医院","530602",["昭通市第一人民医院急诊","昭通市第一人民医院"],["医卫路35号","医卫路"],"https://www.cqspb.gov.cn/bm/qybj_64217/zhgl_64237/202101/t20210129_8842205.html")
+          }
+          def validloc(s):return bool(re.fullmatch(r"\d{1,3}\.\d+,\d{1,2}\.\d+",str(s or "")))
+          def dist(a,b):
+            x,y=map(float,a.split(","));u,v=map(float,b.split(","))
+            return math.hypot((x-u)*111.32*math.cos(math.radians((y+v)/2)),(y-v)*111.32)
+          dest={}
+          for k,(name,ad,qs,keys,url) in specs.items():
+            cand={}
+            for q in qs:
+              data,err=api.amap_json("/v5/place/text",{"keywords":q,"region":ad,"city_limit":"true","page_size":"25","page_num":"1"})
+              for p in (data or {}).get("pois",[]):
+                n=p.get("name","");a=str(p.get("address",""))
+                if str(p.get("adcode"))!=ad or not validloc(p.get("location")) or "人民医院" not in n or any(z in n for z in ("停车","体检","家属","住院楼","食堂","门诊部","药房","建设中","健康管理","核酸","中医科","公交","宿舍")):continue
+                if not any(z in a+n for z in keys):continue
+                if k=="R01new" and "急诊" not in n:continue
+                if k=="C01new" and not any(z in a+n for z in ("荷花","新区","新院")):continue
+                cand[p.get("id") or n+p["location"]]={f:p.get(f,"") for f in ("name","address","location","adcode","typecode")}
+            candidates=list(cand.values());em=[p for p in candidates if "急诊" in p["name"]];pool=em or candidates
+            chosen=None
+            if pool and max(dist(p["location"],q["location"]) for p in pool for q in pool)<=0.6:
+              chosen=sorted(pool,key=lambda p:("急诊" not in p["name"],len(p["name"])))[0]
+            dest[k]={"name":name,"source":url,"chosen":chosen,"candidates":candidates,"status":"ROUTE_CANDIDATE_ONLY" if chosen else "UNRESOLVED"}
+          mapping={}
+          for a in ["楚雄市","牟定县","姚安县","大姚县","南华县","双柏县"]:mapping["云南·"+a]=["C01old","C01new"]
+          for a in ["芒市","梁河县","盈江县","陇川县","瑞丽市"]:mapping["云南·"+a]=["R01old","R01new"]
+          mapping["云南·巧家县"]=["ZT01"]
+          rows=[]
+          for a,ks in mapping.items():
+            for k in ks:
+              h=dest[k];r={"area":a,"origin":origin.get(a),"origin_type":"previous government reference proxy except Yingjiang old-town sample","hospital":h["name"],"hospital_id":k,"status":h["status"],"note":"Hospital candidate route only; campus 24h emergency status and historical grade require independent verification."}
+              if r["origin"] and h["chosen"]:
+                result,err=api.route(r["origin"],h["chosen"]["location"])
+                r.update(status=err or "ROUTE_OK",result=result,destination=h["chosen"]["location"])
+              rows.append(r)
+          p=pathlib.Path("anju/results/medical_correction_missing_routes_20261202/latest.json");p.parent.mkdir(parents=True,exist_ok=True)
+          p.write_text(json.dumps({"utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"requests":api.REQUESTS,"halt":api.HALT,"destinations":dest,"routes":rows,"scope":"evidence only; no formal scores or workbook changes; Luhe retained unknown due hospital type conflict"},ensure_ascii=False,indent=2))
+          print(json.dumps({"requests":api.REQUESTS,"halt":api.HALT,"routes":rows},ensure_ascii=False))
+          PY
+      - name: Persist evidence only
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          f=anju/results/medical_correction_missing_routes_20261202/latest.json
+          if [ -f "$f" ]; then
+            git add "$f"
+            if ! git diff --cached --quiet; then
+              git commit -m 'Persist missing medical route evidence only'
+              git push origin HEAD:anju-production-pharmacy-20261125
+            fi
+          fi
