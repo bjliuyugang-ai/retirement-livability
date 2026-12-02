@@ -1,0 +1,330 @@
+{
+  "utc": "2026-12-02T13:03:10.124400+00:00",
+  "requests": 19,
+  "halt": "",
+  "destinations": {
+    "DALI3": {
+      "name": "大理州人民医院新院区",
+      "source": "https://www.sohu.com/a/980671019_121123756",
+      "status": "RESOLVED_CAMPUS",
+      "chosen": {
+        "name": "大理州人民医院(云南省滇西中心医院)急诊医学科",
+        "address": "人民南路22号",
+        "location": "100.219562,25.576600",
+        "typecode": "090100",
+        "adcode": "532901"
+      },
+      "candidates": [
+        {
+          "name": "大理州人民医院(云南省滇西中心医院)急诊医学科",
+          "address": "人民南路22号",
+          "location": "100.219562,25.576600",
+          "typecode": "090100",
+          "adcode": "532901"
+        }
+      ]
+    },
+    "DALI2": {
+      "name": "大理市第二人民医院",
+      "source": "https://ncaids.chinacdc.cn/sjb/jcjg_10324/zyzxjcmz_11141/202411/t20241111_302500.htm",
+      "status": "RESOLVED_CAMPUS",
+      "chosen": {
+        "name": "大理市第二人民医院",
+        "address": "复兴路580号(大理市旅游急救中心西北)",
+        "location": "100.159499,25.699032",
+        "typecode": "090100",
+        "adcode": "532901"
+      },
+      "candidates": [
+        {
+          "name": "大理市第二人民医院",
+          "address": "复兴路580号(大理市旅游急救中心西北)",
+          "location": "100.159499,25.699032",
+          "typecode": "090100",
+          "adcode": "532901"
+        },
+        {
+          "name": "大理市第二人民医院门诊部",
+          "address": "复兴路580号大理市第二人民医院",
+          "location": "100.158800,25.698566",
+          "typecode": "090100",
+          "adcode": "532901"
+        },
+        {
+          "name": "大理市第二人民医院普通外科专家门诊",
+          "address": "复兴路580号大理市第二人民医院",
+          "location": "100.158775,25.698625",
+          "typecode": "090000",
+          "adcode": "532901"
+        },
+        {
+          "name": "大理市第二人民医院-中医科",
+          "address": "复兴路580号大理市第二人民医院",
+          "location": "100.161875,25.699675",
+          "typecode": "090000",
+          "adcode": "532901"
+        }
+      ]
+    },
+    "H01": {
+      "name": "云南省滇南中心医院",
+      "source": "https://www.hh.gov.cn/info/11781/733722.htm",
+      "status": "RESOLVED_CAMPUS",
+      "chosen": {
+        "name": "云南省滇南中心医院急诊医学部",
+        "address": "大屯街道锡缘路1号云南省滇南中心医院",
+        "location": "103.345525,23.373625",
+        "typecode": "090101",
+        "adcode": "532501"
+      },
+      "candidates": [
+        {
+          "name": "云南省滇南中心医院急诊医学部",
+          "address": "大屯街道锡缘路1号云南省滇南中心医院",
+          "location": "103.345525,23.373625",
+          "typecode": "090101",
+          "adcode": "532501"
+        },
+        {
+          "name": "云南省滇南中心医院",
+          "address": "大屯街道锡缘路1号",
+          "location": "103.344264,23.374420",
+          "typecode": "090101",
+          "adcode": "532501"
+        },
+        {
+          "name": "云南省滇南中心医院门诊楼",
+          "address": "大屯街道锡缘路1号云南省滇南中心医院",
+          "location": "103.345311,23.375021",
+          "typecode": "090101",
+          "adcode": "532501"
+        },
+        {
+          "name": "云南省滇南中心医院健康管理中心",
+          "address": "大屯街道锡缘路1号云南省滇南中心医院",
+          "location": "103.344938,23.375016",
+          "typecode": "090101",
+          "adcode": "532501"
+        },
+        {
+          "name": "云南省滇南中心医院住院部",
+          "address": "大屯街道锡缘路1号滇南中心医院2号住院部负二楼",
+          "location": "103.343872,23.373467",
+          "typecode": "090101",
+          "adcode": "532501"
+        },
+        {
+          "name": "云南省滇南中心医院思安楼",
+          "address": "大屯街道锡缘路1号云南省滇南中心医院",
+          "location": "103.344750,23.373505",
+          "typecode": "090101",
+          "adcode": "532501"
+        },
+        {
+          "name": "云南省滇南中心医院创伤中心",
+          "address": "大屯街道锡缘路1号云南省滇南中心医院",
+          "location": "103.345444,23.373501",
+          "typecode": "090101",
+          "adcode": "532501"
+        },
+        {
+          "name": "云南省滇南中心医院(红河州第一人民医院)药学门诊",
+          "address": "大屯街道锡缘路1号云南省滇南中心医院",
+          "location": "103.343225,23.373275",
+          "typecode": "090000",
+          "adcode": "532501"
+        },
+        {
+          "name": "云南省滇南中心医院康复科",
+          "address": "大屯街道锡缘路1号云南省滇南中心医院",
+          "location": "103.343125,23.373525",
+          "typecode": "090101",
+          "adcode": "532501"
+        },
+        {
+          "name": "云南省滇南中心医院卒中中心",
+          "address": "大屯街道锡缘路1号滇南中心医院二号楼五楼",
+          "location": "103.345517,23.373420",
+          "typecode": "090101",
+          "adcode": "532501"
+        },
+        {
+          "name": "云南省滇南中心医院感染诊疗楼",
+          "address": "大屯街道锡缘路1号云南省滇南中心医院",
+          "location": "103.342806,23.375480",
+          "typecode": "090101",
+          "adcode": "532501"
+        },
+        {
+          "name": "云南省滇南中心医院高压氧治疗科",
+          "address": "大屯街道锡缘路1号云南省滇南中心医院",
+          "location": "103.344583,23.375851",
+          "typecode": "090101",
+          "adcode": "532501"
+        }
+      ]
+    },
+    "Q01": {
+      "name": "云南省曲靖中心医院",
+      "source": "https://www.ynqjch.cn/channels/971.html",
+      "status": "RESOLVED_CAMPUS",
+      "chosen": {
+        "name": "云南省曲靖中心医院急诊医学中心",
+        "address": "西城街道胜峰西路819号云南省曲靖中心医院",
+        "location": "103.728774,25.502103",
+        "typecode": "090100",
+        "adcode": "530302"
+      },
+      "candidates": [
+        {
+          "name": "云南省曲靖中心医院急诊医学中心",
+          "address": "西城街道胜峰西路819号云南省曲靖中心医院",
+          "location": "103.728774,25.502103",
+          "typecode": "090100",
+          "adcode": "530302"
+        },
+        {
+          "name": "云南省曲靖中心医院",
+          "address": "西城街道胜峰西路819号",
+          "location": "103.732264,25.499338",
+          "typecode": "090100",
+          "adcode": "530302"
+        },
+        {
+          "name": "曲靖市第一人民医院(北城医院)",
+          "address": "西城街道胜峰西路819号",
+          "location": "103.728664,25.500757",
+          "typecode": "090101",
+          "adcode": "530302"
+        },
+        {
+          "name": "曲靖市第一人民医院(云南省曲靖中心医院胜峰院区C区)-门诊大厅",
+          "address": "三元路与胜峰西路交叉口西南260米",
+          "location": "103.734665,25.499552",
+          "typecode": "090000",
+          "adcode": "530302"
+        }
+      ]
+    },
+    "B01E": {
+      "name": "保山市人民医院东院区",
+      "source": "https://www.ynbsyy.com/yygk/yydt.htm",
+      "status": "RESOLVED_CAMPUS",
+      "chosen": {
+        "name": "保山市人民医院(东院区)",
+        "address": "青阳路与龙泉路交叉口",
+        "location": "99.234091,25.089221",
+        "typecode": "090100",
+        "adcode": "530502"
+      },
+      "candidates": [
+        {
+          "name": "保山市人民医院(东院区)",
+          "address": "青阳路与龙泉路交叉口",
+          "location": "99.234091,25.089221",
+          "typecode": "090100",
+          "adcode": "530502"
+        }
+      ]
+    }
+  },
+  "routes": [
+    {
+      "area": "云南·大理市",
+      "anchor": "下关西大街社区",
+      "origin": "100.212237,25.582983",
+      "hospital": "大理州人民医院新院区",
+      "status": "ROUTE_OK",
+      "result": {
+        "distance_m": 1573,
+        "duration_s": 247
+      },
+      "destination": "100.219562,25.576600"
+    },
+    {
+      "area": "云南·大理市",
+      "anchor": "下关西大街社区",
+      "origin": "100.212237,25.582983",
+      "hospital": "大理市第二人民医院",
+      "status": "ROUTE_OK",
+      "result": {
+        "distance_m": 18470,
+        "duration_s": 1812
+      },
+      "destination": "100.159499,25.699032"
+    },
+    {
+      "area": "云南·大理市",
+      "anchor": "古城北门生活区",
+      "origin": "100.157061,25.698186",
+      "hospital": "大理州人民医院新院区",
+      "status": "ROUTE_OK",
+      "result": {
+        "distance_m": 18971,
+        "duration_s": 1904
+      },
+      "destination": "100.219562,25.576600"
+    },
+    {
+      "area": "云南·大理市",
+      "anchor": "古城北门生活区",
+      "origin": "100.157061,25.698186",
+      "hospital": "大理市第二人民医院",
+      "status": "ROUTE_OK",
+      "result": {
+        "distance_m": 492,
+        "duration_s": 269
+      },
+      "destination": "100.159499,25.699032"
+    },
+    {
+      "area": "云南·隆阳区",
+      "anchor": "兰城路下巷街",
+      "origin": "99.167971,25.110731",
+      "hospital": "保山市人民医院东院区",
+      "status": "ROUTE_OK",
+      "result": {
+        "distance_m": 8107,
+        "duration_s": 1090
+      },
+      "destination": "99.234091,25.089221"
+    },
+    {
+      "area": "云南·蒙自市",
+      "anchor": "义正路",
+      "origin": "103.399049,23.368616",
+      "hospital": "云南省滇南中心医院",
+      "status": "ROUTE_OK",
+      "result": {
+        "distance_m": 6861,
+        "duration_s": 1026
+      },
+      "destination": "103.345525,23.373625"
+    },
+    {
+      "area": "云南·建水县",
+      "anchor": "临安路古城",
+      "origin": "102.820872,23.611264",
+      "hospital": "云南省滇南中心医院",
+      "status": "ROUTE_OK",
+      "result": {
+        "distance_m": 75834,
+        "duration_s": 4499
+      },
+      "destination": "103.345525,23.373625"
+    },
+    {
+      "area": "云南·沾益区",
+      "anchor": "曲靖市沾益区西平街道玉林路",
+      "origin": "103.823124,25.592407",
+      "hospital": "云南省曲靖中心医院",
+      "status": "ROUTE_OK",
+      "result": {
+        "distance_m": 18141,
+        "duration_s": 1936
+      },
+      "destination": "103.728774,25.502103"
+    }
+  ],
+  "scope": "evidence only; no score or workbook changes"
+}
