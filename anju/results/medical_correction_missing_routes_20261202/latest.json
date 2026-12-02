@@ -1,0 +1,621 @@
+{
+  "utc": "2026-12-02T14:13:34.671513+00:00",
+  "requests": 25,
+  "halt": "",
+  "destinations": {
+    "C01old": {
+      "name": "楚雄州人民医院南路院区",
+      "source": "https://www.cxs.gov.cn/info/9125/850039.htm",
+      "chosen": {
+        "name": "楚雄彝族自治州人民医院院本部急诊科",
+        "address": "鹿城镇鹿城南路317号人民医院7号楼一楼",
+        "location": "101.545275,25.029425",
+        "adcode": "532301",
+        "typecode": "090101"
+      },
+      "candidates": [
+        {
+          "name": "楚雄彝族自治州人民医院院本部",
+          "address": "鹿城南路315号",
+          "location": "101.544857,25.029282",
+          "adcode": "532301",
+          "typecode": "090101"
+        },
+        {
+          "name": "楚雄彝族自治州人民医院院本部门诊综合楼",
+          "address": "鹿城南路315号楚雄彝族自治州人民医院院本部",
+          "location": "101.545166,25.029091",
+          "adcode": "532301",
+          "typecode": "090101"
+        },
+        {
+          "name": "楚雄彝族自治州人民医院院本部急诊科",
+          "address": "鹿城镇鹿城南路317号人民医院7号楼一楼",
+          "location": "101.545275,25.029425",
+          "adcode": "532301",
+          "typecode": "090101"
+        },
+        {
+          "name": "楚雄彝族自治州人民医院便民门诊",
+          "address": "鹿城南路295号",
+          "location": "101.545335,25.029121",
+          "adcode": "532301",
+          "typecode": "090101|090300"
+        },
+        {
+          "name": "楚雄彝族自治州人民医院院本部眼科",
+          "address": "鹿城南路315号楚雄彝族自治州人民医院院本部",
+          "location": "101.544875,25.029275",
+          "adcode": "532301",
+          "typecode": "090101"
+        },
+        {
+          "name": "楚雄彝族自治州人民医院院本部行政综合楼",
+          "address": "鹿城镇鹿城南路317号行政综合楼五楼",
+          "location": "101.544403,25.029696",
+          "adcode": "532301",
+          "typecode": "090101"
+        },
+        {
+          "name": "楚雄彝族自治州人民医院院本部胸痛中心",
+          "address": "鹿城南路315号楚雄彝族自治州人民医院院本部",
+          "location": "101.545256,25.029205",
+          "adcode": "532301",
+          "typecode": "090101"
+        },
+        {
+          "name": "楚雄彝族自治州人民医院院本部发热门诊",
+          "address": "鹿城南路315号楚雄彝族自治州人民医院院本部",
+          "location": "101.544291,25.028609",
+          "adcode": "532301",
+          "typecode": "090101"
+        }
+      ],
+      "status": "ROUTE_CANDIDATE_ONLY"
+    },
+    "C01new": {
+      "name": "楚雄州人民医院新区院区",
+      "source": "https://www.cxs.gov.cn/info/9125/850039.htm",
+      "chosen": null,
+      "candidates": [
+        {
+          "name": "楚雄彝族自治州人民医院新区医院急诊科",
+          "address": "彝海南路楚雄彝族自治州人民医院新区医院",
+          "location": "101.576782,25.002829",
+          "adcode": "532301",
+          "typecode": "090101"
+        },
+        {
+          "name": "楚雄市人民医院新区医院急诊科",
+          "address": "德运东路124号J5栋楚雄市人民医院新区医院",
+          "location": "101.526745,25.061869",
+          "adcode": "532301",
+          "typecode": "090100"
+        },
+        {
+          "name": "楚雄彝族自治州人民医院新区医院",
+          "address": "彝海南路",
+          "location": "101.575755,25.001843",
+          "adcode": "532301",
+          "typecode": "090100"
+        },
+        {
+          "name": "楚雄市人民医院新区医院",
+          "address": "德运东路124号J5栋",
+          "location": "101.526728,25.062249",
+          "adcode": "532301",
+          "typecode": "090100"
+        },
+        {
+          "name": "楚雄彝族自治州人民医院新区医院儿童医学中心",
+          "address": "鹿城镇彝海南路人民医院新区医院儿童医学中心四楼",
+          "location": "101.573675,25.002375",
+          "adcode": "532301",
+          "typecode": "090101"
+        },
+        {
+          "name": "楚雄彝族自治州人民医院新区医院住院部",
+          "address": "彝海南路楚雄彝族自治州人民医院新区医院",
+          "location": "101.575542,25.002493",
+          "adcode": "532301",
+          "typecode": "090101"
+        },
+        {
+          "name": "楚雄州人民医院新区学生公寓",
+          "address": "八一路与五一街交叉口东100米",
+          "location": "101.545150,25.030050",
+          "adcode": "532301",
+          "typecode": "120303"
+        },
+        {
+          "name": "楚雄州人民医院新区医院-新区门诊医技楼",
+          "address": "鹿城镇彝海南路180号楚雄州人民医院新区门诊医技楼",
+          "location": "101.576220,25.002645",
+          "adcode": "532301",
+          "typecode": "090000"
+        },
+        {
+          "name": "楚雄彝族自治州人民医院新区医院儿科",
+          "address": "鹿城镇荷花村人民医院新区医院儿童医学中心住院部9楼33号床",
+          "location": "101.574010,25.002528",
+          "adcode": "532301",
+          "typecode": "090101"
+        },
+        {
+          "name": "楚雄州人民医院新区医院-发热门诊",
+          "address": "彝海南路楚雄彝族自治州人民医院新区医院",
+          "location": "101.576197,25.002649",
+          "adcode": "532301",
+          "typecode": "090000"
+        },
+        {
+          "name": "楚雄州人民医院新区工会驿站",
+          "address": "彝海南路180号楚雄州人民医院新区门诊医技楼一楼",
+          "location": "101.576242,25.002631",
+          "adcode": "532301",
+          "typecode": "130400"
+        },
+        {
+          "name": "楚雄州人民医院新区医院小吃",
+          "address": "下富线与彝海南路交叉口南200米",
+          "location": "101.576375,25.002625",
+          "adcode": "532301",
+          "typecode": "050100"
+        },
+        {
+          "name": "楚雄金裕酒店(楚雄州人民医院新区医院店)",
+          "address": "彝海街道办事处青龙社区居民委员会民生路青龙苑91号",
+          "location": "101.575950,24.995643",
+          "adcode": "532301",
+          "typecode": "100000"
+        },
+        {
+          "name": "楚雄市人民医院门诊",
+          "address": "东瓜镇德运东路124号J5栋人民医院新区医院门诊三楼",
+          "location": "101.526595,25.062155",
+          "adcode": "532301",
+          "typecode": "090100"
+        },
+        {
+          "name": "楚雄彝族自治州人民医院住院医师规范化培训基地",
+          "address": "楚雄彝族自治州人民医院新区医院内",
+          "location": "101.574107,25.001635",
+          "adcode": "532301",
+          "typecode": "141400"
+        }
+      ],
+      "status": "UNRESOLVED"
+    },
+    "R01old": {
+      "name": "德宏州人民医院老院区",
+      "source": "https://www.dayi.org.cn/hospital/1156281?from=sg",
+      "chosen": {
+        "name": "德宏傣族景颇族自治州人民医院急诊科",
+        "address": "勇罕街13号德宏傣族景颇族自治州人民医院",
+        "location": "98.585722,24.428291",
+        "adcode": "533103",
+        "typecode": "090101"
+      },
+      "candidates": [
+        {
+          "name": "德宏傣族景颇族自治州人民医院急诊科",
+          "address": "勇罕街13号德宏傣族景颇族自治州人民医院",
+          "location": "98.585722,24.428291",
+          "adcode": "533103",
+          "typecode": "090101"
+        },
+        {
+          "name": "德宏傣族景颇族自治州人民医院",
+          "address": "勇罕街13号",
+          "location": "98.585649,24.428927",
+          "adcode": "533103",
+          "typecode": "090101"
+        },
+        {
+          "name": "德宏傣族景颇族自治州人民医院综合服务楼",
+          "address": "勇罕街13附1号附近",
+          "location": "98.584875,24.429469",
+          "adcode": "533103",
+          "typecode": "090101"
+        },
+        {
+          "name": "德宏傣族景颇族自治州人民医院便民门诊",
+          "address": "勇罕街13号德宏傣族景颇族自治州人民医院",
+          "location": "98.585775,24.429475",
+          "adcode": "533103",
+          "typecode": "090101"
+        },
+        {
+          "name": "德宏傣族景颇族自治州人民医院发热门诊",
+          "address": "勇罕街13号德宏傣族景颇族自治州人民医院",
+          "location": "98.585723,24.428951",
+          "adcode": "533103",
+          "typecode": "090101"
+        },
+        {
+          "name": "德宏傣族景颇族自治州人民医院创伤中心",
+          "address": "勇罕街13号德宏傣族景颇族自治州人民医院",
+          "location": "98.584862,24.428454",
+          "adcode": "533103",
+          "typecode": "090101"
+        },
+        {
+          "name": "德宏傣族景颇族自治州人民医院传染病中心",
+          "address": "勇罕街13号德宏傣族景颇族自治州人民医院",
+          "location": "98.585256,24.428648",
+          "adcode": "533103",
+          "typecode": "090101"
+        },
+        {
+          "name": "德宏傣族景颇族自治州人民医院外科住院大楼",
+          "address": "勇罕街13号德宏傣族景颇族自治州人民医院",
+          "location": "98.585756,24.429506",
+          "adcode": "533103",
+          "typecode": "090101"
+        },
+        {
+          "name": "德宏傣族景颇族自治州人民医院职工服务中心",
+          "address": "勇罕街13号附2号",
+          "location": "98.585091,24.429767",
+          "adcode": "533103",
+          "typecode": "060200"
+        },
+        {
+          "name": "德宏傣族景颇族自治州人民医院内科大楼",
+          "address": "勇罕街13号德宏傣族景颇族自治州人民医院",
+          "location": "98.585975,24.428475",
+          "adcode": "533103",
+          "typecode": "090101"
+        },
+        {
+          "name": "德宏傣族景颇族自治州人民医院卒中中心",
+          "address": "勇罕街13号德宏傣族景颇族自治州人民医院",
+          "location": "98.585025,24.428825",
+          "adcode": "533103",
+          "typecode": "090101"
+        },
+        {
+          "name": "德宏傣族景颇族自治州人民医院胸痛中心",
+          "address": "勇罕街13号德宏傣族景颇族自治州人民医院",
+          "location": "98.585688,24.428271",
+          "adcode": "533103",
+          "typecode": "090101"
+        }
+      ],
+      "status": "ROUTE_CANDIDATE_ONLY"
+    },
+    "R01new": {
+      "name": "德宏州人民医院西院区",
+      "source": "https://www.edehong.com/dehongyaowen/2025/1201/236583.html",
+      "chosen": null,
+      "candidates": [],
+      "status": "UNRESOLVED"
+    },
+    "ZT01": {
+      "name": "昭通市第一人民医院",
+      "source": "https://www.cqspb.gov.cn/bm/qybj_64217/zhgl_64237/202101/t20210129_8842205.html",
+      "chosen": {
+        "name": "昭通市第一人民医院急诊科",
+        "address": "医卫路267号附92号",
+        "location": "103.730928,27.339255",
+        "adcode": "530602",
+        "typecode": "090101"
+      },
+      "candidates": [
+        {
+          "name": "昭通市第一人民医院急诊科",
+          "address": "医卫路267号附92号",
+          "location": "103.730928,27.339255",
+          "adcode": "530602",
+          "typecode": "090101"
+        },
+        {
+          "name": "昭通市第一人民医院",
+          "address": "医卫路35号",
+          "location": "103.729214,27.339193",
+          "adcode": "530602",
+          "typecode": "090101"
+        },
+        {
+          "name": "昭通市第一人民医院-发热门诊",
+          "address": "医卫路35号昭通市第一人民医院",
+          "location": "103.728455,27.338538",
+          "adcode": "530602",
+          "typecode": "090000"
+        },
+        {
+          "name": "昭通市第一人民医院高压氧科",
+          "address": "医卫路35号昭通市第一人民医院",
+          "location": "103.728941,27.338787",
+          "adcode": "530602",
+          "typecode": "090101"
+        },
+        {
+          "name": "昭通市第一人民医院放射科",
+          "address": "医卫路35号附529号",
+          "location": "103.730475,27.339625",
+          "adcode": "530602",
+          "typecode": "090101"
+        },
+        {
+          "name": "昭通市第一人民医院感染病科",
+          "address": "医卫路35号昭通市第一人民医院",
+          "location": "103.728175,27.340275",
+          "adcode": "530602",
+          "typecode": "090000"
+        }
+      ],
+      "status": "ROUTE_CANDIDATE_ONLY"
+    }
+  },
+  "routes": [
+    {
+      "area": "云南·楚雄市",
+      "origin": "101.546242,25.032945",
+      "origin_type": "previous government reference proxy except Yingjiang old-town sample",
+      "hospital": "楚雄州人民医院南路院区",
+      "hospital_id": "C01old",
+      "status": "ROUTE_OK",
+      "note": "Hospital candidate route only; campus 24h emergency status and historical grade require independent verification.",
+      "result": {
+        "distance_m": 694,
+        "duration_s": 279
+      },
+      "destination": "101.545275,25.029425"
+    },
+    {
+      "area": "云南·楚雄市",
+      "origin": "101.546242,25.032945",
+      "origin_type": "previous government reference proxy except Yingjiang old-town sample",
+      "hospital": "楚雄州人民医院新区院区",
+      "hospital_id": "C01new",
+      "status": "UNRESOLVED",
+      "note": "Hospital candidate route only; campus 24h emergency status and historical grade require independent verification."
+    },
+    {
+      "area": "云南·牟定县",
+      "origin": "101.546274,25.312125",
+      "origin_type": "previous government reference proxy except Yingjiang old-town sample",
+      "hospital": "楚雄州人民医院南路院区",
+      "hospital_id": "C01old",
+      "status": "ROUTE_OK",
+      "note": "Hospital candidate route only; campus 24h emergency status and historical grade require independent verification.",
+      "result": {
+        "distance_m": 47074,
+        "duration_s": 2573
+      },
+      "destination": "101.545275,25.029425"
+    },
+    {
+      "area": "云南·牟定县",
+      "origin": "101.546274,25.312125",
+      "origin_type": "previous government reference proxy except Yingjiang old-town sample",
+      "hospital": "楚雄州人民医院新区院区",
+      "hospital_id": "C01new",
+      "status": "UNRESOLVED",
+      "note": "Hospital candidate route only; campus 24h emergency status and historical grade require independent verification."
+    },
+    {
+      "area": "云南·姚安县",
+      "origin": "101.242378,25.503171",
+      "origin_type": "previous government reference proxy except Yingjiang old-town sample",
+      "hospital": "楚雄州人民医院南路院区",
+      "hospital_id": "C01old",
+      "status": "ROUTE_OK",
+      "note": "Hospital candidate route only; campus 24h emergency status and historical grade require independent verification.",
+      "result": {
+        "distance_m": 81612,
+        "duration_s": 3963
+      },
+      "destination": "101.545275,25.029425"
+    },
+    {
+      "area": "云南·姚安县",
+      "origin": "101.242378,25.503171",
+      "origin_type": "previous government reference proxy except Yingjiang old-town sample",
+      "hospital": "楚雄州人民医院新区院区",
+      "hospital_id": "C01new",
+      "status": "UNRESOLVED",
+      "note": "Hospital candidate route only; campus 24h emergency status and historical grade require independent verification."
+    },
+    {
+      "area": "云南·大姚县",
+      "origin": "101.337428,25.729588",
+      "origin_type": "previous government reference proxy except Yingjiang old-town sample",
+      "hospital": "楚雄州人民医院南路院区",
+      "hospital_id": "C01old",
+      "status": "ROUTE_OK",
+      "note": "Hospital candidate route only; campus 24h emergency status and historical grade require independent verification.",
+      "result": {
+        "distance_m": 102969,
+        "duration_s": 4776
+      },
+      "destination": "101.545275,25.029425"
+    },
+    {
+      "area": "云南·大姚县",
+      "origin": "101.337428,25.729588",
+      "origin_type": "previous government reference proxy except Yingjiang old-town sample",
+      "hospital": "楚雄州人民医院新区院区",
+      "hospital_id": "C01new",
+      "status": "UNRESOLVED",
+      "note": "Hospital candidate route only; campus 24h emergency status and historical grade require independent verification."
+    },
+    {
+      "area": "云南·南华县",
+      "origin": "101.283264,25.200182",
+      "origin_type": "previous government reference proxy except Yingjiang old-town sample",
+      "hospital": "楚雄州人民医院南路院区",
+      "hospital_id": "C01old",
+      "status": "ROUTE_OK",
+      "note": "Hospital candidate route only; campus 24h emergency status and historical grade require independent verification.",
+      "result": {
+        "distance_m": 41506,
+        "duration_s": 2456
+      },
+      "destination": "101.545275,25.029425"
+    },
+    {
+      "area": "云南·南华县",
+      "origin": "101.283264,25.200182",
+      "origin_type": "previous government reference proxy except Yingjiang old-town sample",
+      "hospital": "楚雄州人民医院新区院区",
+      "hospital_id": "C01new",
+      "status": "UNRESOLVED",
+      "note": "Hospital candidate route only; campus 24h emergency status and historical grade require independent verification."
+    },
+    {
+      "area": "云南·双柏县",
+      "origin": "101.643004,24.689528",
+      "origin_type": "previous government reference proxy except Yingjiang old-town sample",
+      "hospital": "楚雄州人民医院南路院区",
+      "hospital_id": "C01old",
+      "status": "ROUTE_OK",
+      "note": "Hospital candidate route only; campus 24h emergency status and historical grade require independent verification.",
+      "result": {
+        "distance_m": 55848,
+        "duration_s": 3075
+      },
+      "destination": "101.545275,25.029425"
+    },
+    {
+      "area": "云南·双柏县",
+      "origin": "101.643004,24.689528",
+      "origin_type": "previous government reference proxy except Yingjiang old-town sample",
+      "hospital": "楚雄州人民医院新区院区",
+      "hospital_id": "C01new",
+      "status": "UNRESOLVED",
+      "note": "Hospital candidate route only; campus 24h emergency status and historical grade require independent verification."
+    },
+    {
+      "area": "云南·芒市",
+      "origin": "98.588237,24.433727",
+      "origin_type": "previous government reference proxy except Yingjiang old-town sample",
+      "hospital": "德宏州人民医院老院区",
+      "hospital_id": "R01old",
+      "status": "ROUTE_OK",
+      "note": "Hospital candidate route only; campus 24h emergency status and historical grade require independent verification.",
+      "result": {
+        "distance_m": 1540,
+        "duration_s": 368
+      },
+      "destination": "98.585722,24.428291"
+    },
+    {
+      "area": "云南·芒市",
+      "origin": "98.588237,24.433727",
+      "origin_type": "previous government reference proxy except Yingjiang old-town sample",
+      "hospital": "德宏州人民医院西院区",
+      "hospital_id": "R01new",
+      "status": "UNRESOLVED",
+      "note": "Hospital candidate route only; campus 24h emergency status and historical grade require independent verification."
+    },
+    {
+      "area": "云南·梁河县",
+      "origin": "98.297472,24.805924",
+      "origin_type": "previous government reference proxy except Yingjiang old-town sample",
+      "hospital": "德宏州人民医院老院区",
+      "hospital_id": "R01old",
+      "status": "ROUTE_OK",
+      "note": "Hospital candidate route only; campus 24h emergency status and historical grade require independent verification.",
+      "result": {
+        "distance_m": 108730,
+        "duration_s": 6155
+      },
+      "destination": "98.585722,24.428291"
+    },
+    {
+      "area": "云南·梁河县",
+      "origin": "98.297472,24.805924",
+      "origin_type": "previous government reference proxy except Yingjiang old-town sample",
+      "hospital": "德宏州人民医院西院区",
+      "hospital_id": "R01new",
+      "status": "UNRESOLVED",
+      "note": "Hospital candidate route only; campus 24h emergency status and historical grade require independent verification."
+    },
+    {
+      "area": "云南·盈江县",
+      "origin": "97.932883,24.714943",
+      "origin_type": "previous government reference proxy except Yingjiang old-town sample",
+      "hospital": "德宏州人民医院老院区",
+      "hospital_id": "R01old",
+      "status": "ROUTE_OK",
+      "note": "Hospital candidate route only; campus 24h emergency status and historical grade require independent verification.",
+      "result": {
+        "distance_m": 119038,
+        "duration_s": 5913
+      },
+      "destination": "98.585722,24.428291"
+    },
+    {
+      "area": "云南·盈江县",
+      "origin": "97.932883,24.714943",
+      "origin_type": "previous government reference proxy except Yingjiang old-town sample",
+      "hospital": "德宏州人民医院西院区",
+      "hospital_id": "R01new",
+      "status": "UNRESOLVED",
+      "note": "Hospital candidate route only; campus 24h emergency status and historical grade require independent verification."
+    },
+    {
+      "area": "云南·陇川县",
+      "origin": "97.793593,24.183833",
+      "origin_type": "previous government reference proxy except Yingjiang old-town sample",
+      "hospital": "德宏州人民医院老院区",
+      "hospital_id": "R01old",
+      "status": "ROUTE_OK",
+      "note": "Hospital candidate route only; campus 24h emergency status and historical grade require independent verification.",
+      "result": {
+        "distance_m": 115945,
+        "duration_s": 5422
+      },
+      "destination": "98.585722,24.428291"
+    },
+    {
+      "area": "云南·陇川县",
+      "origin": "97.793593,24.183833",
+      "origin_type": "previous government reference proxy except Yingjiang old-town sample",
+      "hospital": "德宏州人民医院西院区",
+      "hospital_id": "R01new",
+      "status": "UNRESOLVED",
+      "note": "Hospital candidate route only; campus 24h emergency status and historical grade require independent verification."
+    },
+    {
+      "area": "云南·瑞丽市",
+      "origin": "97.855423,24.018377",
+      "origin_type": "previous government reference proxy except Yingjiang old-town sample",
+      "hospital": "德宏州人民医院老院区",
+      "hospital_id": "R01old",
+      "status": "ROUTE_OK",
+      "note": "Hospital candidate route only; campus 24h emergency status and historical grade require independent verification.",
+      "result": {
+        "distance_m": 100428,
+        "duration_s": 4890
+      },
+      "destination": "98.585722,24.428291"
+    },
+    {
+      "area": "云南·瑞丽市",
+      "origin": "97.855423,24.018377",
+      "origin_type": "previous government reference proxy except Yingjiang old-town sample",
+      "hospital": "德宏州人民医院西院区",
+      "hospital_id": "R01new",
+      "status": "UNRESOLVED",
+      "note": "Hospital candidate route only; campus 24h emergency status and historical grade require independent verification."
+    },
+    {
+      "area": "云南·巧家县",
+      "origin": "102.930074,26.909106",
+      "origin_type": "previous government reference proxy except Yingjiang old-town sample",
+      "hospital": "昭通市第一人民医院",
+      "hospital_id": "ZT01",
+      "status": "ROUTE_OK",
+      "note": "Hospital candidate route only; campus 24h emergency status and historical grade require independent verification.",
+      "result": {
+        "distance_m": 164267,
+        "duration_s": 10505
+      },
+      "destination": "103.730928,27.339255"
+    }
+  ],
+  "scope": "evidence only; no formal scores or workbook changes; Luhe retained unknown due hospital type conflict"
+}
