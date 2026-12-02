@@ -1,0 +1,66 @@
+name: Anju final cross-region medical gap check 20261202
+on:
+  push:
+    branches: [anju-production-pharmacy-20261125]
+    paths: [".github/workflows/anju-medical-cross-region-gap-20261202.yml"]
+permissions:
+  contents: write
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      AMAP_WEB_KEY: ${{ secrets.AMAP_WEB_SERVICE_KEY || secrets.AMAP_WEB_KEY || secrets.AMAP_KEY }}
+      ANJU_MAX_REQUESTS: "35"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check remaining cross-region candidates
+        run: |
+          PYTHONPATH=anju/scripts python - <<'PY'
+          import hospital_access_110 as api
+          import json,pathlib,datetime,math,re
+          baseline=json.loads(pathlib.Path("anju/results/hospital_access_110/latest.json").read_text())
+          origins={r["area"]:r["reference_point_gcj02"] for r in baseline["rows"]}
+          specs=[
+            ("广东·陆河县","普宁市人民医院","445281",["普宁市人民医院急诊医学科","普宁市人民医院"],["流沙大道","30号"],["普宁市人民医院"],"https://www.pnsrmyy.com/article/index/1","https://www.pnsrmyy.com/article/view/217"),
+            ("云南·巧家县","攀枝花市中心医院华山院区","510402",["攀枝花市中心医院华山院区急诊","攀枝花市中心医院"],["益康街","华山"],["攀枝花市中心医院"],"https://ztb.cpch1965.cn/article/detail?id=1084765735567310849","https://www.cpch1965.cn/sys-nd/4626.html"),
+            ("云南·巧家县","凉山州第一人民医院顺城街院区","513401",["凉山州第一人民医院顺城街急诊","凉山州第一人民医院院本部"],["顺城街"],["第一人民医院","州一医院"],"https://www.zgdbjz.org.cn/Home/Guids/newlist/id/274.dbjz","https://sj.syakc.com/show.php?classid=20&id=2665")
+          ]
+          rows=[]
+          for area,name,ad,queries,addr,names,grade,emergency in specs:
+            cand={}
+            for query in queries:
+              d,e=api.amap_json("/v5/place/text",{"keywords":query,"region":ad,"city_limit":"true","page_size":"25","page_num":"1"})
+              for p in (d or {}).get("pois",[]):
+                n=str(p.get("name",""));a=str(p.get("address",""));loc=str(p.get("location",""))
+                if str(p.get("adcode"))!=ad or not re.fullmatch(r"\d{1,3}\.\d+,\d{1,2}\.\d+",loc):continue
+                if not any(x in n for x in names) or not any(x in a+n for x in addr):continue
+                if any(x in n for x in ("停车","家属","体检","健康管理","门诊部","住院楼","药房","公交","建设中","食堂")):continue
+                if "急诊" not in n and not str(p.get("typecode","")).startswith("0901"):continue
+                cand[p.get("id") or n+loc]={k:p.get(k,"") for k in ("name","address","location","adcode","typecode")}
+            allc=list(cand.values());em=[p for p in allc if "急诊" in p["name"]];pool=em or allc
+            def dist(a,b):
+              x,y=map(float,a.split(","));u,v=map(float,b.split(","));return math.hypot((x-u)*111.32*math.cos(math.radians((y+v)/2)),(y-v)*111.32)
+            chosen=sorted(pool,key=lambda p:("急诊" not in p["name"],len(p["name"])))[0] if pool and max(dist(p["location"],q["location"]) for p in pool for q in pool)<=0.8 else None
+            r={"area":area,"hospital":name,"grade_url":grade,"emergency_url":emergency,"origin":origins[area],"origin_type":"existing government reference proxy","candidates":allc,"chosen":chosen,"status":"UNRESOLVED"}
+            if chosen:
+              result,err=api.route(origins[area],chosen["location"])
+              r.update(status=err or "ROUTE_OK",result=result)
+            rows.append(r)
+          out=pathlib.Path("anju/results/medical_cross_region_gap_20261202/latest.json");out.parent.mkdir(parents=True,exist_ok=True)
+          out.write_text(json.dumps({"utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"requests":api.REQUESTS,"halt":api.HALT,"rows":rows,"scope":"candidate routes only, no formal workbook or grade changes"},ensure_ascii=False,indent=2))
+          print(json.dumps({"requests":api.REQUESTS,"rows":rows},ensure_ascii=False))
+          PY
+      - name: Persist evidence only
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          f=anju/results/medical_cross_region_gap_20261202/latest.json
+          if [ -f "$f" ]; then
+            git add "$f"
+            if ! git diff --cached --quiet; then
+              git commit -m 'Persist final cross-region medical candidate routes only'
+              git push origin HEAD:anju-production-pharmacy-20261125
+            fi
+          fi
