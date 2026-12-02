@@ -1,0 +1,99 @@
+name: Anju final targeted medical route verification 20261202
+on:
+  push:
+    branches: [anju-production-pharmacy-20261125]
+    paths: [".github/workflows/anju-final-medical-route-verification-20261202.yml"]
+permissions:
+  contents: write
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      AMAP_WEB_KEY: ${{ secrets.AMAP_WEB_SERVICE_KEY || secrets.AMAP_WEB_KEY || secrets.AMAP_KEY }}
+      ANJU_MAX_REQUESTS: "70"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify exact campus routes only
+        run: |
+          PYTHONPATH=anju/scripts python - <<'PY'
+          import hospital_access_110 as api
+          import pathlib,json,datetime,re,math
+          src=json.loads(pathlib.Path("anju/results/residential_evidence_closure_20261202/latest.json").read_text())
+          audit=json.loads(pathlib.Path("anju/results/oldtown_spatial_audit_20261202/latest.json").read_text())
+          master=json.loads(pathlib.Path("anju/results/hospital_access_110/hospital_master.json").read_text())
+          H={x["id"]:x for x in master["rows"]}
+          anchors=[r for r in src["rows"] if r.get("center")]
+          for r in audit["rows"]:
+            if r["area"] in ("云南·沾益区","云南·泸水市","浙江·温岭市","云南·石屏县"):
+              for t in r["oldtown_targets"]:
+                if t.get("center"):anchors.append({"area":r["area"],"anchor":t["query"],"center":t["center"]})
+          specs={
+            "DALI3":("大理州人民医院新院区","532901",["大理州人民医院新院区急诊","云南省滇西中心医院","大理白族自治州人民医院新院区"],["人民南路22号","人民南路"],["新院区","主院区","滇西中心医院"],"https://www.sohu.com/a/980671019_121123756"),
+            "DALI2":("大理市第二人民医院","532901",["大理市第二人民医院急诊科","大理市第二人民医院"],["复兴路580号","复兴路"],["大理市第二人民医院"],"https://ncaids.chinacdc.cn/sjb/jcjg_10324/zyzxjcmz_11141/202411/t20241111_302500.htm"),
+            "H01":("云南省滇南中心医院","532501",["云南省滇南中心医院急诊","云南省滇南中心医院"],["锡缘路1号","锡缘路"],["滇南中心医院"],"https://www.hh.gov.cn/info/11781/733722.htm"),
+            "Q01":("云南省曲靖中心医院","530302",["云南省曲靖中心医院急诊","曲靖市第一人民医院"],["胜峰西路819号","胜峰西路"],["曲靖中心医院","曲靖市第一人民医院"],"https://www.ynqjch.cn/channels/971.html"),
+            "B01E":("保山市人民医院东院区","530502",["保山市人民医院东院区急诊","保山市人民医院东院区"],["青阳路","龙泉路"],["东院区"],"https://www.ynbsyy.com/yygk/yydt.htm")
+          }
+          def coord(x):
+            return bool(re.fullmatch(r"\d{1,3}\.\d+,\d{1,2}\.\d+",str(x or "")))
+          def km(a,b):
+            x,y=map(float,a.split(","));u,v=map(float,b.split(","))
+            return math.hypot((x-u)*111.32*math.cos(math.radians((y+v)/2)),(y-v)*111.32)
+          dest={}
+          for key,(name,ad,queries,addresses,names,url) in specs.items():
+            candidates={}
+            for q in queries:
+              data,err=api.amap_json("/v5/place/text",{"keywords":q,"region":ad,"city_limit":"true","page_size":"25","page_num":"1"})
+              for p in (data or {}).get("pois",[]):
+                n=p.get("name","");a=p.get("address","")
+                if str(p.get("adcode"))!=ad or not coord(p.get("location")) or not any(v in n for v in names) or any(v in n for v in ("停车场","体检","药房","住院楼","食堂","家属","公交","便利店","旧院","老院")):continue
+                if not isinstance(a,str):continue
+                # Explicit new-campus name plus matching address, or exact street number.
+                if not any(v in a for v in addresses):continue
+                if key=="DALI3" and "22号" not in a and not any(v in n for v in ("新院区","滇西中心医院","主院区")):continue
+                candidates[p.get("id") or n+p["location"]]={k:p.get(k,"") for k in ("name","address","location","typecode","adcode")}
+            vals=list(candidates.values()); chosen=None
+            if vals:
+              emergency=[p for p in vals if "急诊" in p["name"]]
+              pool=emergency or vals
+              if max(km(p["location"],q["location"]) for p in pool for q in pool)<=0.6:
+                chosen=sorted(pool,key=lambda p:("急诊" not in p["name"],len(p["name"])))[0]
+            # Previously verified main hospital POI, with identical published campus address; exclude other functions.
+            if not chosen and key=="H01":
+              ps=[p for p in H["H01"]["candidate_pois"] if p["name"]=="云南省滇南中心医院" and "锡缘路1号" in p["address"] and coord(p["location"])]
+              if len(ps)==1:chosen=ps[0]
+            if not chosen and key=="B01E":
+              ps=[p for p in H["B01"]["candidate_pois"] if p["name"]=="保山市人民医院(东院区)" and "青阳路" in p["address"] and coord(p["location"])]
+              if len(ps)==1:chosen=ps[0]
+            dest[key]={"name":name,"source":url,"status":"RESOLVED_CAMPUS" if chosen else "UNRESOLVED_CAMPUS","chosen":chosen,"candidates":vals}
+          mapping={"云南·大理市":["DALI3","DALI2"],"云南·隆阳区":["B01E"],"云南·蒙自市":["H01"],"云南·建水县":["H01"],"云南·沾益区":["Q01"]}
+          results=[]
+          for r in anchors:
+            for k in mapping.get(r["area"],[]):
+              h=dest[k];item={"area":r["area"],"anchor":r["anchor"],"origin":r["center"],"hospital":h["name"],"status":h["status"]}
+              if h["chosen"]:
+                result,err=api.route(r["center"],h["chosen"]["location"])
+                item.update(status=err or "ROUTE_OK",result=result,destination=h["chosen"]["location"])
+              results.append(item)
+          p=pathlib.Path("anju/results/final_medical_route_verification_20261202/latest.json")
+          p.parent.mkdir(parents=True,exist_ok=True)
+          p.write_text(json.dumps({"utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"requests":api.REQUESTS,"halt":api.HALT,"destinations":dest,"routes":results,"scope":"evidence only; no score or workbook changes"},ensure_ascii=False,indent=2))
+          print(json.dumps({"requests":api.REQUESTS,"halt":api.HALT,"routes":results},ensure_ascii=False))
+          PY
+      - name: Persist diagnostic evidence only
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          f=anju/results/final_medical_route_verification_20261202/latest.json
+          if [ -f "$f" ]; then
+            git add "$f"
+            if ! git diff --cached --quiet; then
+              git commit -m 'Persist final targeted medical route evidence only'
+              git push origin HEAD:anju-production-pharmacy-20261125
+            fi
+          fi
