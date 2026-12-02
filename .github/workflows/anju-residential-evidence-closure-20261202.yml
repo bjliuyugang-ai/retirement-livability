@@ -1,0 +1,103 @@
+name: Anju targeted residential evidence closure 20261202
+on:
+  push:
+    branches: [anju-production-pharmacy-20261125]
+    paths: [".github/workflows/anju-residential-evidence-closure-20261202.yml"]
+permissions:
+  contents: write
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      AMAP_WEB_KEY: ${{ secrets.AMAP_WEB_SERVICE_KEY || secrets.AMAP_WEB_KEY || secrets.AMAP_KEY }}
+      ANJU_MAX_REQUESTS: "160"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collect targeted evidence only
+        run: |
+          PYTHONPATH=anju/scripts python - <<'PY'
+          import hospital_access_110 as api
+          import json, pathlib, math, datetime
+          src=json.loads(pathlib.Path("anju/results/oldtown_spatial_audit_20261202/latest.json").read_text())
+          rows={r["area"]:r for r in src["rows"]}
+          # Named residential/community anchors, selected from previous raw POI evidence, never by resulting score.
+          specs=[
+            ("云南·大理市","下关西大街社区","西大街社区","龙溪路1号"),
+            ("云南·大理市","古城北门生活区","大理古城北门大菜市场",""),
+            ("云南·隆阳区","兰城路下巷街",None,""),
+            ("云南·蒙自市","义正路",None,""),
+            ("云南·永平县","老街社区","永平县博南镇老街社区居委会",""),
+            ("云南·通海县","古城东路14号","通海县农业局","古城东路14号"),
+            ("云南·建水县","临安路古城","建水县水务局","临安路434号"),
+            ("云南·盈江县","勐腊路86号","盈江县政务服务中心交警大队分中心","勐腊路86号")
+          ]
+          hospital_specs={
+            "云南·大理市":[("大理州人民医院新院区","大理市","大理市下关人民南路22号","人民南路22号"),("大理市第二人民医院","大理市","大理市古城复兴路580号","复兴路580号")],
+            "云南·隆阳区":[("保山市人民医院西院区","保山市","保山市隆阳区保岫西路94号","保岫西路94号"),("保山市人民医院东院区","保山市","保山市隆阳区青阳路与龙泉路交叉口","青阳路")],
+            "云南·蒙自市":[("红河州第一人民医院滇南中心医院","个旧市","个旧市大屯街道锡缘路1号","锡缘路1号"),("蒙自市人民医院","蒙自市","蒙自市天马路89号","天马路89号")]
+          }
+          types={"market":"060700","supermarket":"060400","convenience":"060200","pharmacy":"090601","park":"110101","garden":"110103","square":"110105","housing":"120302"}
+          def loc(s):
+            try: return tuple(map(float,s.split(",")))
+            except: return None
+          def delta(a,b):
+            x,y=loc(a); xx,yy=loc(b)
+            return math.hypot((x-xx)*111.32*math.cos(math.radians((y+yy)/2)),(y-yy)*111.32)
+          out=[]
+          for area,label,name,address in specs:
+            r=rows[area]; ad=r["adcode"]
+            item={"area":area,"anchor":label,"origin_type":"diagnostic community or local landmark; not a specific dwelling","government_origin":r["government_origin"],"counts":{},"routes":[]}
+            if name:
+              ps=[p for t in r["oldtown_targets"] for p in t.get("candidate_pois",[]) if p.get("name")==name and (not address or address in p.get("address","")) and loc(p.get("location",""))]
+              if len(ps)!=1: item["status"]="UNRESOLVED_EXACT_POI";out.append(item);continue
+              center=ps[0]["location"];item["anchor_evidence"]=ps[0]
+            else:
+              ts=[t for t in r["oldtown_targets"] if t["status"]=="DIAGNOSTIC_LOCATION"]
+              if len(ts)!=1: item["status"]="UNRESOLVED_PRIOR_ANCHOR";out.append(item);continue
+              center=ts[0]["center"];item["anchor_evidence"]=ts[0].get("matched_poi",{})
+            item.update(status="ANCHOR_RESOLVED",center=center,displacement_km=round(delta(center,r["government_origin"]),3))
+            for k,code in types.items():
+              seen={}; errors=[]; saturated=False
+              # Up to two pages, positive lower bounds; same spatial radii as prior diagnostic.
+              for page in range(1,3):
+                d,e=api.amap_json("/v5/place/around",{"location":center,"radius":"2000" if k=="housing" else "1000","types":code,"page_size":"25","page_num":str(page)})
+                if e: errors.append(e);break
+                ps=(d or {}).get("pois") or []
+                for p in ps:
+                  n=p.get("name","")
+                  if str(p.get("adcode"))!=str(ad) or not loc(p.get("location","")) or not str(p.get("typecode","")).startswith(code) or any(w in n for w in ("停车场","出入口","售楼","规划","建设中","批发物流","物流园")):continue
+                  seen[p.get("id") or n+p["location"]]={a:p.get(a,"") for a in ("name","id","address","location","typecode")}
+                if len(ps)<25:break
+                if page==2:saturated=True
+              item["counts"][k]={"observed":len(seen),"saturated":saturated,"status":"POSITIVE_LOWER_BOUND" if seen else "UNKNOWN_NOT_DETECTED","errors":errors,"pois":list(seen.values())}
+            for hn,city,addr,expected in hospital_specs.get(area,[]):
+              d,e=api.amap_json("/v3/geocode/geo",{"address":addr,"city":city})
+              gs=[g for g in (d or {}).get("geocodes",[]) if loc(g.get("location","")) and expected in g.get("formatted_address","") and g.get("level") in ("门牌号","兴趣点","POI","道路交叉路口")]
+              route={"hospital":hn,"address":addr,"geocode_candidates":gs,"status":"UNRESOLVED_ADDRESS"}
+              if len(gs)==1:
+                result,err=api.route(center,gs[0]["location"])
+                route.update(status=err or "ROUTE_OK",result=result,destination=gs[0]["location"])
+              item["routes"].append(route)
+            out.append(item)
+          p=pathlib.Path("anju/results/residential_evidence_closure_20261202/latest.json")
+          p.parent.mkdir(parents=True,exist_ok=True)
+          p.write_text(json.dumps({"utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"requests":api.REQUESTS,"halt":api.HALT,"rows":out,"scope":"diagnostic evidence only; no rating/workbook writes"},ensure_ascii=False,indent=2))
+          print(json.dumps({"requests":api.REQUESTS,"halt":api.HALT,"anchors":[{"area":r["area"],"anchor":r["anchor"],"status":r["status"],"routes":[x["status"] for x in r["routes"]]} for r in out]},ensure_ascii=False))
+          PY
+      - name: Persist evidence only
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          f=anju/results/residential_evidence_closure_20261202/latest.json
+          if [ -f "$f" ]; then
+            git add "$f"
+            if ! git diff --cached --quiet; then
+              git commit -m 'Persist residential evidence closure only'
+              git push origin HEAD:anju-production-pharmacy-20261125
+            fi
+          fi
