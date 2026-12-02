@@ -1,0 +1,153 @@
+{
+  "schema": "anju_medical_correction_evidence_v1",
+  "date": "2026-12-02",
+  "baseline": "退休宜居城市_第二阶段完整数据及评价终版_V1.1_20261202.xlsx",
+  "freeze": "正式终表、评分阈值、评分、评级及排序全部冻结；本记录仅证据候选与裁决",
+  "priority_local": [
+    {
+      "area": "云南·弥渡县",
+      "hospital": "弥渡县人民医院",
+      "grade": "二甲综合",
+      "emergency": "承担县域急救及危重症抢救；五大急救中心通过省级验收的招聘资料",
+      "status": "本地等级及急救证据候选；24小时制度待核",
+      "urls": [
+        "https://mh.bohe.cn/hospital_36941/yyjs.html",
+        "https://3g.kq36.com/25/5b036a838cae4dc996fd8c8e91f44c6e"
+      ]
+    },
+    {
+      "area": "云南·五华区",
+      "hospital": "昆明医科大学第一附属医院西昌路院区",
+      "grade": "三甲综合",
+      "emergency": "第三方医院资料24小时应诊；西昌路295号属五华区",
+      "status": "等级及急诊证据候选，保留第三方属性",
+      "urls": [
+        "https://www.dayi.org.cn/hospital/1127502",
+        "https://m.kunming.cn/news/c/2022-10-01/13605588.shtml",
+        "https://ynswsjkw.yn.gov.cn/html/2020/gongzuodongtai_0307/7318.html"
+      ]
+    },
+    {
+      "area": "云南·西山区",
+      "hospital": "云南省第一人民医院（金碧路157号）",
+      "grade": "三甲综合",
+      "emergency": "官网列急诊内科和急诊创伤外科；第三方资料24小时服务",
+      "status": "等级和急诊证据候选，24小时来源保留第三方属性",
+      "urls": [
+        "https://www.ynpfph.cn/",
+        "https://www.ynpfph.cn/info/c/216.html",
+        "https://js.guahaoe.com/department/98601f63-c720-11e1-913c-5cf9dd2e7135000",
+        "https://ynswsjkw.yn.gov.cn/html/2026/gongshigonggao_0630/4025138.html"
+      ]
+    },
+    {
+      "area": "云南·盘龙区",
+      "hospital": "昆明市第一人民医院甘美医院（北京路1228号）",
+      "grade": "三甲综合医院北院区",
+      "emergency": "云南省急救中心正式列甘美医院急救站；既有公开报道24小时急诊",
+      "status": "等级及急救站点证据候选；报道时间较早，24小时现状待核",
+      "urls": [
+        "https://www.yunnan120.cn/info/c/66.html",
+        "https://www.dayi.org.cn/hospital/4923.html",
+        "https://m.kunming.cn/news/c/2020-12-31/13126764.shtml"
+      ]
+    },
+    {
+      "area": "云南·砚山县",
+      "hospital": "砚山县人民医院",
+      "grade": "二甲综合（第三方简介）",
+      "emergency": "设急诊科、120科和重症医学科",
+      "status": "本地等级及急诊证据候选；现行等级与24小时制度待核",
+      "urls": [
+        "https://www.haodf.com/hospital/6972089774/jieshao.html"
+      ]
+    },
+    {
+      "area": "云南·官渡区",
+      "hospital": "昆明市官渡区人民医院",
+      "grade": "二甲综合",
+      "emergency": "医院官方明确24小时绿色通道和多科急诊服务",
+      "status": "官方本地等级及24小时急诊证据齐全；更高等级医院仍可比较",
+      "urls": [
+        "https://kmsgdqrmyy.org.cn/list8p1",
+        "https://www.kmsgdqrmyy.org.cn/list232p1",
+        "https://www.kmsgdqrmyy.org.cn/list.aspx?cid=283&page=1"
+      ]
+    },
+    {
+      "area": "四川·西区",
+      "hospital": "攀枝花市第二人民医院",
+      "grade": "三乙综合",
+      "emergency": "医院官网列急诊科；开展急诊急救及养老双向转诊",
+      "status": "官方等级、急诊科证据齐全；24小时制度待核",
+      "urls": [
+        "https://www.pzheyy.cn/index/",
+        "https://www.pzheyy.cn/index/lists/40",
+        "https://www.pzheyy.cn/"
+      ]
+    },
+    {
+      "area": "福建·洛江区",
+      "hospital": "泉州市洛江区医院（马甲镇南街14号）",
+      "grade": null,
+      "emergency": "2026年泉州市卫健委明确列入中心城区急救网络；区政府曾列急诊科",
+      "status": "急救证据已取得，医院等级及成熟居住区可达性仍未知",
+      "urls": [
+        "https://health.quanzhou.gov.cn/xwzx/tzgg/202603/t20260319_3276065.htm",
+        "https://www.qzlj.gov.cn/zwgk/zdgkxx/jbylws/glyljgfwzn/201901/t20190103_1820284.htm"
+      ]
+    }
+  ],
+  "route_gap_groups": [
+    {
+      "hospital": "楚雄州人民医院",
+      "areas": [
+        "楚雄市",
+        "牟定县",
+        "姚安县",
+        "大姚县",
+        "南华县",
+        "双柏县"
+      ],
+      "status": "三甲等级和南路、新区院区地址确认；急诊院区及车程待回执",
+      "urls": [
+        "https://www.cxs.gov.cn/info/9125/850039.htm",
+        "https://csp.ncmi.cn/UsersInfo/UserUnit/UserUnitDetailWeb?uid=02438"
+      ]
+    },
+    {
+      "hospital": "德宏州人民医院",
+      "areas": [
+        "芒市",
+        "梁河县",
+        "盈江县",
+        "陇川县",
+        "瑞丽市"
+      ],
+      "status": "三甲及老院地址有证据，新院门诊已开诊但不能推断急诊已运行；路线待回执",
+      "urls": [
+        "https://www.dayi.org.cn/hospital/1156281?from=sg",
+        "https://www.edehong.com/dehongyaowen/2025/1201/236583.html"
+      ]
+    },
+    {
+      "area": "广东·陆河县",
+      "candidate": "普宁市人民医院",
+      "status": "国家卒中平台确认三甲综合；跨市路线待测；深汕中医医院类型冲突，不直接纳入",
+      "urls": [
+        "https://csp.bibd.org.cn/WebManage/StrokeRecognition/CzdtUUDetailWeb?uid=20166",
+        "https://www.shanwei.gov.cn/swswsj/gkmlpt/content/1/1087/post_1087204.html"
+      ]
+    },
+    {
+      "area": "云南·巧家县",
+      "candidate": "昭通市第一人民医院",
+      "status": "2021官方医保名单三甲；当前院区及等级需复核；仅路线候选",
+      "urls": [
+        "https://www.cqspb.gov.cn/bm/qybj_64217/zhgl_64237/202101/t20210129_8842205.html"
+      ]
+    }
+  ],
+  "route_job_commit": "e6fe6f9fcd6512adee466cd2d9b5abda31a2d125",
+  "route_job_status": "提交，未收到结果"
+}
