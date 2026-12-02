@@ -1,0 +1,317 @@
+{
+  "schema": "anju_local_hospital_batch_evidence_v1_2",
+  "date": "2026-12-02",
+  "baseline": "V1.1 frozen",
+  "scope": "Only evidence, no scores/thresholds/workbook edits; current local grade and 24h emergency must be adjudicated separately; 2020/2021 historic records do not establish current status",
+  "previous": [
+    "priority_local_and_route_gaps.json",
+    "cross_region_and_local_evidence_v1_1.json"
+  ],
+  "records": [
+    {
+      "area": "云南·江川区",
+      "hospital": "玉溪市江川区人民医院",
+      "grade": "二甲综合",
+      "grade_source": "https://www.yuxi.gov.cn/yxszfxxgk/tzgg1993/20250605/1605333.html",
+      "grade_date": "2025-06-05",
+      "grade_evidence": "市卫健委原始评审公示",
+      "emergency": "急诊、创伤、胸痛、卒中中心及ICU",
+      "emergency_source": "https://www.ynjc.gov.cn/jcqzfxxgk/wsjklyggqsydwygxx/20240819/1471788.html",
+      "explicit_24h_general_emergency": "unknown"
+    },
+    {
+      "area": "云南·通海县",
+      "hospital": "通海县人民医院",
+      "grade": "二甲综合",
+      "grade_source": "https://www.yuxi.gov.cn/yxszfxxgk/tzgg1993/20250605/1605333.html",
+      "grade_date": "2025-06-05",
+      "grade_evidence": "市卫健委原始评审公示",
+      "emergency": null,
+      "emergency_source": null,
+      "explicit_24h_general_emergency": "unknown"
+    },
+    {
+      "area": "云南·易门县",
+      "hospital": "易门县人民医院",
+      "grade": "二甲综合",
+      "grade_source": "https://www.yuxi.gov.cn/yxszfxxgk/tzgg1993/20250605/1605333.html",
+      "grade_date": "2025-06-05",
+      "grade_evidence": "市卫健委原始评审公示",
+      "emergency": "政府医院简介明确急危重症7×24h救治",
+      "emergency_source": "https://www.ym.gov.cn/ymxzfxxgk/ylwsymwjj/20230105/1409854.html",
+      "explicit_24h_general_emergency": "confirmed_2023"
+    },
+    {
+      "area": "云南·峨山县",
+      "hospital": "峨山彝族自治县人民医院",
+      "grade": "二甲综合",
+      "grade_source": "https://www.yuxi.gov.cn/yxszfxxgk/tzgg1993/20250605/1605333.html",
+      "grade_date": "2025-06-05",
+      "grade_evidence": "市卫健委原始评审公示",
+      "emergency": "急诊重症、胸痛、卒中、县域院前急救；另有24小时儿科急诊，不能推断成人24小时",
+      "emergency_source": "https://www.yxes.gov.cn/esxzfxxgk/wsjklyggqsydwygxx/20231123/1493728.html",
+      "explicit_24h_general_emergency": "unknown"
+    },
+    {
+      "area": "云南·新平彝族傣族自治县",
+      "hospital": "新平县人民医院",
+      "grade": "二甲综合",
+      "grade_source": "https://www.yuxi.gov.cn/yxszfxxgk/tzgg1993/20250605/1605333.html",
+      "grade_date": "2025-06-05",
+      "grade_evidence": "市卫健委原始评审公示",
+      "emergency": "2023县政府列24小时儿科急诊；不等同于成人",
+      "emergency_source": "https://www.xinping.gov.cn/xpxzfxxgk/ylfwxxgk/20231123/1493724.html",
+      "explicit_24h_general_emergency": "unknown"
+    },
+    {
+      "area": "云南·元江县",
+      "hospital": "元江哈尼族彝族傣族自治县人民医院",
+      "grade": "二甲综合",
+      "grade_source": "https://www.yuxi.gov.cn/yxszfxxgk/tzgg1993/20250605/1605333.html",
+      "grade_date": "2025-06-05",
+      "grade_evidence": "市卫健委原始评审公示",
+      "emergency": null,
+      "emergency_source": null,
+      "explicit_24h_general_emergency": "unknown"
+    },
+    {
+      "area": "云南·呈贡区",
+      "hospital": "呈贡区人民医院",
+      "grade": "二甲综合",
+      "grade_source": "https://yn.zhiliaobiaoxun.com/article/87231357",
+      "grade_date": "2025-12-23",
+      "grade_evidence": "市卫健委公示转载，原文待回链",
+      "emergency": null,
+      "emergency_source": null,
+      "explicit_24h_general_emergency": "unknown"
+    },
+    {
+      "area": "云南·晋宁区",
+      "hospital": "晋宁区人民医院",
+      "grade": "二甲综合",
+      "grade_source": "https://yn.zhiliaobiaoxun.com/article/87231357",
+      "grade_date": "2025-12-23",
+      "grade_evidence": "市卫健委公示转载，原文待回链",
+      "emergency": null,
+      "emergency_source": null,
+      "explicit_24h_general_emergency": "unknown"
+    },
+    {
+      "area": "云南·禄劝彝族苗族自治县",
+      "hospital": "禄劝县人民医院",
+      "grade": "二甲综合",
+      "grade_source": "https://yn.zhiliaobiaoxun.com/article/87231357",
+      "grade_date": "2025-12-23",
+      "grade_evidence": "市卫健委公示转载，原文待回链",
+      "emergency": null,
+      "emergency_source": null,
+      "explicit_24h_general_emergency": "unknown"
+    },
+    {
+      "area": "云南·嵩明县",
+      "hospital": "嵩明县人民医院",
+      "grade": "二甲综合",
+      "grade_source": "https://yn.zhiliaobiaoxun.com/article/87231357",
+      "grade_date": "2025-12-23",
+      "grade_evidence": "市卫健委公示转载，原文待回链",
+      "emergency": null,
+      "emergency_source": null,
+      "explicit_24h_general_emergency": "unknown"
+    },
+    {
+      "area": "云南·石林县",
+      "hospital": "石林县人民医院",
+      "grade": "二甲综合",
+      "grade_source": "https://yn.zhiliaobiaoxun.com/article/87231357",
+      "grade_date": "2025-12-23",
+      "grade_evidence": "市卫健委公示转载，原文待回链",
+      "emergency": null,
+      "emergency_source": null,
+      "explicit_24h_general_emergency": "unknown"
+    },
+    {
+      "area": "云南·富民县",
+      "hospital": "富民县人民医院",
+      "grade": "二甲综合",
+      "grade_source": "https://yn.zhiliaobiaoxun.com/article/87231357",
+      "grade_date": "2025-12-23",
+      "grade_evidence": "市卫健委公示转载，原文待回链",
+      "emergency": null,
+      "emergency_source": null,
+      "explicit_24h_general_emergency": "unknown"
+    },
+    {
+      "area": "云南·寻甸回族县",
+      "hospital": "寻甸县人民医院",
+      "grade": "二甲综合",
+      "grade_source": "https://yn.zhiliaobiaoxun.com/article/87231357",
+      "grade_date": "2025-12-23",
+      "grade_evidence": "市卫健委公示转载，原文待回链",
+      "emergency": null,
+      "emergency_source": null,
+      "explicit_24h_general_emergency": "unknown"
+    },
+    {
+      "area": "云南·龙陵县",
+      "hospital": "龙陵县人民医院",
+      "grade": "二甲综合",
+      "grade_source": "https://www.baoshan.gov.cn/info/5710/10162974.htm",
+      "grade_date": "2025-03-20",
+      "grade_evidence": "市卫健委原始评审公示",
+      "emergency": "县人民医院牵头胸痛中心县域联盟，2026政府确认",
+      "emergency_source": "https://www.longling.gov.cn/info/5651/4377629.htm",
+      "explicit_24h_general_emergency": "unknown"
+    },
+    {
+      "area": "云南·昌宁县",
+      "hospital": "昌宁县人民医院",
+      "grade": "二甲综合",
+      "grade_source": "https://www.baoshan.gov.cn/info/5710/10162974.htm",
+      "grade_date": "2025-03-20",
+      "grade_evidence": "市卫健委原始评审公示",
+      "emergency": null,
+      "emergency_source": null,
+      "explicit_24h_general_emergency": "unknown"
+    },
+    {
+      "area": "云南·施甸县",
+      "hospital": "施甸县人民医院",
+      "grade": "二甲综合",
+      "grade_source": "https://www.baoshan.gov.cn/info/5710/10162974.htm",
+      "grade_date": "2025-03-20",
+      "grade_evidence": "市卫健委原始评审公示",
+      "emergency": null,
+      "emergency_source": null,
+      "explicit_24h_general_emergency": "unknown"
+    },
+    {
+      "area": "四川·米易县",
+      "hospital": "米易县人民医院",
+      "grade": "三乙综合",
+      "grade_source": "https://www.dzjkb.org.cn/hlyf/2024-11-25/113207.html",
+      "grade_date": "2024-11-25",
+      "grade_evidence": "行业媒体报道；2026招聘资料与企业资料互证，2023-04晋级；原二甲为历史等级",
+      "emergency": "官网24小时急诊电话，胸痛中心及急诊心梗救治实例",
+      "emergency_source": "https://www.myxrmyy.com/Home/NewsContent/0dc457af-1ac6-489c-9a76-d6f9fcf14e68",
+      "explicit_24h_general_emergency": "24h_emergency_phone"
+    },
+    {
+      "area": "浙江·玉环市",
+      "hospital": "玉环市人民医院",
+      "grade": "三乙综合",
+      "grade_source": "https://www.yhrmyy.cn/home/yyjj/list",
+      "grade_date": "官网现行简介",
+      "grade_evidence": "医院官网",
+      "emergency": "2026年官网明确急诊科24小时开放，绿色通道",
+      "emergency_source": "https://www.yhrmyy.cn/home/xwdt/detail/10023",
+      "explicit_24h_general_emergency": "confirmed_2026"
+    },
+    {
+      "area": "云南·景东县",
+      "hospital": "景东彝族自治县人民医院",
+      "grade": "二甲综合",
+      "grade_source": "https://www.jdxyy.cn/info/c/2.html",
+      "grade_date": "2023-06复审",
+      "grade_evidence": "医院官网",
+      "emergency": "急诊科、县域急救、2025胸痛中心标准版认证",
+      "emergency_source": "https://jdxyy.cn/info/c/3.html",
+      "explicit_24h_general_emergency": "unknown"
+    },
+    {
+      "area": "云南·云龙县",
+      "hospital": "云龙县人民医院",
+      "grade": "二甲",
+      "grade_source": "https://csp.ncmi.cn/WebManage/StrokeRecognition/CzdtUUDetailWeb?type=&uid=24799",
+      "grade_date": "页面未标注统计期",
+      "grade_evidence": "国家心脑血管平台；医院简介支持综合服务",
+      "emergency": "急诊科、120急救中心、ICU",
+      "emergency_source": "https://csp.ncmi.cn/WebManage/StrokeRecognition/CzdtUUDetailWeb?type=&uid=24799",
+      "explicit_24h_general_emergency": "unknown"
+    },
+    {
+      "area": "云南·永平县",
+      "hospital": "永平县人民医院",
+      "grade": "二甲综合",
+      "grade_source": "https://csp.ncmi.cn/WebManage/StrokeRecognition/CzdtUUDetailWeb?type=&uid=03508",
+      "grade_date": "页面未标注统计期",
+      "grade_evidence": "国家心脑血管平台",
+      "emergency": null,
+      "emergency_source": null,
+      "explicit_24h_general_emergency": "unknown"
+    },
+    {
+      "area": "云南·宁洱县",
+      "hospital": "宁洱县人民医院",
+      "grade": "二甲",
+      "grade_source": "https://csp.ncmi.cn/WebManage/StrokeRecognition/CzdtUUDetailWeb?type=&uid=03466",
+      "grade_date": "页面未标注统计期",
+      "grade_evidence": "国家心脑血管平台；医院简介支持综合服务",
+      "emergency": "急诊急救",
+      "emergency_source": "https://csp.ncmi.cn/WebManage/StrokeRecognition/CzdtUUDetailWeb?type=&uid=03466",
+      "explicit_24h_general_emergency": "unknown"
+    },
+    {
+      "area": "云南·安宁市",
+      "hospital": "安宁市第一人民医院",
+      "grade": "三甲综合",
+      "grade_source": "https://csp.ncmi.cn/WebManage/StrokeRecognition/CzdtUUDetailWeb?type=&uid=24916",
+      "grade_date": "页面未标注统计期；2021合并",
+      "grade_evidence": "国家心脑血管平台",
+      "emergency": "连然院区为市急救中心，急诊医学科省重点专科",
+      "emergency_source": "https://csp.ncmi.cn/WebManage/StrokeRecognition/CzdtUUDetailWeb?type=&uid=24916",
+      "explicit_24h_general_emergency": "unknown"
+    },
+    {
+      "area": "云南·绿春县",
+      "hospital": "绿春县人民医院",
+      "grade": "二甲综合",
+      "grade_source": "https://www.hhlc.gov.cn/info/3661/182941.htm",
+      "grade_date": "2022",
+      "grade_evidence": "县政府医院简介",
+      "emergency": "综合急救服务",
+      "emergency_source": "https://www.hhlc.gov.cn/info/3661/182941.htm",
+      "explicit_24h_general_emergency": "unknown"
+    },
+    {
+      "area": "云南·泸西县",
+      "hospital": "泸西县人民医院",
+      "grade": "二甲综合",
+      "grade_source": "https://www.hhlx.gov.cn/info/2541/310481.htm",
+      "grade_date": "2024",
+      "grade_evidence": "县政府医院简介",
+      "emergency": "急救及突发事件救治",
+      "emergency_source": "https://www.hhlx.gov.cn/info/2541/310481.htm",
+      "explicit_24h_general_emergency": "unknown"
+    },
+    {
+      "area": "云南·石屏县",
+      "hospital": "石屏县人民医院",
+      "grade": "二级综合（历史评审，不认定甲等）",
+      "grade_source": "https://www.hh.gov.cn/info/1241/1082022.htm",
+      "grade_date": "2020",
+      "grade_evidence": "州卫健委历史公示",
+      "emergency": null,
+      "emergency_source": null,
+      "explicit_24h_general_emergency": "unknown"
+    },
+    {
+      "area": "云南·南涧县",
+      "hospital": "南涧县人民医院",
+      "grade": "二甲（历史）",
+      "grade_source": "https://www.cqspb.gov.cn/bm/qybj_64217/zhgl_64237/202101/t20210129_8842205.html",
+      "grade_date": "2021",
+      "grade_evidence": "政府医保名单历史等级，未确认现行",
+      "emergency": null,
+      "emergency_source": null,
+      "explicit_24h_general_emergency": "unknown"
+    }
+  ],
+  "additional_sources": [],
+  "blockers": [
+    "云南省卫健委2026三大中心公示附件无法读取，不能从全省总体数据推断单院通过验收",
+    "国家平台部分院级详情返回空页；仅使用可见完整内容",
+    "玉溪、保山公示包含原已知片区，不能将全部记录计为新补全",
+    "昆明公示为转载；本地医院可能非区内最高等级",
+    "存在24小时儿科急诊与成人急诊不可混同的情况"
+  ]
+}
