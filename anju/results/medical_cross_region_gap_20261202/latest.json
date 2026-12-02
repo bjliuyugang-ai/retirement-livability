@@ -1,0 +1,179 @@
+{
+  "utc": "2026-12-02T14:16:54.078174+00:00",
+  "requests": 9,
+  "halt": "",
+  "rows": [
+    {
+      "area": "广东·陆河县",
+      "hospital": "普宁市人民医院",
+      "grade_url": "https://www.pnsrmyy.com/article/index/1",
+      "emergency_url": "https://www.pnsrmyy.com/article/view/217",
+      "origin": "115.661239,23.301391",
+      "origin_type": "existing government reference proxy",
+      "candidates": [
+        {
+          "name": "普宁市人民医院",
+          "address": "流沙大道30号",
+          "location": "116.176619,23.296018",
+          "adcode": "445281",
+          "typecode": "090101"
+        },
+        {
+          "name": "普宁市人民医院急诊科",
+          "address": "流沙东街道流沙大道27号人民医院新大楼6号楼",
+          "location": "116.176970,23.295925",
+          "adcode": "445281",
+          "typecode": "090101"
+        },
+        {
+          "name": "普宁市人民医院内科大楼",
+          "address": "流沙大道30号普宁市人民医院",
+          "location": "116.177349,23.295959",
+          "adcode": "445281",
+          "typecode": "090101"
+        },
+        {
+          "name": "普宁市人民医院综合楼",
+          "address": "流沙东街道流沙大道30号人民医院10号楼6楼",
+          "location": "116.176512,23.295684",
+          "adcode": "445281",
+          "typecode": "090101"
+        },
+        {
+          "name": "普宁市人民医院博爱楼",
+          "address": "流沙大道30号普宁市人民医院",
+          "location": "116.177923,23.296116",
+          "adcode": "445281",
+          "typecode": "090101"
+        },
+        {
+          "name": "普宁市人民医院张德孝楼",
+          "address": "流沙大道30号普宁市人民医院",
+          "location": "116.176281,23.295573",
+          "adcode": "445281",
+          "typecode": "090101"
+        },
+        {
+          "name": "普宁市人民医院胸痛中心",
+          "address": "流沙大道30号普宁市人民医院",
+          "location": "116.176977,23.295891",
+          "adcode": "445281",
+          "typecode": "090101"
+        },
+        {
+          "name": "普宁市人民医院医技楼",
+          "address": "流沙东街道流沙大道30号人民医院医技楼5楼",
+          "location": "116.176164,23.295960",
+          "adcode": "445281",
+          "typecode": "090101"
+        },
+        {
+          "name": "普宁市人民医院整形外科(暂停营业)",
+          "address": "流沙大道30号普宁市人民医院",
+          "location": "116.176566,23.295984",
+          "adcode": "445281",
+          "typecode": "090101"
+        },
+        {
+          "name": "普宁市人民医院后勤楼",
+          "address": "流沙东街道流沙大道30号人民医院后勤楼3楼",
+          "location": "116.178269,23.295891",
+          "adcode": "445281",
+          "typecode": "090101"
+        }
+      ],
+      "chosen": {
+        "name": "普宁市人民医院急诊科",
+        "address": "流沙东街道流沙大道27号人民医院新大楼6号楼",
+        "location": "116.176970,23.295925",
+        "adcode": "445281",
+        "typecode": "090101"
+      },
+      "status": "ROUTE_OK",
+      "result": {
+        "distance_m": 73868,
+        "duration_s": 3769
+      }
+    },
+    {
+      "area": "云南·巧家县",
+      "hospital": "攀枝花市中心医院华山院区",
+      "grade_url": "https://ztb.cpch1965.cn/article/detail?id=1084765735567310849",
+      "emergency_url": "https://www.cpch1965.cn/sys-nd/4626.html",
+      "origin": "102.930074,26.909106",
+      "origin_type": "existing government reference proxy",
+      "candidates": [
+        {
+          "name": "攀枝花市中心医院",
+          "address": "攀枝花大道中段益康街34号",
+          "location": "101.706980,26.540467",
+          "adcode": "510402",
+          "typecode": "090101"
+        },
+        {
+          "name": "攀枝花市中心医院-急诊",
+          "address": "益康街34攀枝花市中心医院",
+          "location": "101.707575,26.540975",
+          "adcode": "510402",
+          "typecode": "090000"
+        }
+      ],
+      "chosen": {
+        "name": "攀枝花市中心医院-急诊",
+        "address": "益康街34攀枝花市中心医院",
+        "location": "101.707575,26.540975",
+        "adcode": "510402",
+        "typecode": "090000"
+      },
+      "status": "ROUTE_OK",
+      "result": {
+        "distance_m": 225149,
+        "duration_s": 11303
+      }
+    },
+    {
+      "area": "云南·巧家县",
+      "hospital": "凉山州第一人民医院顺城街院区",
+      "grade_url": "https://www.zgdbjz.org.cn/Home/Guids/newlist/id/274.dbjz",
+      "emergency_url": "https://sj.syakc.com/show.php?classid=20&id=2665",
+      "origin": "102.930074,26.909106",
+      "origin_type": "existing government reference proxy",
+      "candidates": [
+        {
+          "name": "凉山彝族自治州第一人民医院院本部",
+          "address": "下顺城街6号",
+          "location": "102.266316,27.893027",
+          "adcode": "513401",
+          "typecode": "090101"
+        },
+        {
+          "name": "凉山彝族自治州第一人民医院院本部皮肤科",
+          "address": "下顺城街6号凉山彝族自治州第一人民医院院本部",
+          "location": "102.265612,27.892957",
+          "adcode": "513401",
+          "typecode": "090101"
+        },
+        {
+          "name": "凉山彝族自治州第一人民医院院本部发热门诊",
+          "address": "下顺城街6号凉山彝族自治州第一人民医院院本部",
+          "location": "102.265875,27.892375",
+          "adcode": "513401",
+          "typecode": "090101"
+        }
+      ],
+      "chosen": {
+        "name": "凉山彝族自治州第一人民医院院本部",
+        "address": "下顺城街6号",
+        "location": "102.266316,27.893027",
+        "adcode": "513401",
+        "typecode": "090101"
+      },
+      "status": "ROUTE_OK",
+      "result": {
+        "distance_m": 159168,
+        "duration_s": 11915
+      }
+    }
+  ],
+  "scope": "candidate routes only, no formal workbook or grade changes"
+}
