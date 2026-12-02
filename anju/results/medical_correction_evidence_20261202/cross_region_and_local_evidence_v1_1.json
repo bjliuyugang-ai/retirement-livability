@@ -1,0 +1,157 @@
+{
+  "schema": "anju_medical_correction_evidence_v1_1",
+  "date": "2026-12-02",
+  "baseline": "V1.1 official unchanged",
+  "freeze": "No changes to ratings, thresholds, scores or workbook",
+  "previous_batch": "anju/results/medical_correction_missing_routes_20261202/latest.json",
+  "current_batch": "anju/results/medical_cross_region_gap_20261202/latest.json",
+  "route_disposition": {
+    "original_missing_areas": 13,
+    "new_measured_areas": 13,
+    "meaning": "Every original missing area now has at least one measured candidate route, not verified exhaustive nearest or exact residential route. Use successful candidates subject to grade and emergency evidence. Do not equate candidate time to best possible time.",
+    "qiaojia": {
+      "candidates": [
+        {
+          "hospital": "昭通市第一人民医院",
+          "seconds": 10505,
+          "meters": 164267,
+          "grade_source": "https://www.ztsdyrmyy.com/",
+          "capability_source": "https://csp.ncmi.cn/WebManage/StrokeRecognition/CzdtUUDetailWeb?uid=03343"
+        },
+        {
+          "hospital": "攀枝花市中心医院华山院区",
+          "seconds": 11303,
+          "meters": 225149
+        },
+        {
+          "hospital": "凉山州第一人民医院顺城街院区",
+          "seconds": 11915,
+          "meters": 159168
+        }
+      ],
+      "shortest_measured_seconds": 10505
+    },
+    "luhe": {
+      "hospital": "普宁市人民医院",
+      "seconds": 3769,
+      "meters": 73868,
+      "grade_url": "https://www.pnsrmyy.com/article/index/1",
+      "emergency_url": "https://www.pnsrmyy.com/article/view/217"
+    },
+    "shared_grade_capability": [
+      {
+        "hospital": "楚雄州人民医院老院区",
+        "url": "https://www.dayi.org.cn/hospital/1151864?from=sg",
+        "caveat": "医院级24小时应诊资料；新区具体急诊功能未确认"
+      },
+      {
+        "hospital": "德宏州人民医院老院区",
+        "url": "https://www.dayi.org.cn/hospital/1156281?from=sg",
+        "caveat": "老院急诊、紧急救援中心；西院区急诊未确认"
+      }
+    ]
+  },
+  "local_evidence": [
+    {
+      "area": "云南·牟定县",
+      "hospital": "牟定县人民医院",
+      "grade": "二甲综合",
+      "emergency": "五大急救中心已通过评审复审，胸痛、卒中、创伤；24小时制度未核",
+      "urls": [
+        "https://www.mdx.gov.cn/info/8633/281905.htm",
+        "https://www.mdx.gov.cn/info/18094/323355.htm"
+      ]
+    },
+    {
+      "area": "云南·姚安县",
+      "hospital": "姚安县人民医院",
+      "grade": "二甲综合",
+      "emergency": "2026预算明确急诊医学科；120急救职责；24小时制度未核",
+      "urls": [
+        "https://yaoan.gov.cn/info/2933/200704.htm",
+        "https://yaoan.gov.cn/info/4613/501094.htm"
+      ]
+    },
+    {
+      "area": "云南·大姚县",
+      "hospital": "大姚县人民医院",
+      "grade": "二甲综合",
+      "emergency": "县级医疗急救中心；24小时制度未核",
+      "urls": [
+        "https://csp.ncmi.cn/WebManage/StrokeRecognition/CzdtUUDetailWeb?uid=03335"
+      ]
+    },
+    {
+      "area": "云南·南华县",
+      "hospital": "南华县人民医院",
+      "grade": "二甲综合",
+      "emergency": "急诊科官网明确24小时绿色通道、120急救、胸痛中心",
+      "urls": [
+        "https://ynnh.gov.cn/info/15333/341227.htm",
+        "https://www.nhxrmyy.top/nd.jsp?id=127"
+      ]
+    },
+    {
+      "area": "云南·双柏县",
+      "hospital": "双柏县人民医院",
+      "grade": "二甲综合",
+      "emergency": "2026县政府资料明确急诊科及ICU；24小时制度未核",
+      "urls": [
+        "https://www.cxshb.gov.cn/info/40737/178131.htm"
+      ]
+    },
+    {
+      "area": "云南·梁河县",
+      "hospital": "梁河县人民医院",
+      "grade": "二甲",
+      "emergency": "尚缺独立急诊证据",
+      "urls": [
+        "https://www.dhlh.gov.cn/wsj/Web/_F0_0_6IZLN5AVEDCC0D2425224B0B99.htm"
+      ]
+    },
+    {
+      "area": "云南·瑞丽市",
+      "hospital": "瑞丽市人民医院",
+      "grade": "二甲综合",
+      "emergency": "政府2023年资料：急救指导中心、急诊医学科重点建设；现行24小时制度未核",
+      "urls": [
+        "https://www.rl.gov.cn/ggqsyxx/Web/_F0_0_5L53HSQL24D38F2C7AFE4EA78A.htm"
+      ]
+    },
+    {
+      "area": "云南·巧家县",
+      "hospital": "巧家县人民医院",
+      "grade": "二甲综合候选（第三方）；2026报道基本达到三级服务水平，不能等同已评三级",
+      "emergency": "急诊科设置；24小时制度未核",
+      "urls": [
+        "https://m.youlai.cn/yyk/hospindex/8101/hospintro.html",
+        "https://finance.sina.com.cn/wm/2026-07-24/doc-iniiwenn4385888.shtml"
+      ]
+    },
+    {
+      "area": "广东·陆河县",
+      "hospital": "陆河县人民医院",
+      "grade": "二甲综合候选（招聘公告转载）",
+      "emergency": "官方急诊电话历史记录；24小时制度未核",
+      "urls": [
+        "https://hera-webapp.fenbi.com/api/article/detail?app=web&id=467513802774528",
+        "https://www.shanwei.gov.cn/shanwei/swzdly/ylws/ylws01/content/post_49789.html",
+        "https://www.shanwei.gov.cn/swsybj/gkmlpt/content/1/1156/post_1156095.html"
+      ]
+    },
+    {
+      "area": "云南·东川区",
+      "hospital": "东川区人民医院",
+      "grade": "三乙综合候选（2026招聘公告转载）",
+      "emergency": "承担巧家等周边地区急救，24小时制度待核，不纳入三甲候选",
+      "urls": [
+        "https://yn.huatu.com/2026/0728/2004537.html"
+      ]
+    }
+  ],
+  "unresolved": [
+    "本地医院急诊能力仍存在其他片区缺口；按最新底表逐区合并后再计数，不能将新增证据行数等同完整评分数",
+    "楚雄新区、德宏西院区急诊功能未确认；保留已测老院区路线",
+    "巧家附近东川三乙可作为补充医疗资源但不作三甲；不得宣称当前候选最短是全国实际最短"
+  ]
+}
