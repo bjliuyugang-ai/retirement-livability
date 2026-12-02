@@ -1,0 +1,42 @@
+name: Anju exact old-town diagnostic repair 20261202
+on:
+  push:
+    branches: [anju-production-pharmacy-20261125]
+    paths: [".github/workflows/anju-oldtown-exact-repair-20261202.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      AMAP_WEB_KEY: ${{ secrets.AMAP_WEB_SERVICE_KEY || secrets.AMAP_WEB_KEY || secrets.AMAP_KEY }}
+      ANJU_MAX_REQUESTS: "110"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          python -m py_compile anju/scripts/oldtown_exact_repair_20261202.py
+          python anju/scripts/oldtown_exact_repair_20261202.py
+      - name: Save diagnostic evidence
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if [ -f anju/results/oldtown_exact_repair_20261202/latest.json ]; then
+            git add anju/results/oldtown_exact_repair_20261202/latest.json
+            if ! git diff --cached --quiet; then
+              git commit -m 'Persist exact old-town diagnostics'
+              git push origin HEAD:anju-production-pharmacy-20261125
+            fi
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: anju-oldtown-exact-repair
+          path: anju/results/oldtown_exact_repair_20261202/latest.json
+          if-no-files-found: warn
+          retention-days: 30
