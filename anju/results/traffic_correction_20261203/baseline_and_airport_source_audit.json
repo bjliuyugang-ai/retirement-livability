@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-03",
+  "baseline": "安居_交通110片区保守下限转化_V1.1_20261201.xlsx",
+  "baseline_counts": {
+    "airport_routes": 110,
+    "rail_confirmed": 71,
+    "rail_unknown": 39,
+    "rail_unknown_reason": {
+      "no_POI_50km": 28,
+      "no_official_station_code": 9,
+      "no_GDC_on_two_sample_dates": 2
+    },
+    "airport_grade_among_rail_unknown": {
+      "A": 9,
+      "B": 9,
+      "C": 10,
+      "D": 11
+    },
+    "airport_evidence_grade": {
+      "A": 19,
+      "B": 81,
+      "C": 10
+    }
+  },
+  "airport_sources": [
+    {
+      "airport": "普洱思茅机场",
+      "affected_areas": [
+        "墨江哈尼族自治县",
+        "宁洱县",
+        "思茅区",
+        "景谷傣族县",
+        "江城县",
+        "绿春县"
+      ],
+      "date": "2026-11-24",
+      "evidence": "机场消息经媒体转载，普洱—长沙11月24日恢复通航，每周二四六；非全部冬航季时刻表",
+      "url": "https://finance.sina.com.cn/wm/2026-11-24/doc-inizutpq0207250.shtml",
+      "supplement": "https://hc.ynairport.com/news/2026-04-10/4250339.html"
+    },
+    {
+      "airport": "三亚凤凰国际机场",
+      "affected_areas": [
+        "五指山市"
+      ],
+      "date": "2026-10-21",
+      "evidence": "三亚市政府转机场冬春航季计划，10月25日起，日均计划446架次；仍需准确航站楼路线",
+      "url": "https://www.sanya.gov.cn/sanyasite/syyw/202610/7073e2ba3f2e41d2a239db37a701f4d9.shtml"
+    },
+    {
+      "airport": "六盘水月照机场",
+      "affected_areas": [
+        "宣威市"
+      ],
+      "evidence": "贵州民航集团官网确认2026夏秋航季3个通航城市，冬航季仅第三方时刻参考，不能升级为官方冬航季证据",
+      "url": "https://www.gz-gcac.com/regionalairport.html",
+      "supplement": "https://jc.lishui.store/airports/LPF/timetable"
+    },
+    {
+      "airport": "西昌青山机场",
+      "affected_areas": [
+        "德昌县",
+        "西昌市"
+      ],
+      "evidence": "第三方冬航季时刻及航线，尚无独立当季官方原文；保留原证据等级",
+      "url": "https://jc.lishui.store/airports/XIC/timetable",
+      "supplement": "https://aviability.com/zh-hans/airport/xic-xichang-qingshan/destinations"
+    },
+    {
+      "airport": "红河蒙自机场",
+      "date": "2026-11-04",
+      "evidence": "政府答复仍表述将于年内通航，建设行业验收不能代替正式民航客运；截至本轮未找到已开通证据，不纳入现行评分",
+      "url": "https://www.hh.gov.cn/info/204692/1298012.htm",
+      "supplement": "https://4gs.ynjstzkg.com/artview/1732/221649.html"
+    }
+  ],
+  "route_endpoint_caveats": [
+    {
+      "area": "福建·泉港区",
+      "airport": "泉州晋江国际机场",
+      "minutes": 74.7,
+      "issue": "公交站代理，非航站楼"
+    },
+    {
+      "area": "福建·洛江区",
+      "airport": "泉州晋江国际机场",
+      "minutes": 39.3,
+      "issue": "公交站代理，非航站楼"
+    },
+    {
+      "area": "海南·五指山市",
+      "airport": "三亚凤凰国际机场",
+      "minutes": 116.5,
+      "issue": "机场路周边代理，非航站楼"
+    },
+    {
+      "area": "云南·绿春县",
+      "airport": "普洱思茅机场",
+      "minutes": 426.5,
+      "issue": "极端值，保留旧测量；未证明最近机场；不以拟通航机场替代"
+    }
+  ],
+  "pending_route_job": {
+    "commit": "7f7c3518340b262924ba7a0759e291a2380ee4f4",
+    "run_id": 47075656869,
+    "status": "submitted, result not yet read"
+  },
+  "freeze": "no official workbook, grades, scores or threshold changes"
+}
