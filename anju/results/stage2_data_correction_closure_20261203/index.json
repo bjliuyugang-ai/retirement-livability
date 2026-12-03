@@ -1,0 +1,111 @@
+{
+  "schema": "anju_stage2_data_correction_closure_index_v1",
+  "date": "2026-12-03",
+  "baseline": {
+    "file": "退休宜居城市_第二阶段完整数据及评价终版_V1.1_20261202.xlsx",
+    "library_file_id": "file_0000000066688206a0c5adbfbabe904d",
+    "status": "FROZEN_NOT_EDITED"
+  },
+  "closure_meaning": "已完成限定范围的补证、候选核查和证据裁决，不代表所有数值均为已确认事实；未知项保留，不重启全国补证。",
+  "library_evidence": [
+    {
+      "dimension": "房价租金",
+      "file": "安居_房价租金纠偏裁决_V1.4_20261202.csv",
+      "library_file_id": "file_000000003af8820ba406d4eedcd48457",
+      "summary": "房价74可用参考/36未知，租金29可用参考/81未知；平台、月份、样本口径须保留"
+    },
+    {
+      "dimension": "住房供给",
+      "file": "安居_住房供给110片区证据纠偏_V1.1_20261203.csv",
+      "library_file_id": "file_00000000ffc8820ba524af70ecfa9e9c",
+      "summary": "75保留原市场证据，15价格参考，6新增挂牌，14有限/历史/地图代理；不可等同足量供给"
+    }
+  ],
+  "repository_evidence": [
+    {
+      "path": "anju/results/medical_correction_evidence_20261202/priority_local_and_route_gaps.json",
+      "sha": "d9853bbece168e9bf4ff84954fdbe7ec9f7680ce",
+      "status": "readback_ok"
+    },
+    {
+      "path": "anju/results/medical_correction_evidence_20261202/cross_region_and_local_evidence_v1_1.json",
+      "sha": "5a1a8bb2ad29d43c1b19011ad90e206456e49e7d",
+      "status": "readback_ok"
+    },
+    {
+      "path": "anju/results/medical_correction_evidence_20261202/local_hospital_batch_v1_2.json",
+      "sha": "233dd1d83c731df2d19a08569061935e9255a98b",
+      "status": "readback_ok"
+    },
+    {
+      "path": "anju/results/medical_correction_evidence_20261202/local_hospital_batch_v1_3_20261203.json",
+      "sha": "178976ce7acf3e5bafc35251ab2d4fdae19bcedb",
+      "status": "readback_ok"
+    },
+    {
+      "path": "anju/results/medical_correction_evidence_20261202/local_hospital_batch_v1_4_20261203.json",
+      "sha": "279e1a2198fcfe2cad2ed560fc5498e60271af12",
+      "status": "readback_ok"
+    },
+    {
+      "path": "anju/results/medical_correction_evidence_20261202/lushui_route_20261203.json",
+      "sha": "3357f5380273663a29490694e4fd9d2bdf24bd00",
+      "status": "readback_ok"
+    },
+    {
+      "path": "anju/results/medical_correction_missing_routes_20261202/latest.json",
+      "sha": "499dec331869985d09c0f16daa5aad678026c111",
+      "status": "readback_ok"
+    },
+    {
+      "path": "anju/results/medical_cross_region_gap_20261202/latest.json",
+      "sha": "01fdd4f9ecdcca19d3d403cac01def182733d98f",
+      "status": "readback_ok"
+    },
+    {
+      "path": "anju/results/life_correction_20261203/retail_market_evidence_disposition_v1_20261203.json",
+      "sha": "bbbf1d6e4022386a63f5ce94622802d4b1a3fe82",
+      "status": "readback_ok"
+    },
+    {
+      "path": "anju/results/life_correction_20261203/open_space_and_anchor_evidence_v1.json",
+      "sha": "eb53fab6d6d208b547e5d40dd08287c5c33c7a24",
+      "status": "readback_ok"
+    },
+    {
+      "path": "anju/results/life_correction_20261203/remaining_market_park/log_recovery_20261203.json",
+      "sha": "0b2c5e7e71bf142ce0030b0543e0aceae8e58a0d",
+      "status": "readback_ok"
+    },
+    {
+      "path": "anju/results/traffic_correction_20261203/baseline_and_airport_source_audit.json",
+      "sha": "1408bbdf390c8997f4d5a2ccb88b257039d8766d",
+      "status": "readback_ok"
+    },
+    {
+      "path": "anju/results/traffic_correction_20261203/traffic_evidence_disposition_v1.json",
+      "sha": "bd2c37796acb1974029de38e6d84bf44f1eb383e",
+      "status": "readback_ok"
+    }
+  ],
+  "dispositions": [
+    {
+      "dimension": "医疗",
+      "status": "bounded evidence sweep closed",
+      "limitations": "13原缺证片区均有路线候选；78原本地医疗缺证均有补充记录，等级冲突和24h未知保留；泸水本地三甲实际候选路线6.5分钟"
+    },
+    {
+      "dimension": "生活便利",
+      "status": "bounded evidence sweep closed",
+      "limitations": "96独立市场正向候选，14未知；109开放空间正向候选，1未知；其中9市场和沾益开放空间为日志恢复次级证据；POI下限、语义误分类及成熟居住样点范围需保留"
+    },
+    {
+      "dimension": "交通",
+      "status": "bounded evidence sweep closed",
+      "limitations": "39缺证均有运营动车站候选路线，11成熟样点复测；机场终点代理和运营证据强弱保留；不宣称穷尽最近路线"
+    }
+  ],
+  "next_stage": "先统一审阅评分规则及未知处理，再统一生成110片区70岁前后评分评级；不得以证据不足判定为零；不得用代理数据作实际值；旧表永久保留。",
+  "weights": "70岁前50/20/15/10/5；70岁后45/30/5/15/5，现阶段不变",
+  "freeze": "本轮只归档证据，不修改终表、评分阈值、评分评级和排序。"
+}
