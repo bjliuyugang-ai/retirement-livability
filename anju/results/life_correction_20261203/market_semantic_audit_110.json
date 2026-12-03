@@ -1,0 +1,2534 @@
+{
+  "schema": "anju_life_market_semantic_audit_v1",
+  "date": "2026-12-03",
+  "source": "anju/results/oldtown_spatial_audit_20261202/latest.json",
+  "source_scope": "whole district first page not 1km counts; cannot infer exact totals from sample",
+  "totals": {
+    "samples": 2285,
+    "likely": 1000,
+    "excluded": 610,
+    "uncertain": 675
+  },
+  "top_procurement_count": 34,
+  "records": [
+    {
+      "area": "云南·红塔区",
+      "government_origin": "102.527978,24.344442",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 8,
+      "excluded_or_component": 14,
+      "uncertain_market_type": 3,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "冯井集贸市场",
+          "address": "冯井路冯井中心小学西北",
+          "id": "B036D004D4",
+          "location": "102.526293,24.340543"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·腾冲市",
+      "government_origin": "98.490276,25.020283",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 3,
+      "excluded_or_component": 9,
+      "uncertain_market_type": 13,
+      "likely_within1km": 0,
+      "records": [],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·蒙自市",
+      "government_origin": "103.364936,23.396111",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 9,
+      "excluded_or_component": 8,
+      "uncertain_market_type": 8,
+      "likely_within1km": 0,
+      "records": [],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·个旧市",
+      "government_origin": "103.153586,23.376859",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 15,
+      "excluded_or_component": 3,
+      "uncertain_market_type": 7,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "鄢棚商品综合市场",
+          "address": "建设路个旧市鄢棚小学西南100米",
+          "id": "B0FFGZ6H6M",
+          "location": "103.155564,23.385542"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·建水县",
+      "government_origin": "102.826178,23.635824",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 14,
+      "excluded_or_component": 6,
+      "uncertain_market_type": 5,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "迎恩商业农贸市场",
+          "address": "仁和路西南130米",
+          "id": "B0FFG0N8SB",
+          "location": "102.829717,23.628205"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·临翔区",
+      "government_origin": "100.082864,23.896481",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 7,
+      "excluded_or_component": 4,
+      "uncertain_market_type": 14,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "华旭农贸市场",
+          "address": "旗山路465号",
+          "id": "B0373000Y5",
+          "location": "100.083351,23.888262"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·云县",
+      "government_origin": "100.130300,24.444461",
+      "prior_top_procurement": true,
+      "sample_count": 25,
+      "likely_independent_market_sample": 10,
+      "excluded_or_component": 4,
+      "uncertain_market_type": 11,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "云县新兴街农贸市场",
+          "address": "新兴街晨光大厦",
+          "id": "B0FFM6CEOL",
+          "location": "100.127788,24.435861"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·大理市",
+      "government_origin": "100.301620,25.678190",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 16,
+      "excluded_or_component": 3,
+      "uncertain_market_type": 6,
+      "likely_within1km": 0,
+      "records": [],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·开远市",
+      "government_origin": "103.266908,23.714518",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 10,
+      "excluded_or_component": 9,
+      "uncertain_market_type": 6,
+      "likely_within1km": 2,
+      "records": [
+        {
+          "name": "河滨集贸市场(临江社区东)",
+          "address": "临江北路181号",
+          "id": "B0FFGIAQKV",
+          "location": "103.259997,23.714581"
+        },
+        {
+          "name": "东山庄集贸市场",
+          "address": "建设东路与东山庄巷交叉口西40米",
+          "id": "B0FFKIX6W6",
+          "location": "103.264146,23.717592"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·思茅区",
+      "government_origin": "100.977069,22.786769",
+      "prior_top_procurement": true,
+      "sample_count": 25,
+      "likely_independent_market_sample": 10,
+      "excluded_or_component": 7,
+      "uncertain_market_type": 8,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "思茅五一农贸市场",
+          "address": "物资巷与边城西路交汇处西150米",
+          "id": "B036F0029H",
+          "location": "100.967626,22.785184"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·楚雄市",
+      "government_origin": "101.546242,25.032945",
+      "prior_top_procurement": true,
+      "sample_count": 25,
+      "likely_independent_market_sample": 6,
+      "excluded_or_component": 13,
+      "uncertain_market_type": 6,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "楚雄祥瑞综合农贸市场",
+          "address": "彝族鹿城镇中大街125号祥瑞农资市场",
+          "id": "B0FFGK3TD3",
+          "location": "101.549779,25.033962"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·祥云县",
+      "government_origin": "100.549980,25.483758",
+      "prior_top_procurement": true,
+      "sample_count": 25,
+      "likely_independent_market_sample": 10,
+      "excluded_or_component": 6,
+      "uncertain_market_type": 9,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "大商汇综合市场",
+          "address": "清红路",
+          "id": "B0FFKZFD20",
+          "location": "100.550241,25.492717"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·隆阳区",
+      "government_origin": "99.177576,25.019359",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 4,
+      "excluded_or_component": 11,
+      "uncertain_market_type": 10,
+      "likely_within1km": 0,
+      "records": [],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "四川·德昌县",
+      "government_origin": "102.177950,27.409585",
+      "prior_top_procurement": true,
+      "sample_count": 8,
+      "likely_independent_market_sample": 4,
+      "excluded_or_component": 2,
+      "uncertain_market_type": 2,
+      "likely_within1km": 2,
+      "records": [
+        {
+          "name": "半边花园农贸市场",
+          "address": "德州镇祥和街134号",
+          "id": "B0H2H1KUHB",
+          "location": "102.176864,27.404317"
+        },
+        {
+          "name": "德昌县商业场老农贸综合市场",
+          "address": "文庙街与下翔街南段交叉口南80米",
+          "id": "B0MUG7NSO3",
+          "location": "102.180425,27.401375"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "四川·西昌市",
+      "government_origin": "102.264478,27.894662",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 10,
+      "excluded_or_component": 9,
+      "uncertain_market_type": 6,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "滨河路农贸市场",
+          "address": "滨河路三段与新市场交叉口东北140米",
+          "id": "B0342001MM",
+          "location": "102.268909,27.890036"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·姚安县",
+      "government_origin": "101.242378,25.503171",
+      "prior_top_procurement": false,
+      "sample_count": 15,
+      "likely_independent_market_sample": 2,
+      "excluded_or_component": 11,
+      "uncertain_market_type": 2,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "栋川镇农贸市场",
+          "address": "宝城路与德润路交叉口东北120米",
+          "id": "B0JK566RWH",
+          "location": "101.237141,25.504471"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·永仁县",
+      "government_origin": "101.666795,26.049522",
+      "prior_top_procurement": false,
+      "sample_count": 13,
+      "likely_independent_market_sample": 6,
+      "excluded_or_component": 6,
+      "uncertain_market_type": 1,
+      "likely_within1km": 3,
+      "records": [
+        {
+          "name": "永仁古城农贸市场",
+          "address": "永仁古城市场区4幢1号(永定镇永定河东路27号)",
+          "id": "B0FFFFYCPU",
+          "location": "101.672506,26.051954"
+        },
+        {
+          "name": "永仁县环城北路小农贸市场",
+          "address": "清华街与文庙街交叉口北100米",
+          "id": "B0FFKH654J",
+          "location": "101.669556,26.057911"
+        },
+        {
+          "name": "古城老农贸市场",
+          "address": "永桥路与和顺路交叉口东北140米",
+          "id": "B0MDLXLUYJ",
+          "location": "101.674475,26.054575"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·五华区",
+      "government_origin": "102.707766,25.043890",
+      "prior_top_procurement": true,
+      "sample_count": 25,
+      "likely_independent_market_sample": 9,
+      "excluded_or_component": 9,
+      "uncertain_market_type": 7,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "好顺路农贸市场",
+          "address": "钱局街31号",
+          "id": "B0367013F1",
+          "location": "102.699340,25.048057"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·华宁县",
+      "government_origin": "102.929893,24.193440",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 7,
+      "excluded_or_component": 6,
+      "uncertain_market_type": 12,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "亚玛综合农贸市场",
+          "address": "东风路与河滨路交叉口西160米",
+          "id": "B0FFIBWWGR",
+          "location": "102.936074,24.186496"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·峨山县",
+      "government_origin": "102.406144,24.168921",
+      "prior_top_procurement": false,
+      "sample_count": 12,
+      "likely_independent_market_sample": 6,
+      "excluded_or_component": 1,
+      "uncertain_market_type": 5,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "时代广场农贸市场",
+          "address": "嶍峨时代广场",
+          "id": "B0MRTZWIQY",
+          "location": "102.407625,24.171875"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·弥勒市",
+      "government_origin": "103.414817,24.411774",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 10,
+      "excluded_or_component": 4,
+      "uncertain_market_type": 11,
+      "likely_within1km": 0,
+      "records": [],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·文山市",
+      "government_origin": "104.233237,23.386830",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 7,
+      "excluded_or_component": 11,
+      "uncertain_market_type": 7,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "七乡现代综合农贸市场",
+          "address": "普阳东路与金石路交叉口北160米",
+          "id": "B036C0ODBE",
+          "location": "104.233967,23.392192"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·新平彝族傣族自治县",
+      "government_origin": "101.989899,24.070653",
+      "prior_top_procurement": true,
+      "sample_count": 20,
+      "likely_independent_market_sample": 11,
+      "excluded_or_component": 2,
+      "uncertain_market_type": 7,
+      "likely_within1km": 5,
+      "records": [
+        {
+          "name": "商贸城农贸市场",
+          "address": "新平大道与东园路交叉口西北100米",
+          "id": "B0FFIBWWGN",
+          "location": "101.989625,24.064575"
+        },
+        {
+          "name": "东菜园集贸市场",
+          "address": "拓新路与东园路交叉口东60米",
+          "id": "B036D0N3YZ",
+          "location": "101.989850,24.066674"
+        },
+        {
+          "name": "宏源集贸市场",
+          "address": "龙马路与河滨路交叉口东北60米",
+          "id": "B0IRJLNJCY",
+          "location": "101.997278,24.066054"
+        },
+        {
+          "name": "望湖苑集贸市场",
+          "address": "望湖苑西北门旁",
+          "id": "B0KRKD7KY1",
+          "location": "101.980913,24.067978"
+        },
+        {
+          "name": "商茂城菜市场",
+          "address": "拓新路与东园路交叉口东40米",
+          "id": "B0MALR77AB",
+          "location": "101.989587,24.066986"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·易门县",
+      "government_origin": "102.161947,24.672156",
+      "prior_top_procurement": false,
+      "sample_count": 13,
+      "likely_independent_market_sample": 5,
+      "excluded_or_component": 4,
+      "uncertain_market_type": 4,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "易门县履和桥集贸市场",
+          "address": "长青路28号",
+          "id": "B0L6N5TZQ2",
+          "location": "102.161659,24.677346"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·江川区",
+      "government_origin": "102.748048,24.299848",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 11,
+      "excluded_or_component": 5,
+      "uncertain_market_type": 9,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "仁和街农贸市场",
+          "address": "宝凤路12号大街市场",
+          "id": "B0KRKD2Y5J",
+          "location": "102.750075,24.294225"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·泸水市",
+      "government_origin": "98.857723,25.822579",
+      "prior_top_procurement": false,
+      "sample_count": 22,
+      "likely_independent_market_sample": 15,
+      "excluded_or_component": 3,
+      "uncertain_market_type": 4,
+      "likely_within1km": 0,
+      "records": [],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·澄江市",
+      "government_origin": "102.904290,24.675797",
+      "prior_top_procurement": false,
+      "sample_count": 19,
+      "likely_independent_market_sample": 6,
+      "excluded_or_component": 4,
+      "uncertain_market_type": 9,
+      "likely_within1km": 0,
+      "records": [],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·禄丰市",
+      "government_origin": "102.078882,25.150451",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 15,
+      "excluded_or_component": 2,
+      "uncertain_market_type": 8,
+      "likely_within1km": 0,
+      "records": [],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·芒市",
+      "government_origin": "98.588237,24.433727",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 8,
+      "excluded_or_component": 5,
+      "uncertain_market_type": 12,
+      "likely_within1km": 3,
+      "records": [
+        {
+          "name": "芒市宏利综合市场",
+          "address": "勐焕路10号附1号",
+          "id": "B0HBRU7BND",
+          "location": "98.580410,24.432567"
+        },
+        {
+          "name": "芒罕农贸市场",
+          "address": "傣族景颇族自治州金塔大道",
+          "id": "B02B40MA4E",
+          "location": "98.591588,24.430785"
+        },
+        {
+          "name": "芒市东风集贸市场",
+          "address": "勐焕路中段(宏利农贸市场旁)",
+          "id": "B0H1YDWOI1",
+          "location": "98.579614,24.433425"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·通海县",
+      "government_origin": "102.725443,24.111033",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 10,
+      "excluded_or_component": 10,
+      "uncertain_market_type": 5,
+      "likely_within1km": 0,
+      "records": [],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·麒麟区",
+      "government_origin": "103.808461,25.493114",
+      "prior_top_procurement": true,
+      "sample_count": 24,
+      "likely_independent_market_sample": 12,
+      "excluded_or_component": 4,
+      "uncertain_market_type": 8,
+      "likely_within1km": 0,
+      "records": [],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "四川·会东县",
+      "government_origin": "102.578381,26.634564",
+      "prior_top_procurement": true,
+      "sample_count": 14,
+      "likely_independent_market_sample": 10,
+      "excluded_or_component": 1,
+      "uncertain_market_type": 3,
+      "likely_within1km": 6,
+      "records": [
+        {
+          "name": "垭口菜市场",
+          "address": "垭口农贸市场内米线3号摊位",
+          "id": "B0FFHJ7AOD",
+          "location": "102.585958,26.628884"
+        },
+        {
+          "name": "城北农贸市场(蜀锦路)",
+          "address": "蜀锦路与文星巷交叉口东40米",
+          "id": "B0FFIBU5V0",
+          "location": "102.581682,26.636743"
+        },
+        {
+          "name": "会东县满矿花园农贸市场",
+          "address": "滩王路31号满矿花园",
+          "id": "B0FFKZEG1R",
+          "location": "102.581879,26.627647"
+        },
+        {
+          "name": "鱼城街道中心农贸市场",
+          "address": "人和街与政通路交叉口西南100米",
+          "id": "B0MAR95TVU",
+          "location": "102.576425,26.634675"
+        },
+        {
+          "name": "社区中心农贸市场",
+          "address": "人和街与人和西巷交叉口北120米",
+          "id": "B0MAR95JZE",
+          "location": "102.576775,26.634225"
+        },
+        {
+          "name": "城南小区菜市场",
+          "address": "城南小区",
+          "id": "B0FFGZ86YJ",
+          "location": "102.577011,26.628497"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "四川·会理市",
+      "government_origin": "102.244617,26.655163",
+      "prior_top_procurement": false,
+      "sample_count": 24,
+      "likely_independent_market_sample": 14,
+      "excluded_or_component": 4,
+      "uncertain_market_type": 6,
+      "likely_within1km": 7,
+      "records": [
+        {
+          "name": "会理综合市场",
+          "address": "顺城东路340号",
+          "id": "B03420070E",
+          "location": "102.247743,26.651495"
+        },
+        {
+          "name": "会理城南综合市场",
+          "address": "城北街道古城街道公园路72号会理古城(东南角)",
+          "id": "B0342005QH",
+          "location": "102.247702,26.655887"
+        },
+        {
+          "name": "中兴菜市场",
+          "address": "会理城南综合市场",
+          "id": "B0HK01LYRU",
+          "location": "102.247775,26.656275"
+        },
+        {
+          "name": "佳福百货综合市场",
+          "address": "滨河路11号",
+          "id": "B0342009PC",
+          "location": "102.251573,26.654721"
+        },
+        {
+          "name": "会理城北综合市场",
+          "address": "古城街道北关103号",
+          "id": "B0FFH8TITS",
+          "location": "102.244913,26.662673"
+        },
+        {
+          "name": "65队菜市场",
+          "address": "顺城东路340号会理综合市场",
+          "id": "B0LKAH8RVF",
+          "location": "102.247875,26.651625"
+        },
+        {
+          "name": "城西综合市场",
+          "address": "西环线中段与县府街交叉口西南200米",
+          "id": "B0FFGK56XI",
+          "location": "102.240008,26.653562"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "四川·盐边县",
+      "government_origin": "101.856405,26.680670",
+      "prior_top_procurement": false,
+      "sample_count": 11,
+      "likely_independent_market_sample": 7,
+      "excluded_or_component": 1,
+      "uncertain_market_type": 3,
+      "likely_within1km": 3,
+      "records": [
+        {
+          "name": "云归农贸市场",
+          "address": "桐子林镇东环南路41号月潭小区37栋",
+          "id": "B032C00FV7",
+          "location": "101.854209,26.674351"
+        },
+        {
+          "name": "盐边县鑫盛农贸市场",
+          "address": "桐子林镇中环北路红星小区42栋",
+          "id": "B032C0MCQ9",
+          "location": "101.854490,26.679864"
+        },
+        {
+          "name": "中心农贸市场",
+          "address": "中环北路与文华路交叉口东120米",
+          "id": "B0HDLYV2CL",
+          "location": "101.854525,26.679825"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "四川·米易县",
+      "government_origin": "102.113591,26.897415",
+      "prior_top_procurement": false,
+      "sample_count": 17,
+      "likely_independent_market_sample": 6,
+      "excluded_or_component": 2,
+      "uncertain_market_type": 9,
+      "likely_within1km": 0,
+      "records": [],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·南华县",
+      "government_origin": "101.283264,25.200182",
+      "prior_top_procurement": true,
+      "sample_count": 11,
+      "likely_independent_market_sample": 2,
+      "excluded_or_component": 3,
+      "uncertain_market_type": 6,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "北城综合农贸市场",
+          "address": "龙川镇龙山路烟草公司隔壁",
+          "id": "B0FFFFZFUW",
+          "location": "101.277305,25.198098"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·丘北县",
+      "government_origin": "104.167868,24.049500",
+      "prior_top_procurement": true,
+      "sample_count": 25,
+      "likely_independent_market_sample": 8,
+      "excluded_or_component": 7,
+      "uncertain_market_type": 10,
+      "likely_within1km": 2,
+      "records": [
+        {
+          "name": "石岗坝综合农贸市场",
+          "address": "大街石岗坝60米",
+          "id": "B0FFFP2DAR",
+          "location": "104.170802,24.047988"
+        },
+        {
+          "name": "锦屏镇新农贸市场",
+          "address": "新都雅苑",
+          "id": "B0MGH1TYER",
+          "location": "104.168175,24.048325"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·东川区",
+      "government_origin": "103.187135,26.082204",
+      "prior_top_procurement": true,
+      "sample_count": 21,
+      "likely_independent_market_sample": 10,
+      "excluded_or_component": 4,
+      "uncertain_market_type": 7,
+      "likely_within1km": 6,
+      "records": [
+        {
+          "name": "新桥综合市场",
+          "address": "集义路与碧云街交叉口东北100米",
+          "id": "B03670309E",
+          "location": "103.181317,26.089159"
+        },
+        {
+          "name": "丰源农贸市场",
+          "address": "兴玉路与白玉路交叉口西北140米",
+          "id": "B0FFGYCGO5",
+          "location": "103.187842,26.074988"
+        },
+        {
+          "name": "集义农贸市场",
+          "address": "桂苑街15号",
+          "id": "B036705HVW",
+          "location": "103.185302,26.087296"
+        },
+        {
+          "name": "铜都农贸市场",
+          "address": "碧云街60号(华联购物广场附近)",
+          "id": "B03670ZBWM",
+          "location": "103.180210,26.081582"
+        },
+        {
+          "name": "集义农贸综合市场",
+          "address": "集义路与碧云街交叉口北20米",
+          "id": "B0FFIUMJWE",
+          "location": "103.180583,26.088787"
+        },
+        {
+          "name": "深沟过渡农贸市场",
+          "address": "桂苑路深沟",
+          "id": "B0FFF2N86D",
+          "location": "103.185125,26.087525"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·云龙县",
+      "government_origin": "99.370216,25.885278",
+      "prior_top_procurement": false,
+      "sample_count": 4,
+      "likely_independent_market_sample": 3,
+      "excluded_or_component": 1,
+      "uncertain_market_type": 0,
+      "likely_within1km": 2,
+      "records": [
+        {
+          "name": "开发区农贸市场",
+          "address": "沿江路与沿河路交叉口北200米",
+          "id": "B0FFF296D6",
+          "location": "99.366207,25.889442"
+        },
+        {
+          "name": "云龙县县城综合农贸市场",
+          "address": "沿江路与石石段交叉口西北120米",
+          "id": "B0L16ZRQ5N",
+          "location": "99.369125,25.883525"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·元谋县",
+      "government_origin": "101.874734,25.704346",
+      "prior_top_procurement": true,
+      "sample_count": 25,
+      "likely_independent_market_sample": 15,
+      "excluded_or_component": 6,
+      "uncertain_market_type": 4,
+      "likely_within1km": 4,
+      "records": [
+        {
+          "name": "元马农贸市场",
+          "address": "元马镇马街北路21号",
+          "id": "B036E145OI",
+          "location": "101.870241,25.704066"
+        },
+        {
+          "name": "双东智慧农贸市场",
+          "address": "环城南路22号",
+          "id": "B0I3FLVGAY",
+          "location": "101.876945,25.700495"
+        },
+        {
+          "name": "七棵树农贸市场",
+          "address": "发祥路与团结路交叉口东南40米",
+          "id": "B0FFHWOF1X",
+          "location": "101.865682,25.704696"
+        },
+        {
+          "name": "能禹镇农贸市场",
+          "address": "马街北路与龙川街交叉口西北100米",
+          "id": "B0MG9HPDT9",
+          "location": "101.871225,25.703825"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·元阳县",
+      "government_origin": "102.836126,23.219810",
+      "prior_top_procurement": false,
+      "sample_count": 16,
+      "likely_independent_market_sample": 13,
+      "excluded_or_component": 2,
+      "uncertain_market_type": 1,
+      "likely_within1km": 2,
+      "records": [
+        {
+          "name": "元阳县南沙供销社常青农贸市场",
+          "address": "鼎兴园",
+          "id": "B0IAL97ZBY",
+          "location": "102.838724,23.218101"
+        },
+        {
+          "name": "老街农贸市场",
+          "address": "人民路与南沙路交叉口西北220米",
+          "id": "B0FFG0GFR7",
+          "location": "102.830317,23.221654"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·凤庆县",
+      "government_origin": "99.928730,24.580559",
+      "prior_top_procurement": false,
+      "sample_count": 15,
+      "likely_independent_market_sample": 7,
+      "excluded_or_component": 3,
+      "uncertain_market_type": 5,
+      "likely_within1km": 0,
+      "records": [],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·勐海县",
+      "government_origin": "100.452667,21.957509",
+      "prior_top_procurement": true,
+      "sample_count": 25,
+      "likely_independent_market_sample": 15,
+      "excluded_or_component": 8,
+      "uncertain_market_type": 2,
+      "likely_within1km": 5,
+      "records": [
+        {
+          "name": "勐海镇农贸市场",
+          "address": "景管路与茶乡路交叉口东北140米",
+          "id": "B0KRM1X566",
+          "location": "100.446858,21.959766"
+        },
+        {
+          "name": "宏福集贸市场",
+          "address": "",
+          "id": "B0FFHTO8QO",
+          "location": "100.446663,21.957314"
+        },
+        {
+          "name": "勐海县老农贸市场",
+          "address": "佳园明珠商贸城",
+          "id": "B0KRM14C6B",
+          "location": "100.445982,21.958050"
+        },
+        {
+          "name": "宏福综合农贸市场",
+          "address": "西定路与景养路交叉口西140米",
+          "id": "B0MRB1CI4H",
+          "location": "100.448625,21.952625"
+        },
+        {
+          "name": "象山集贸市场",
+          "address": "景管路与象山路交叉口西140米",
+          "id": "B0FFGKYZ0S",
+          "location": "100.447068,21.958410"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·勐腊县",
+      "government_origin": "101.565033,21.460581",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 13,
+      "excluded_or_component": 4,
+      "uncertain_market_type": 8,
+      "likely_within1km": 0,
+      "records": [],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·华坪县",
+      "government_origin": "101.265846,26.630661",
+      "prior_top_procurement": false,
+      "sample_count": 14,
+      "likely_independent_market_sample": 5,
+      "excluded_or_component": 3,
+      "uncertain_market_type": 6,
+      "likely_within1km": 2,
+      "records": [
+        {
+          "name": "华坪县农贸市场",
+          "address": "梭罗路水岸良园",
+          "id": "B0FFKPUQ6K",
+          "location": "101.266346,26.633672"
+        },
+        {
+          "name": "中心镇北街综合集贸市场",
+          "address": "北街与水井街交叉口东南80米",
+          "id": "B0378159AP",
+          "location": "101.263617,26.628916"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·南涧县",
+      "government_origin": "100.512180,25.030124",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 8,
+      "excluded_or_component": 10,
+      "uncertain_market_type": 7,
+      "likely_within1km": 0,
+      "records": [],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·双柏县",
+      "government_origin": "101.643004,24.689528",
+      "prior_top_procurement": true,
+      "sample_count": 9,
+      "likely_independent_market_sample": 5,
+      "excluded_or_component": 3,
+      "uncertain_market_type": 1,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "双柏县瑞福源农贸市场",
+          "address": "虎乡大道长晟中央广场三楼",
+          "id": "B0HBNPWFLS",
+          "location": "101.635057,24.689614"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·双江拉祜族佤族布朗族傣族自治县",
+      "government_origin": "99.819912,23.482084",
+      "prior_top_procurement": false,
+      "sample_count": 17,
+      "likely_independent_market_sample": 10,
+      "excluded_or_component": 1,
+      "uncertain_market_type": 6,
+      "likely_within1km": 5,
+      "records": [
+        {
+          "name": "勐库农贸市场",
+          "address": "勐勐镇北回归大道51-39",
+          "id": "B0FFGZ7R1D",
+          "location": "99.824075,23.476075"
+        },
+        {
+          "name": "汇金集贸市场",
+          "address": "北回归大道与阿布谷路交叉口西北100米",
+          "id": "B0HRVL7AMT",
+          "location": "99.824461,23.474647"
+        },
+        {
+          "name": "勐勐集贸市场",
+          "address": "北回归大道51号",
+          "id": "B037300ONI",
+          "location": "99.824375,23.475175"
+        },
+        {
+          "name": "双江县汇金农贸市场",
+          "address": "阳光巷与弄翔路交叉口西60米",
+          "id": "B0MRTAVNE7",
+          "location": "99.823425,23.476625"
+        },
+        {
+          "name": "利众农贸市场",
+          "address": "尹景花园小区",
+          "id": "B0KKV73VMI",
+          "location": "99.822273,23.485541"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·呈贡区",
+      "government_origin": "102.822130,24.885973",
+      "prior_top_procurement": true,
+      "sample_count": 25,
+      "likely_independent_market_sample": 15,
+      "excluded_or_component": 5,
+      "uncertain_market_type": 5,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "洛龙社区临时过渡性集贸市场",
+          "address": "洛龙街道",
+          "id": "B0I1M795JD",
+          "location": "102.824742,24.893033"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·墨江哈尼族自治县",
+      "government_origin": "101.692500,23.431936",
+      "prior_top_procurement": false,
+      "sample_count": 18,
+      "likely_independent_market_sample": 12,
+      "excluded_or_component": 3,
+      "uncertain_market_type": 3,
+      "likely_within1km": 2,
+      "records": [
+        {
+          "name": "联珠集贸市场",
+          "address": "哈尼大道与323国道交叉口东100米",
+          "id": "B036F0IHE4",
+          "location": "101.689121,23.431134"
+        },
+        {
+          "name": "天溪综合市场",
+          "address": "环城路21号",
+          "id": "B036F15HYD",
+          "location": "101.693067,23.430790"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·大姚县",
+      "government_origin": "101.337428,25.729588",
+      "prior_top_procurement": false,
+      "sample_count": 19,
+      "likely_independent_market_sample": 9,
+      "excluded_or_component": 7,
+      "uncertain_market_type": 3,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "金碧家园农贸市场",
+          "address": "金碧镇金民路",
+          "id": "B0H1UUXRGG",
+          "location": "101.340342,25.725994"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·孟连傣族拉祜族佤族自治县",
+      "government_origin": "99.584071,22.329655",
+      "prior_top_procurement": false,
+      "sample_count": 19,
+      "likely_independent_market_sample": 10,
+      "excluded_or_component": 1,
+      "uncertain_market_type": 8,
+      "likely_within1km": 2,
+      "records": [
+        {
+          "name": "孟连集贸市场",
+          "address": "帕当路与建设路交叉口东北120米",
+          "id": "B036F0IGWF",
+          "location": "99.588579,22.328069"
+        },
+        {
+          "name": "劲足公司南垒农贸市场",
+          "address": "大街孟连实验学校附近",
+          "id": "B036F15XZJ",
+          "location": "99.582937,22.328840"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·宁洱县",
+      "government_origin": "101.045743,23.048809",
+      "prior_top_procurement": false,
+      "sample_count": 14,
+      "likely_independent_market_sample": 7,
+      "excluded_or_component": 2,
+      "uncertain_market_type": 5,
+      "likely_within1km": 0,
+      "records": [],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·安宁市",
+      "government_origin": "102.479083,24.918204",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 7,
+      "excluded_or_component": 11,
+      "uncertain_market_type": 7,
+      "likely_within1km": 0,
+      "records": [],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·官渡区",
+      "government_origin": "102.748493,24.949416",
+      "prior_top_procurement": true,
+      "sample_count": 25,
+      "likely_independent_market_sample": 13,
+      "excluded_or_component": 0,
+      "uncertain_market_type": 12,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "中营农贸市场",
+          "address": "云秀路古镇云瑞医院旁",
+          "id": "B03670W0PQ",
+          "location": "102.740844,24.944526"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·宜良县",
+      "government_origin": "103.141613,24.919864",
+      "prior_top_procurement": true,
+      "sample_count": 25,
+      "likely_independent_market_sample": 18,
+      "excluded_or_component": 3,
+      "uncertain_market_type": 4,
+      "likely_within1km": 3,
+      "records": [
+        {
+          "name": "永安农贸市场(永安路)",
+          "address": "永安路1号",
+          "id": "B036708ID8",
+          "location": "103.149658,24.922039"
+        },
+        {
+          "name": "广利辰综合市场(育才路)",
+          "address": "人民路广利辰综合市场内",
+          "id": "B0FFGI2KD4",
+          "location": "103.147473,24.923133"
+        },
+        {
+          "name": "西山营新村综合农贸市场",
+          "address": "白鹭街与鱼龙街交叉口西南20米",
+          "id": "B0FFFENIPS",
+          "location": "103.136455,24.921903"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·宣威市",
+      "government_origin": "104.106330,26.220508",
+      "prior_top_procurement": true,
+      "sample_count": 25,
+      "likely_independent_market_sample": 6,
+      "excluded_or_component": 6,
+      "uncertain_market_type": 13,
+      "likely_within1km": 2,
+      "records": [
+        {
+          "name": "大沙坝农贸市场",
+          "address": "大沙坝商业城西南门旁",
+          "id": "BY0001LHBO",
+          "location": "104.099133,26.218132"
+        },
+        {
+          "name": "虞阳农贸市场",
+          "address": "北门街与向阳东街交叉口南40米",
+          "id": "B0FFLASQR5",
+          "location": "104.106764,26.223442"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·宾川县",
+      "government_origin": "100.590473,25.829828",
+      "prior_top_procurement": true,
+      "sample_count": 25,
+      "likely_independent_market_sample": 10,
+      "excluded_or_component": 5,
+      "uncertain_market_type": 10,
+      "likely_within1km": 0,
+      "records": [],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·富民县",
+      "government_origin": "102.497599,25.223664",
+      "prior_top_procurement": false,
+      "sample_count": 13,
+      "likely_independent_market_sample": 5,
+      "excluded_or_component": 3,
+      "uncertain_market_type": 5,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "富民县彩玉国际农贸市场(暂停营业)",
+          "address": "教育局1楼",
+          "id": "B036709HUA",
+          "location": "102.494936,25.220319"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·寻甸回族县",
+      "government_origin": "103.256219,25.558512",
+      "prior_top_procurement": true,
+      "sample_count": 25,
+      "likely_independent_market_sample": 9,
+      "excluded_or_component": 9,
+      "uncertain_market_type": 7,
+      "likely_within1km": 3,
+      "records": [
+        {
+          "name": "北营农贸市场",
+          "address": "旭东路金世纪小区",
+          "id": "B03670VYJQ",
+          "location": "103.264783,25.556627"
+        },
+        {
+          "name": "国永盛农贸市场",
+          "address": "旭东西路29号",
+          "id": "B03670VRFM",
+          "location": "103.259633,25.558611"
+        },
+        {
+          "name": "寻甸新农贸市场",
+          "address": "龙泉路与029乡道交叉口西140米",
+          "id": "B0MRPKH7K6",
+          "location": "103.264525,25.555925"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·嵩明县",
+      "government_origin": "103.043839,25.326878",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 8,
+      "excluded_or_component": 4,
+      "uncertain_market_type": 13,
+      "likely_within1km": 0,
+      "records": [],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·巍山县",
+      "government_origin": "100.306977,25.227065",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 12,
+      "excluded_or_component": 8,
+      "uncertain_market_type": 5,
+      "likely_within1km": 6,
+      "records": [
+        {
+          "name": "巍山县大富农贸市场",
+          "address": "大富街与开南路交叉口西南60米",
+          "id": "B0JD7OC4W8",
+          "location": "100.302385,25.231567"
+        },
+        {
+          "name": "老农贸市场",
+          "address": "巍城西路与城西路交叉口东南60米",
+          "id": "B0M6F90IHK",
+          "location": "100.305325,25.230775"
+        },
+        {
+          "name": "南诏镇农贸市场",
+          "address": "龙池路与开南路交叉口东北80米",
+          "id": "B0MDUL1KJA",
+          "location": "100.303625,25.231025"
+        },
+        {
+          "name": "南诏镇综合市场",
+          "address": "水坝街与巍城西路交叉口西南20米",
+          "id": "B0MRGRMMW5",
+          "location": "100.305025,25.228925"
+        },
+        {
+          "name": "巍山彝族回族自治县综合市场",
+          "address": "华兴街与文献街交叉口东南100米",
+          "id": "B0MDF1A8YI",
+          "location": "100.309225,25.234925"
+        },
+        {
+          "name": "南诏新城综合市场",
+          "address": "兴茂街30号南诏新城",
+          "id": "B0MD798O1P",
+          "location": "100.309325,25.235475"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·巧家县",
+      "government_origin": "102.930074,26.909106",
+      "prior_top_procurement": true,
+      "sample_count": 25,
+      "likely_independent_market_sample": 10,
+      "excluded_or_component": 7,
+      "uncertain_market_type": 8,
+      "likely_within1km": 2,
+      "records": [
+        {
+          "name": "龙潭片区农贸市场",
+          "address": "白鹤滩镇巧家县步行街",
+          "id": "B0FFIAIGBO",
+          "location": "102.934529,26.905983"
+        },
+        {
+          "name": "金江明珠农贸市场",
+          "address": "金江明珠",
+          "id": "B0M1O94XX3",
+          "location": "102.926025,26.911825"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·弥渡县",
+      "government_origin": "100.491038,25.343778",
+      "prior_top_procurement": false,
+      "sample_count": 20,
+      "likely_independent_market_sample": 11,
+      "excluded_or_component": 1,
+      "uncertain_market_type": 8,
+      "likely_within1km": 3,
+      "records": [
+        {
+          "name": "西街农贸市场",
+          "address": "人民西路与人民路交叉口西100米",
+          "id": "B0FFGZ4ST6",
+          "location": "100.483851,25.342887"
+        },
+        {
+          "name": "建设路综合市场",
+          "address": "太和街与建设路交叉口南100米",
+          "id": "B0FFGT7ZNH",
+          "location": "100.493375,25.342375"
+        },
+        {
+          "name": "太宇综合市场",
+          "address": "人民路与东顺城交叉口西南80米",
+          "id": "B0MRMRUUV1",
+          "location": "100.484175,25.342725"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·施甸县",
+      "government_origin": "99.188583,24.722968",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 7,
+      "excluded_or_component": 9,
+      "uncertain_market_type": 9,
+      "likely_within1km": 4,
+      "records": [
+        {
+          "name": "施甸县城南农贸市场",
+          "address": "甸阳路与甸阳南路交叉口东南200米",
+          "id": "B0FFGXGZDZ",
+          "location": "99.185825,24.720075"
+        },
+        {
+          "name": "甸阳镇农贸市场",
+          "address": "甸阳路嘉城·名都广场",
+          "id": "B036B00TYR",
+          "location": "99.183438,24.721136"
+        },
+        {
+          "name": "仁和农贸市场",
+          "address": "广场南路与人民路交叉口西南160米",
+          "id": "B0K06K2V7F",
+          "location": "99.186575,24.720275"
+        },
+        {
+          "name": "成南农贸市场",
+          "address": "广场南路与人民路交叉口西南100米",
+          "id": "B0MU31QF2Z",
+          "location": "99.186725,24.720725"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·昌宁县",
+      "government_origin": "99.605802,24.827292",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 14,
+      "excluded_or_component": 3,
+      "uncertain_market_type": 8,
+      "likely_within1km": 2,
+      "records": [
+        {
+          "name": "田园镇农贸市场",
+          "address": "昌宁商业广场北1门东90米",
+          "id": "B0H01CO76R",
+          "location": "99.609786,24.825769"
+        },
+        {
+          "name": "城南农贸市场",
+          "address": "南门寨路与武华路交叉口西20米",
+          "id": "B0FFG0R567",
+          "location": "99.605490,24.821346"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·晋宁区",
+      "government_origin": "102.594590,24.669223",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 10,
+      "excluded_or_component": 6,
+      "uncertain_market_type": 9,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "挨山村农贸市场",
+          "address": "郑和路25号",
+          "id": "B03670VVK0",
+          "location": "102.590434,24.671014"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·景东县",
+      "government_origin": "100.834031,24.447794",
+      "prior_top_procurement": false,
+      "sample_count": 16,
+      "likely_independent_market_sample": 9,
+      "excluded_or_component": 2,
+      "uncertain_market_type": 5,
+      "likely_within1km": 2,
+      "records": [
+        {
+          "name": "银生集贸市场",
+          "address": "凤玉路9号",
+          "id": "B036F0IFX5",
+          "location": "100.838536,24.450484"
+        },
+        {
+          "name": "春凤农贸市场",
+          "address": "景川路153号",
+          "id": "B0FFL0Z94D",
+          "location": "100.835019,24.448672"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·景谷傣族县",
+      "government_origin": "100.703022,23.496761",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 10,
+      "excluded_or_component": 8,
+      "uncertain_market_type": 7,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "大农贸市场",
+          "address": "威远镇文明路16号",
+          "id": "B0FFGZ8J3N",
+          "location": "100.706355,23.496134"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·梁河县",
+      "government_origin": "98.297472,24.805924",
+      "prior_top_procurement": false,
+      "sample_count": 9,
+      "likely_independent_market_sample": 3,
+      "excluded_or_component": 4,
+      "uncertain_market_type": 2,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "梁河县广信农贸市场",
+          "address": "遮岛镇振兴路89号",
+          "id": "B0KKTC77H0",
+          "location": "98.302029,24.808247"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·武定县",
+      "government_origin": "102.404693,25.531823",
+      "prior_top_procurement": true,
+      "sample_count": 19,
+      "likely_independent_market_sample": 7,
+      "excluded_or_component": 7,
+      "uncertain_market_type": 5,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "武定县南街集贸市场",
+          "address": "南街与武康路交叉口西北140米",
+          "id": "B036E0IDLO",
+          "location": "102.405454,25.528415"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·永平县",
+      "government_origin": "99.543335,25.464367",
+      "prior_top_procurement": false,
+      "sample_count": 15,
+      "likely_independent_market_sample": 6,
+      "excluded_or_component": 5,
+      "uncertain_market_type": 4,
+      "likely_within1km": 0,
+      "records": [],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·永德县",
+      "government_origin": "99.260184,24.020912",
+      "prior_top_procurement": true,
+      "sample_count": 19,
+      "likely_independent_market_sample": 9,
+      "excluded_or_component": 4,
+      "uncertain_market_type": 6,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "德党镇新农贸市场",
+          "address": "永顺路166号",
+          "id": "B0JALD9OGY",
+          "location": "99.261541,24.022695"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·江城县",
+      "government_origin": "101.862344,22.585851",
+      "prior_top_procurement": false,
+      "sample_count": 10,
+      "likely_independent_market_sample": 7,
+      "excluded_or_component": 0,
+      "uncertain_market_type": 3,
+      "likely_within1km": 4,
+      "records": [
+        {
+          "name": "江城农贸市场",
+          "address": "新大新酒店(三江大道北)",
+          "id": "B0FFG0MQTX",
+          "location": "101.864743,22.580425"
+        },
+        {
+          "name": "腾达集贸市场",
+          "address": "民族街27号",
+          "id": "B036F0IGNP",
+          "location": "101.858788,22.583822"
+        },
+        {
+          "name": "九龙农贸市场",
+          "address": "联谊路40号附近",
+          "id": "B0FFKUQVQ0",
+          "location": "101.856648,22.585873"
+        },
+        {
+          "name": "新大农贸市场",
+          "address": "勐烈镇牛洛河宾馆",
+          "id": "B0FFH3EPPG",
+          "location": "101.863550,22.583017"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·沧源佤族自治县",
+      "government_origin": "99.246350,23.146167",
+      "prior_top_procurement": false,
+      "sample_count": 12,
+      "likely_independent_market_sample": 8,
+      "excluded_or_component": 4,
+      "uncertain_market_type": 0,
+      "likely_within1km": 2,
+      "records": [
+        {
+          "name": "沧源农贸市场",
+          "address": "欣源宾馆(沧源广场东南)",
+          "id": "B0FFFZZ8RX",
+          "location": "99.250816,23.149562"
+        },
+        {
+          "name": "勐懂老农贸市场",
+          "address": "广允路与314省道交叉口东南180米",
+          "id": "B0LK5RUA1C",
+          "location": "99.249825,23.147625"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·沾益区",
+      "government_origin": "103.891232,25.749777",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 7,
+      "excluded_or_component": 9,
+      "uncertain_market_type": 9,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "花山新综合农贸市场",
+          "address": "",
+          "id": "B0JBHS0J6S",
+          "location": "103.892185,25.751659"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·泸西县",
+      "government_origin": "103.766879,24.532436",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 16,
+      "excluded_or_component": 3,
+      "uncertain_market_type": 6,
+      "likely_within1km": 3,
+      "records": [
+        {
+          "name": "粮贸综合市场(环城东路)",
+          "address": "中枢镇莲花塘42号东门",
+          "id": "B036914D6L",
+          "location": "103.767407,24.528122"
+        },
+        {
+          "name": "大老虎上综合市场",
+          "address": "锦辉广场",
+          "id": "B0MAD9JN77",
+          "location": "103.764375,24.534425"
+        },
+        {
+          "name": "秀山菜市场",
+          "address": "环城东路与秀东路交叉口西80米",
+          "id": "B0MURK7BFB",
+          "location": "103.767725,24.527675"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·漾濞县",
+      "government_origin": "99.956554,25.669714",
+      "prior_top_procurement": false,
+      "sample_count": 11,
+      "likely_independent_market_sample": 4,
+      "excluded_or_component": 4,
+      "uncertain_market_type": 3,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "苍山西镇农贸市场",
+          "address": "文化巷与漾江中路交叉口西南150米",
+          "id": "B0FFIBS0NH",
+          "location": "99.956751,25.669044"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·澜沧拉祜族自治县",
+      "government_origin": "99.932674,22.556568",
+      "prior_top_procurement": true,
+      "sample_count": 25,
+      "likely_independent_market_sample": 16,
+      "excluded_or_component": 7,
+      "uncertain_market_type": 2,
+      "likely_within1km": 4,
+      "records": [
+        {
+          "name": "澜沧中玉综合集贸市场",
+          "address": "勐朗镇温泉路12号",
+          "id": "B0FFJ7JHXC",
+          "location": "99.928647,22.552057"
+        },
+        {
+          "name": "老街村农贸市场",
+          "address": "东朗路云华电器旁",
+          "id": "B036F15ZKT",
+          "location": "99.929558,22.554385"
+        },
+        {
+          "name": "福繁综合集贸市场",
+          "address": "佛房路565号",
+          "id": "B036F0IHCE",
+          "location": "99.935893,22.554599"
+        },
+        {
+          "name": "澜沧公商联农贸市场",
+          "address": "东朗路与温泉路交叉口西北120米",
+          "id": "B0MDY9W5GR",
+          "location": "99.929275,22.553975"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·牟定县",
+      "government_origin": "101.546274,25.312125",
+      "prior_top_procurement": true,
+      "sample_count": 19,
+      "likely_independent_market_sample": 4,
+      "excluded_or_component": 9,
+      "uncertain_market_type": 6,
+      "likely_within1km": 3,
+      "records": [
+        {
+          "name": "福利来综合农贸市场",
+          "address": "南街与文庙街交叉口南200米",
+          "id": "B0FFFC546O",
+          "location": "101.539073,25.311859"
+        },
+        {
+          "name": "中园综合市场",
+          "address": "中园东路62号",
+          "id": "B036E0IDIY",
+          "location": "101.545132,25.310690"
+        },
+        {
+          "name": "龙川智慧农贸市场",
+          "address": "龙川路与东兴路交叉口北120米",
+          "id": "B0FFGK599N",
+          "location": "101.543875,25.314925"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·瑞丽市",
+      "government_origin": "97.855423,24.018377",
+      "prior_top_procurement": true,
+      "sample_count": 25,
+      "likely_independent_market_sample": 6,
+      "excluded_or_component": 11,
+      "uncertain_market_type": 8,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "台丽农贸市场",
+          "address": "瑞京路5号",
+          "id": "B0FFIEXLGP",
+          "location": "97.858334,24.015112"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·盈江县",
+      "government_origin": "97.940124,24.691686",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 13,
+      "excluded_or_component": 7,
+      "uncertain_market_type": 5,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "允燕综合农贸市场",
+          "address": "榛桑响路与棒桑响路交叉口南180米",
+          "id": "B0FFJGDBW3",
+          "location": "97.942500,24.696451"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·盘龙区",
+      "government_origin": "102.724226,25.051123",
+      "prior_top_procurement": true,
+      "sample_count": 25,
+      "likely_independent_market_sample": 10,
+      "excluded_or_component": 9,
+      "uncertain_market_type": 6,
+      "likely_within1km": 2,
+      "records": [
+        {
+          "name": "北站农贸市场",
+          "address": "环城北路188号",
+          "id": "B0FFKTVHVA",
+          "location": "102.716939,25.056498"
+        },
+        {
+          "name": "锐源酒坊北站农贸市场",
+          "address": "锐源酒坊北站农贸市场C区70号",
+          "id": "B0LKBMSFS4",
+          "location": "102.717075,25.057275"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·石屏县",
+      "government_origin": "102.497755,23.705568",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 12,
+      "excluded_or_component": 7,
+      "uncertain_market_type": 6,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "大鲜生集贸市场",
+          "address": "汇源路",
+          "id": "B0G0BS1DM9",
+          "location": "102.488351,23.703881"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·石林县",
+      "government_origin": "103.290536,24.771761",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 7,
+      "excluded_or_component": 10,
+      "uncertain_market_type": 8,
+      "likely_within1km": 0,
+      "records": [],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·砚山县",
+      "government_origin": "104.337865,23.605300",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 12,
+      "excluded_or_component": 4,
+      "uncertain_market_type": 9,
+      "likely_within1km": 2,
+      "records": [
+        {
+          "name": "江那智慧农贸市场",
+          "address": "新丰路124号",
+          "id": "B0IB3UBDQM",
+          "location": "104.337450,23.611461"
+        },
+        {
+          "name": "老菜市场",
+          "address": "江那镇砚华中路24号江那综合市场",
+          "id": "B0M6ARZJ77",
+          "location": "104.338825,23.606975"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·禄劝彝族苗族自治县",
+      "government_origin": "102.472663,25.552884",
+      "prior_top_procurement": true,
+      "sample_count": 25,
+      "likely_independent_market_sample": 8,
+      "excluded_or_component": 14,
+      "uncertain_market_type": 3,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "向阳集贸市场(掌鸠河西路)",
+          "address": "掌鸠河西路35号",
+          "id": "B036708J6X",
+          "location": "102.469510,25.558861"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·红河县",
+      "government_origin": "102.420975,23.369096",
+      "prior_top_procurement": false,
+      "sample_count": 12,
+      "likely_independent_market_sample": 7,
+      "excluded_or_component": 2,
+      "uncertain_market_type": 3,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "红河跑马路综合农贸市场",
+          "address": "跑马路133号",
+          "id": "B03690I64N",
+          "location": "102.414614,23.366071"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·绿春县",
+      "government_origin": "102.390028,22.994840",
+      "prior_top_procurement": false,
+      "sample_count": 14,
+      "likely_independent_market_sample": 8,
+      "excluded_or_component": 1,
+      "uncertain_market_type": 5,
+      "likely_within1km": 2,
+      "records": [
+        {
+          "name": "绿春县商业广场农贸市场",
+          "address": "镇东巷与大兴街交叉口东南20米",
+          "id": "B03690I7YY",
+          "location": "102.397398,22.994217"
+        },
+        {
+          "name": "同兴农贸市场",
+          "address": "镇东巷与219国道交叉口北120米",
+          "id": "B0JKJ9DP4U",
+          "location": "102.397184,22.995441"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·耿马傣族佤族自治县",
+      "government_origin": "99.395125,23.536810",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 10,
+      "excluded_or_component": 9,
+      "uncertain_market_type": 6,
+      "likely_within1km": 0,
+      "records": [],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·西山区",
+      "government_origin": "102.664077,25.039092",
+      "prior_top_procurement": true,
+      "sample_count": 25,
+      "likely_independent_market_sample": 11,
+      "excluded_or_component": 10,
+      "uncertain_market_type": 4,
+      "likely_within1km": 2,
+      "records": [
+        {
+          "name": "大粮仓粮油海鲜综合市场",
+          "address": "云山路357号云善时尚广场附近",
+          "id": "B0FFFWXEI0",
+          "location": "102.671214,25.037341"
+        },
+        {
+          "name": "瑞丰集贸市场",
+          "address": "肿瘤医院正门旁",
+          "id": "B0FFGIAVN9",
+          "location": "102.666403,25.041989"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·西盟佤族自治县",
+      "government_origin": "99.589875,22.644066",
+      "prior_top_procurement": false,
+      "sample_count": 5,
+      "likely_independent_market_sample": 4,
+      "excluded_or_component": 0,
+      "uncertain_market_type": 1,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "西盟县集贸市场",
+          "address": "勐梭镇西盟客运站(勐卡路)西南123米",
+          "id": "B036F0IG01",
+          "location": "99.596772,22.642972"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·镇康县",
+      "government_origin": "98.822105,23.764638",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 13,
+      "excluded_or_component": 8,
+      "uncertain_market_type": 4,
+      "likely_within1km": 5,
+      "records": [
+        {
+          "name": "镇康县农贸市场",
+          "address": "泰和路28号",
+          "id": "B037300OOP",
+          "location": "98.831472,23.765412"
+        },
+        {
+          "name": "文明新村农贸市场",
+          "address": "文明新村",
+          "id": "B0FFGKYKP3",
+          "location": "98.821617,23.757429"
+        },
+        {
+          "name": "老城农贸市场",
+          "address": "南伞镇羊勐线与民族街交叉路口东南侧",
+          "id": "B0FFGKYKLV",
+          "location": "98.826255,23.770540"
+        },
+        {
+          "name": "地块一农贸市场",
+          "address": "德胜街与民族街交叉口南200米",
+          "id": "B0L1DUTXKQ",
+          "location": "98.822675,23.770525"
+        },
+        {
+          "name": "新城农贸市场",
+          "address": "南伞街与民族街交叉口东南80米",
+          "id": "B0LGFOT77T",
+          "location": "98.826729,23.770165"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·镇沅县",
+      "government_origin": "101.108058,24.004116",
+      "prior_top_procurement": false,
+      "sample_count": 15,
+      "likely_independent_market_sample": 9,
+      "excluded_or_component": 2,
+      "uncertain_market_type": 4,
+      "likely_within1km": 3,
+      "records": [
+        {
+          "name": "镇峰集贸市场",
+          "address": "恩水路3号",
+          "id": "B036F0IGX9",
+          "location": "101.107610,24.006297"
+        },
+        {
+          "name": "蜂农贸市场",
+          "address": "恩水路3号镇峰集贸市场",
+          "id": "B0MUP1GASV",
+          "location": "101.107725,24.006525"
+        },
+        {
+          "name": "恩乐集贸市场",
+          "address": "恩水路与迎宾路交叉口东180米",
+          "id": "B0I197Y4EO",
+          "location": "101.113275,24.003825"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·陆良县",
+      "government_origin": "103.666732,25.030069",
+      "prior_top_procurement": true,
+      "sample_count": 25,
+      "likely_independent_market_sample": 12,
+      "excluded_or_component": 6,
+      "uncertain_market_type": 7,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "东门农贸市场(东门街)",
+          "address": "东门街146号",
+          "id": "B036A0IVUL",
+          "location": "103.668536,25.030082"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·陇川县",
+      "government_origin": "97.793593,24.183833",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 10,
+      "excluded_or_component": 15,
+      "uncertain_market_type": 0,
+      "likely_within1km": 0,
+      "records": [],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·马关县",
+      "government_origin": "104.396351,23.012941",
+      "prior_top_procurement": true,
+      "sample_count": 16,
+      "likely_independent_market_sample": 11,
+      "excluded_or_component": 2,
+      "uncertain_market_type": 3,
+      "likely_within1km": 5,
+      "records": [
+        {
+          "name": "文山马关县老农贸市场",
+          "address": "丽中西路与马中路交叉口东北240米",
+          "id": "B0FFI781WP",
+          "location": "104.396868,23.007746"
+        },
+        {
+          "name": "源生骏城农贸市场",
+          "address": "马白镇骏城路31号",
+          "id": "B0FFG0CTKN",
+          "location": "104.393628,23.014347"
+        },
+        {
+          "name": "商达农贸市场",
+          "address": "马白镇骏城路31号源生骏城农贸市场",
+          "id": "B0MUAGZI4H",
+          "location": "104.393375,23.014575"
+        },
+        {
+          "name": "永安综合市场",
+          "address": "永安路与信合路交叉口西100米",
+          "id": "B036C0NKDN",
+          "location": "104.401865,23.011990"
+        },
+        {
+          "name": "马关县智慧综合农贸市场",
+          "address": "文化路中段(文化花园旁)",
+          "id": "B0GK3SUPZW",
+          "location": "104.392464,23.007879"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "云南·龙陵县",
+      "government_origin": "98.690084,24.587029",
+      "prior_top_procurement": true,
+      "sample_count": 22,
+      "likely_independent_market_sample": 8,
+      "excluded_or_component": 9,
+      "uncertain_market_type": 5,
+      "likely_within1km": 2,
+      "records": [
+        {
+          "name": "龙陵县中心农贸市场",
+          "address": "龙华路122号",
+          "id": "B0L6BDXOBS",
+          "location": "98.692925,24.588968"
+        },
+        {
+          "name": "龙山镇农贸市场",
+          "address": "兴农路与龙山路交叉口南60米",
+          "id": "B0M69DA984",
+          "location": "98.693275,24.589875"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "四川·宁南县",
+      "government_origin": "102.750539,27.063692",
+      "prior_top_procurement": false,
+      "sample_count": 11,
+      "likely_independent_market_sample": 4,
+      "excluded_or_component": 3,
+      "uncertain_market_type": 4,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "顺城街农贸市场",
+          "address": "顺城北街与顺城街交叉口南40米",
+          "id": "B0FFKLEBRO",
+          "location": "102.758022,27.068394"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "四川·西区",
+      "government_origin": "101.630557,26.597700",
+      "prior_top_procurement": false,
+      "sample_count": 14,
+      "likely_independent_market_sample": 11,
+      "excluded_or_component": 1,
+      "uncertain_market_type": 2,
+      "likely_within1km": 5,
+      "records": [
+        {
+          "name": "瑞云综合市场",
+          "address": "西区清香坪苏铁中路100号圆通快递旁",
+          "id": "B032C0M3ZW",
+          "location": "101.636630,26.597964"
+        },
+        {
+          "name": "清香平瑞云菜市场",
+          "address": "瑞云综合市场",
+          "id": "B0M6XUS322",
+          "location": "101.637025,26.598425"
+        },
+        {
+          "name": "清香平家属区菜市场",
+          "address": "清香坪街与康家东路交叉口东60米",
+          "id": "B0H0BO39K4",
+          "location": "101.636575,26.592175"
+        },
+        {
+          "name": "攀钢家属区菜市场",
+          "address": "智学北路3号1栋",
+          "id": "B0FFHGFE8B",
+          "location": "101.636375,26.590975"
+        },
+        {
+          "name": "标准化菜市场",
+          "address": "建利巷与苏铁中路交叉口北80米",
+          "id": "B0JDXOBWJV",
+          "location": "101.636187,26.598237"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "广东·信宜市",
+      "government_origin": "110.946866,22.354887",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 5,
+      "excluded_or_component": 10,
+      "uncertain_market_type": 10,
+      "likely_within1km": 2,
+      "records": [
+        {
+          "name": "沃沃农贸·信宜锦江智慧农贸市场",
+          "address": "锦江市场三楼",
+          "id": "B029C01FDA",
+          "location": "110.946844,22.351344"
+        },
+        {
+          "name": "沃沃农贸·信宜竹山智慧农贸市场",
+          "address": "竹山路7号",
+          "id": "B0FFM1SG6I",
+          "location": "110.954858,22.354790"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "广东·南澳县",
+      "government_origin": "117.024057,23.421789",
+      "prior_top_procurement": false,
+      "sample_count": 4,
+      "likely_independent_market_sample": 1,
+      "excluded_or_component": 0,
+      "uncertain_market_type": 3,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "恒通商城农贸市场",
+          "address": "后宅镇光明路3号南澳岛生态旅游区内(西侧)",
+          "id": "B0J6GZI8SR",
+          "location": "117.025368,23.426840"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "广东·陆河县",
+      "government_origin": "115.661239,23.301391",
+      "prior_top_procurement": true,
+      "sample_count": 25,
+      "likely_independent_market_sample": 5,
+      "excluded_or_component": 3,
+      "uncertain_market_type": 17,
+      "likely_within1km": 2,
+      "records": [
+        {
+          "name": "朝阳综合市场",
+          "address": "河田街道河田社区吉祥路6号",
+          "id": "B0FFGBLDZB",
+          "location": "115.654256,23.303856"
+        },
+        {
+          "name": "联发综合市场",
+          "address": "建设路与联发一街交叉口东南20米",
+          "id": "B0294000E7",
+          "location": "115.659802,23.298226"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "浙江·洞头区",
+      "government_origin": "121.155709,27.834680",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 6,
+      "excluded_or_component": 10,
+      "uncertain_market_type": 9,
+      "likely_within1km": 3,
+      "records": [
+        {
+          "name": "洞头北岙农贸市场",
+          "address": "北岙街道中心街55号",
+          "id": "B024105HSN",
+          "location": "121.155225,27.833975"
+        },
+        {
+          "name": "烈士墓农贸菜市场",
+          "address": "东屏街道仙岩东路89号洞头风景名胜区",
+          "id": "B0FFIBVN3V",
+          "location": "121.155015,27.834123"
+        },
+        {
+          "name": "新城农贸市场",
+          "address": "东屏街道仙岩东路89号洞头风景名胜区",
+          "id": "B0FFH1IS5J",
+          "location": "121.158365,27.841462"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "浙江·温岭市",
+      "government_origin": "121.357489,28.394481",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 22,
+      "excluded_or_component": 3,
+      "uncertain_market_type": 0,
+      "likely_within1km": 0,
+      "records": [],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "浙江·玉环市",
+      "government_origin": "121.233310,28.138568",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 17,
+      "excluded_or_component": 2,
+      "uncertain_market_type": 6,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "城关中心菜市场",
+          "address": "玉城街道广陵路75号玉环市民政局西",
+          "id": "B0H3YC8T0Q",
+          "location": "121.232818,28.130644"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "海南·五指山市",
+      "government_origin": "109.516784,18.774827",
+      "prior_top_procurement": false,
+      "sample_count": 20,
+      "likely_independent_market_sample": 8,
+      "excluded_or_component": 8,
+      "uncertain_market_type": 4,
+      "likely_within1km": 2,
+      "records": [
+        {
+          "name": "新农贸市场",
+          "address": "奥雅路与爱民路交叉口东180米",
+          "id": "B0J2KM1RT2",
+          "location": "109.517824,18.772217"
+        },
+        {
+          "name": "第三农贸市场",
+          "address": "雅蓄路6号",
+          "id": "B0FFKG6HR0",
+          "location": "109.521691,18.778593"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "福建·泉港区",
+      "government_origin": "118.915804,25.120399",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 7,
+      "excluded_or_component": 7,
+      "uncertain_market_type": 11,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "聚福农贸市场",
+          "address": "聚福小区1期南门西130米",
+          "id": "B0JDTM14DN",
+          "location": "118.919418,25.127809"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "福建·洛江区",
+      "government_origin": "118.670213,24.938554",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 5,
+      "excluded_or_component": 13,
+      "uncertain_market_type": 7,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "万安农贸市场(安泰路)",
+          "address": "万发街57号",
+          "id": "B02530R8F8",
+          "location": "118.670336,24.944811"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    },
+    {
+      "area": "福建·集美区",
+      "government_origin": "118.097407,24.575976",
+      "prior_top_procurement": false,
+      "sample_count": 25,
+      "likely_independent_market_sample": 12,
+      "excluded_or_component": 7,
+      "uncertain_market_type": 6,
+      "likely_within1km": 1,
+      "records": [
+        {
+          "name": "夏商(集美)农贸市场",
+          "address": "岑东路140号",
+          "id": "B0FFMHJ1VY",
+          "location": "118.098844,24.573036"
+        }
+      ],
+      "scope": "Whole district first-page market probe, NOT complete around-search, diagnostic only; non-hit unknown, no new rating."
+    }
+  ],
+  "rule": "Strict name heuristic for independently named retail markets; exclusions include store/component POIs; uncertain categories retained; no scoring changes",
+  "freeze": "official workbook and all ratings frozen"
+}
