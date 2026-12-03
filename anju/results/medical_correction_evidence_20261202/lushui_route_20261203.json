@@ -1,0 +1,50 @@
+{
+  "utc": "2026-12-03T07:41:23.574631+00:00",
+  "requests": 4,
+  "halt": "",
+  "record": {
+    "area": "云南·泸水市",
+    "hospital": "怒江州人民医院",
+    "grade_source": "https://www.ynwsjkrc.cn/temp/1750812068146091712.pdf",
+    "address_source": "https://www.ccgp.gov.cn/cggg/dfgg/zbgg/202611/t20261103_27608761.htm",
+    "origin": "98.854383,25.852313",
+    "origin_label": "六库街道重阳社区，文化路9号",
+    "origin_type": "previous mature neighborhood diagnostic anchor",
+    "candidates": [
+      {
+        "name": "云南省怒江傈僳族自治州人民医院急诊科",
+        "address": "六库镇康复路21号怒江州人民医院",
+        "location": "98.855602,25.844191",
+        "adcode": "533301",
+        "typecode": "090101"
+      },
+      {
+        "name": "云南省怒江傈僳族自治州人民医院",
+        "address": "六库镇康复路21号",
+        "location": "98.856273,25.843870",
+        "adcode": "533301",
+        "typecode": "090101"
+      },
+      {
+        "name": "云南省怒江傈僳族自治州人民医院发热门诊",
+        "address": "六库镇康复路21号云南省怒江傈僳族自治州人民医院",
+        "location": "98.855389,25.844341",
+        "adcode": "533301",
+        "typecode": "090101"
+      }
+    ],
+    "chosen": {
+      "name": "云南省怒江傈僳族自治州人民医院急诊科",
+      "address": "六库镇康复路21号怒江州人民医院",
+      "location": "98.855602,25.844191",
+      "adcode": "533301",
+      "typecode": "090101"
+    },
+    "status": "ROUTE_OK",
+    "result": {
+      "distance_m": 2056,
+      "duration_s": 390
+    }
+  },
+  "scope": "evidence only; not scoring; POI destination is not guaranteed emergency entrance"
+}
