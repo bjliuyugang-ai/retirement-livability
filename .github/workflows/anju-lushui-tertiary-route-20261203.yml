@@ -1,0 +1,55 @@
+name: Anju Lushui omitted tertiary hospital route evidence
+on:
+  push:
+    branches: [anju-production-pharmacy-20261125]
+    paths: [".github/workflows/anju-lushui-tertiary-route-20261203.yml"]
+permissions:
+  contents: write
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    env:
+      AMAP_WEB_KEY: ${{ secrets.AMAP_WEB_SERVICE_KEY || secrets.AMAP_WEB_KEY || secrets.AMAP_KEY }}
+      ANJU_MAX_REQUESTS: "12"
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          PYTHONPATH=anju/scripts python - <<'PY'
+          import hospital_access_110 as api
+          import json,pathlib,datetime,re,math
+          origin="98.854383,25.852313"
+          cand={}
+          for q in ["怒江州人民医院急诊科","怒江傈僳族自治州人民医院急诊","怒江州人民医院康复路21号"]:
+            d,e=api.amap_json("/v5/place/text",{"keywords":q,"region":"533301","city_limit":"true","page_size":"25","page_num":"1"})
+            for p in (d or {}).get("pois",[]):
+              n=str(p.get("name",""));a=str(p.get("address",""));loc=str(p.get("location",""))
+              if str(p.get("adcode"))!="533301" or not re.fullmatch(r"\d{1,3}\.\d+,\d{1,2}\.\d+",loc):continue
+              if "人民医院" not in n or "怒江" not in n or any(w in n for w in ["停车","体检","家属","食堂","药房","公交","住院楼","门诊部"]):continue
+              if not any(w in a for w in ["康复路","向阳南路"]):continue
+              if "急诊" not in n and not str(p.get("typecode","")).startswith("0901"):continue
+              cand[p.get("id") or n+loc]={k:p.get(k,"") for k in ("name","address","location","adcode","typecode")}
+          ps=list(cand.values());em=[p for p in ps if "急诊" in p["name"]];pool=em or ps
+          def km(a,b):
+            x,y=map(float,a.split(","));u,v=map(float,b.split(","));return math.hypot((x-u)*111.32*math.cos(math.radians((y+v)/2)),(y-v)*111.32)
+          chosen=sorted(pool,key=lambda p:("急诊" not in p["name"],len(p["name"])))[0] if pool and max(km(a["location"],b["location"]) for a in pool for b in pool)<=0.7 else None
+          record={"area":"云南·泸水市","hospital":"怒江州人民医院","grade_source":"https://www.ynwsjkrc.cn/temp/1750812068146091712.pdf","address_source":"https://www.ccgp.gov.cn/cggg/dfgg/zbgg/202611/t20261103_27608761.htm","origin":origin,"origin_label":"六库街道重阳社区，文化路9号","origin_type":"previous mature neighborhood diagnostic anchor","candidates":ps,"chosen":chosen,"status":"UNRESOLVED"}
+          if chosen:
+            r,e=api.route(origin,chosen["location"]);record.update(status=e or "ROUTE_OK",result=r)
+          p=pathlib.Path("anju/results/medical_correction_evidence_20261202/lushui_route_20261203.json");p.parent.mkdir(parents=True,exist_ok=True)
+          p.write_text(json.dumps({"utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"requests":api.REQUESTS,"halt":api.HALT,"record":record,"scope":"evidence only; not scoring; POI destination is not guaranteed emergency entrance"},ensure_ascii=False,indent=2))
+          print(json.dumps(record,ensure_ascii=False))
+          PY
+      - name: Persist only evidence
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          f=anju/results/medical_correction_evidence_20261202/lushui_route_20261203.json
+          if [ -f "$f" ]; then
+            git add "$f"
+            if ! git diff --cached --quiet; then
+              git commit -m 'Persist Lushui omitted local tertiary route evidence'
+              git push origin HEAD:anju-production-pharmacy-20261125
+            fi
+          fi
