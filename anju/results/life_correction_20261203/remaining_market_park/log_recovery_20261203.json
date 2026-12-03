@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-03",
+  "source_run": 47071713101,
+  "source_job": 144132545145,
+  "source_commit": "49d43da38c0f9fefc6197802fbb1e869afcdbe73",
+  "source_status": "collection success; push rejected non-fast-forward; local unpublished commit 726f7c8 inaccessible",
+  "evidence_quality": "recovered exact summary from actual workflow log; detailed POI names and coordinates unavailable; not full evidence",
+  "requests": 83,
+  "halt": "",
+  "market": [
+    [
+      "云南·腾冲市",
+      1,
+      "POSITIVE_CANDIDATE_LOWER_BOUND"
+    ],
+    [
+      "云南·蒙自市",
+      3,
+      "POSITIVE_CANDIDATE_LOWER_BOUND"
+    ],
+    [
+      "云南·大理市",
+      3,
+      "POSITIVE_CANDIDATE_LOWER_BOUND"
+    ],
+    [
+      "云南·隆阳区",
+      1,
+      "POSITIVE_CANDIDATE_LOWER_BOUND"
+    ],
+    [
+      "云南·弥勒市",
+      0,
+      "UNKNOWN_NOT_DETECTED"
+    ],
+    [
+      "云南·泸水市",
+      5,
+      "POSITIVE_CANDIDATE_LOWER_BOUND"
+    ],
+    [
+      "云南·澄江市",
+      0,
+      "UNKNOWN_NOT_DETECTED"
+    ],
+    [
+      "云南·禄丰市",
+      0,
+      "UNKNOWN_NOT_DETECTED"
+    ],
+    [
+      "云南·通海县",
+      2,
+      "POSITIVE_CANDIDATE_LOWER_BOUND"
+    ],
+    [
+      "四川·米易县",
+      0,
+      "UNKNOWN_NOT_DETECTED"
+    ],
+    [
+      "云南·凤庆县",
+      0,
+      "UNKNOWN_NOT_DETECTED"
+    ],
+    [
+      "云南·勐腊县",
+      0,
+      "UNKNOWN_NOT_DETECTED"
+    ],
+    [
+      "云南·南涧县",
+      0,
+      "UNKNOWN_NOT_DETECTED"
+    ],
+    [
+      "云南·宁洱县",
+      0,
+      "UNKNOWN_NOT_DETECTED"
+    ],
+    [
+      "云南·安宁市",
+      0,
+      "UNKNOWN_NOT_DETECTED"
+    ],
+    [
+      "云南·富民县",
+      0,
+      "UNKNOWN_NOT_DETECTED"
+    ],
+    [
+      "云南·嵩明县",
+      1,
+      "POSITIVE_CANDIDATE_LOWER_BOUND"
+    ],
+    [
+      "云南·永平县",
+      2,
+      "POSITIVE_CANDIDATE_LOWER_BOUND"
+    ],
+    [
+      "云南·石林县",
+      0,
+      "UNKNOWN_NOT_DETECTED"
+    ],
+    [
+      "云南·耿马傣族佤族自治县",
+      0,
+      "UNKNOWN_NOT_DETECTED"
+    ],
+    [
+      "云南·陇川县",
+      0,
+      "UNKNOWN_NOT_DETECTED"
+    ],
+    [
+      "浙江·温岭市",
+      3,
+      "POSITIVE_CANDIDATE_LOWER_BOUND"
+    ],
+    [
+      "云南·宾川县",
+      0,
+      "UNKNOWN_NOT_DETECTED"
+    ]
+  ],
+  "park": [
+    [
+      "云南·建水县",
+      2,
+      "POSITIVE_CANDIDATE_LOWER_BOUND"
+    ],
+    [
+      "云南·大理市",
+      2,
+      "POSITIVE_CANDIDATE_LOWER_BOUND"
+    ],
+    [
+      "云南·隆阳区",
+      5,
+      "POSITIVE_CANDIDATE_LOWER_BOUND"
+    ],
+    [
+      "云南·沾益区",
+      5,
+      "POSITIVE_CANDIDATE_LOWER_BOUND"
+    ],
+    [
+      "云南·石屏县",
+      0,
+      "UNKNOWN_NOT_DETECTED"
+    ]
+  ],
+  "market_positive": 9,
+  "market_unknown": 14,
+  "park_positive": 4,
+  "park_unknown": 1,
+  "freeze": "no score, rating, thresholds or workbook changes"
+}
