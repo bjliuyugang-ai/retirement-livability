@@ -1,0 +1,90 @@
+name: Anju remaining market evidence and open space correction
+on:
+  push:
+    branches: [anju-production-pharmacy-20261125]
+    paths: [".github/workflows/anju-life-remaining-evidence-20261203.yml"]
+permissions:
+  contents: write
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      AMAP_WEB_KEY: ${{ secrets.AMAP_WEB_SERVICE_KEY || secrets.AMAP_WEB_KEY || secrets.AMAP_KEY }}
+      ANJU_MAX_REQUESTS: "160"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Targeted evidence only
+        run: |
+          PYTHONPATH=anju/scripts python - <<'PY'
+          import hospital_access_110 as api
+          import json,pathlib,datetime,re,math
+          def load(p):return json.loads(pathlib.Path("anju/results/"+p).read_text())
+          audit=load("life_correction_20261203/retail_market_evidence_disposition_v1_20261203.json")
+          pharm=load("pharmacy_1km/latest.json")
+          old=load("oldtown_spatial_audit_20261202/latest.json")
+          residential=load("residential_evidence_closure_20261202/latest.json")
+          parks=load("parks_open_space_1km/latest.json")
+          refs={r["area"]:{"center":r["center_gcj02"],"adcode":r["adcode"],"anchor":r.get("anchor","原政府参考点"),"origin_type":"government_proxy"} for r in pharm["rows"]}
+          for r in old["rows"]:
+            t=[t for t in r.get("oldtown_targets",[]) if t.get("status")=="DIAGNOSTIC_LOCATION" and t.get("center")]
+            if len(t)==1:refs[r["area"]].update(center=t[0]["center"],anchor=t[0].get("query","老城样点"),origin_type="oldtown_diagnostic")
+          for r in residential["rows"]:
+            if not r.get("center") or (r["area"]=="云南·大理市" and "下关" in r["anchor"]):continue
+            refs[r["area"]].update(center=r["center"],anchor=r["anchor"],origin_type="residential_diagnostic")
+          areas=[r["area"] for r in audit["remaining_76"] if not r["within1km_sample_candidate"]]
+          areas+=["云南·宾川县"]
+          park_areas=[r["area"] for r in parks["rows"] if not r["park_count"] and not r["city_square_count"] and not r["botanical_garden_count"]]
+          def dist(a,b):
+            try:
+              x,y=map(float,a.split(","));u,v=map(float,b.split(","));return math.hypot((x-u)*111.32*math.cos(math.radians((y+v)/2)),(y-v)*111.32)
+            except:return float("inf")
+          def classify(n):
+            if re.search(r"暂停营业|已关闭|停业|酒坊|经营部|门市|商行|摊位|肉行|屠宰|配送|代办处|出入口|停车场|交易区|[0-9一二三四五六七八九十]+[栋幢号摊]|[A-Z]区$|超市|便利店|生鲜驿站|供应站|店[）)]?$",n):return False
+            return bool(re.search(r"(农贸市场|菜市场|集贸市场|综合市场|菜场|农贸城|农贸中心市场|综合集市|农贸集市|农贸综合市场|生鲜市场)([（(][^）)]{1,30}[）)])?$",n)) and not bool(re.search(r"批发|市场店|菜场店",n))
+          def query(ref,types,keywords,pages=2):
+            items={};qs=[]
+            for keyword in keywords:
+              for page in range(1,pages+1):
+                if api.HALT:break
+                d,e=api.amap_json("/v5/place/around",{"location":ref["center"],"radius":"1000","keywords":keyword,"types":types,"page_size":"25","page_num":str(page)})
+                ps=(d or {}).get("pois",[])
+                qs.append({"keyword":keyword,"page":page,"returned":len(ps),"error":e})
+                for p in ps:
+                  n=str(p.get("name",""));loc=str(p.get("location",""))
+                  if str(p.get("adcode"))!=str(ref["adcode"]) or dist(ref["center"],loc)>1.0:continue
+                  items[p.get("id") or n+loc]={k:p.get(k,"") for k in ("id","name","address","location","typecode","adcode")}
+                if e or len(ps)<25:break
+            return list(items.values()),qs
+          rows=[]
+          for a in areas:
+            ref=refs[a];items,qs=query(ref,"060700",["农贸市场","菜市场","集贸市场"])
+            keep=[];dup=[]
+            for p in items:
+              if not classify(p["name"]):continue
+              norm=re.sub(r"\s|[（(].*?[）)]","",p["name"])
+              if any(x["normalized_name"]==norm and dist(x["location"],p["location"])<0.2 for x in keep):dup.append(p);continue
+              keep.append({**p,"normalized_name":norm})
+            rows.append({"area":a,**ref,"queries":qs,"total_unique_returned":len(items),"candidates":keep,"count":len(keep),"duplicates":dup,"other_pois":[p for p in items if not classify(p["name"])],"status":"PARTIAL_QUERY" if len(qs)<3 or any(x["error"] for x in qs) else ("POSITIVE_CANDIDATE_LOWER_BOUND" if keep else "UNKNOWN_NOT_DETECTED")})
+          prows=[]
+          for a in park_areas:
+            ref=refs[a];items,qs=query(ref,"110101|110103|110105",[""],2)
+            keep=[p for p in items if not re.search(r"停车场|出入口|管理处|售票|卫生间|公交|商场|住宅|已关闭|暂停营业|[东西南北]门$",p["name"])]
+            prows.append({"area":a,**ref,"queries":qs,"candidates":keep,"count":len(keep),"status":"PARTIAL_QUERY" if not qs or any(x["error"] for x in qs) else ("POSITIVE_CANDIDATE_LOWER_BOUND" if keep else "UNKNOWN_NOT_DETECTED")})
+          p=pathlib.Path("anju/results/life_correction_20261203/remaining_market_park/latest.json");p.parent.mkdir(parents=True,exist_ok=True)
+          p.write_text(json.dumps({"utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"requests":api.REQUESTS,"halt":api.HALT,"market_rows":rows,"park_rows":prows,"scope":"Only preidentified unresolved market candidates and all-three open-space no-hit cases. Evidence only; no scores; 1km radius not walk route; name screen not exhaustive."},ensure_ascii=False,indent=2))
+          print(json.dumps({"requests":api.REQUESTS,"halt":api.HALT,"market":[(r["area"],r["count"],r["status"]) for r in rows],"park":[(r["area"],r["count"],r["status"]) for r in prows]},ensure_ascii=False))
+          PY
+      - name: Persist evidence only
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          f=anju/results/life_correction_20261203/remaining_market_park/latest.json
+          if [ -f "$f" ]; then
+            git add "$f"
+            if ! git diff --cached --quiet; then
+              git commit -m 'Persist remaining retail and open space evidence'
+              git push origin HEAD:anju-production-pharmacy-20261125
+            fi
+          fi
