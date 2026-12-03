@@ -1,0 +1,3399 @@
+{
+  "date_utc": "2026-12-03T09:26:56.291567+00:00",
+  "manifest": {
+    "date": "2026-12-03",
+    "baseline": "安居_交通110片区保守下限转化_V1.1_20261201.xlsx",
+    "scope": "39 original unconfirmed rail rows only plus 11 previously identified mature residential diagnostic anchors; candidate station selection not exhaustive; no rating changes",
+    "candidate_rail": {
+      "东川区": [
+        "嵩明"
+      ],
+      "云龙县": [
+        "永平县",
+        "漾濞"
+      ],
+      "华坪县": [
+        "盐边",
+        "攀枝花南"
+      ],
+      "双江拉祜族佤族布朗族傣族自治县": [
+        "临沧"
+      ],
+      "大姚县": [
+        "元谋西",
+        "永仁"
+      ],
+      "孟连傣族拉祜族佤族自治县": [
+        "普洱"
+      ],
+      "巧家县": [
+        "德昌西",
+        "西昌西"
+      ],
+      "文山市": [
+        "普者黑"
+      ],
+      "昌宁县": [
+        "保山",
+        "云县"
+      ],
+      "易门县": [
+        "昆阳",
+        "禄丰南"
+      ],
+      "景东县": [
+        "云县",
+        "巍山"
+      ],
+      "景谷傣族县": [
+        "宁洱"
+      ],
+      "梁河县": [
+        "蒲缥",
+        "保山"
+      ],
+      "武定县": [
+        "元谋西",
+        "禄丰南",
+        "昆明"
+      ],
+      "永德县": [
+        "蒲缥",
+        "临沧"
+      ],
+      "江城县": [
+        "墨江",
+        "宁洱"
+      ],
+      "沧源佤族自治县": [
+        "临沧"
+      ],
+      "泸水市": [
+        "保山",
+        "蒲缥"
+      ],
+      "澜沧拉祜族自治县": [
+        "普洱"
+      ],
+      "瑞丽市": [
+        "蒲缥"
+      ],
+      "盈江县": [
+        "蒲缥",
+        "保山"
+      ],
+      "禄劝彝族苗族自治县": [
+        "昆明",
+        "元谋西"
+      ],
+      "红河县": [
+        "建水"
+      ],
+      "绿春县": [
+        "建水"
+      ],
+      "耿马傣族佤族自治县": [
+        "临沧"
+      ],
+      "腾冲市": [
+        "蒲缥",
+        "保山"
+      ],
+      "芒市": [
+        "蒲缥"
+      ],
+      "西盟佤族自治县": [
+        "普洱"
+      ],
+      "镇康县": [
+        "蒲缥",
+        "临沧"
+      ],
+      "镇沅县": [
+        "墨江",
+        "宁洱"
+      ],
+      "陆良县": [
+        "石林西",
+        "曲靖"
+      ],
+      "陇川县": [
+        "蒲缥"
+      ],
+      "马关县": [
+        "普者黑"
+      ],
+      "龙陵县": [
+        "蒲缥",
+        "保山"
+      ],
+      "会东县": [
+        "攀枝花南",
+        "米易东"
+      ],
+      "会理市": [
+        "米易东",
+        "德昌西"
+      ],
+      "宁南县": [
+        "德昌西",
+        "西昌西"
+      ],
+      "信宜市": [
+        "茂名"
+      ],
+      "五指山市": [
+        "陵水",
+        "三亚",
+        "亚龙湾"
+      ]
+    },
+    "oldtown": {
+      "大理市": [
+        "大理",
+        "大理凤仪机场"
+      ],
+      "建水县": [
+        "建水",
+        "昆明长水国际机场"
+      ],
+      "永平县": [
+        "永平县",
+        "保山云瑞机场"
+      ],
+      "沾益区": [
+        "曲靖北",
+        "昆明长水国际机场"
+      ],
+      "石屏县": [
+        "建水",
+        "昆明长水国际机场"
+      ],
+      "蒙自市": [
+        "红河",
+        "文山砚山机场"
+      ],
+      "通海县": [
+        "通海",
+        "昆明长水国际机场"
+      ],
+      "隆阳区": [
+        "保山",
+        "保山云瑞机场"
+      ],
+      "温岭市": [
+        "温岭西",
+        "台州路桥机场"
+      ],
+      "泸水市": [
+        "保山",
+        "保山云瑞机场"
+      ],
+      "盈江县": [
+        "蒲缥",
+        "德宏芒市国际机场"
+      ]
+    },
+    "stationProvince": {
+      "德昌西": "51",
+      "西昌西": "51",
+      "米易东": "51",
+      "盐边": "51",
+      "攀枝花南": "51",
+      "茂名": "44",
+      "陵水": "46",
+      "三亚": "46",
+      "亚龙湾": "46",
+      "温岭西": "33"
+    },
+    "station_service_evidence": {
+      "default": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "蒲缥": "https://www.baoshan.gov.cn/info/7711/10357594.htm",
+      "茂名": "https://train.qunar.com/train/timetable/C6914?date=2026-11-27",
+      "陵水": "https://hi.people.com.cn/n2/2026/1127/c231190-41762254.html",
+      "三亚": "https://hi.people.com.cn/n2/2026/1127/c231190-41762254.html",
+      "亚龙湾": "https://hi.people.com.cn/n2/2026/1127/c231190-41762254.html",
+      "米易东": "https://huoche.qunar.com/train/tickets/dechang-to-panzhihuanan/2026-12-03",
+      "德昌西": "https://huoche.qunar.com/train/tickets/dechang-to-panzhihuanan/2026-12-03",
+      "石林西": "https://train-cn.buildhub.top/p/station-shilinxi/"
+    }
+  },
+  "requests": 124,
+  "halt": "",
+  "rail_routes": [
+    {
+      "area": "云南·东川区",
+      "anchor": "云南东川区人民政府",
+      "origin": "103.187135,26.082204",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "嵩明",
+      "destination_evidence": {
+        "name": "嵩明",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0FFH6VEZZ",
+          "name": "嵩明站",
+          "address": "",
+          "location": "103.137645,25.239737",
+          "adcode": "530127",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0FFH6VEZZ",
+            "name": "嵩明站",
+            "address": "",
+            "location": "103.137645,25.239737",
+            "adcode": "530127",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 109504,
+        "duration_s": 5125
+      }
+    },
+    {
+      "area": "云南·云龙县",
+      "anchor": "云南云龙县人民政府",
+      "origin": "99.370216,25.885278",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "永平县",
+      "destination_evidence": {
+        "name": "永平县",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0IAGCCN9L",
+          "name": "永平县站",
+          "address": "",
+          "location": "99.541539,25.406003",
+          "adcode": "532928",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0IAGCCN9L",
+            "name": "永平县站",
+            "address": "",
+            "location": "99.541539,25.406003",
+            "adcode": "532928",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 182384,
+        "duration_s": 8291
+      }
+    },
+    {
+      "area": "云南·云龙县",
+      "anchor": "云南云龙县人民政府",
+      "origin": "99.370216,25.885278",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "漾濞",
+      "destination_evidence": {
+        "name": "漾濞",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0IDLH3AYP",
+          "name": "漾濞站",
+          "address": "",
+          "location": "99.963244,25.659768",
+          "adcode": "532922",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0IDLH3AYP",
+            "name": "漾濞站",
+            "address": "",
+            "location": "99.963244,25.659768",
+            "adcode": "532922",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 94871,
+        "duration_s": 4693
+      }
+    },
+    {
+      "area": "云南·华坪县",
+      "anchor": "云南华坪县人民政府",
+      "origin": "101.265846,26.630661",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "盐边",
+      "destination_evidence": {
+        "name": "盐边",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0FFLISS74",
+          "name": "盐边站",
+          "address": "",
+          "location": "101.853621,26.652751",
+          "adcode": "510422",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0FFLISS74",
+            "name": "盐边站",
+            "address": "",
+            "location": "101.853621,26.652751",
+            "adcode": "510422",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 85962,
+        "duration_s": 4550
+      }
+    },
+    {
+      "area": "云南·华坪县",
+      "anchor": "云南华坪县人民政府",
+      "origin": "101.265846,26.630661",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "攀枝花南",
+      "destination_evidence": {
+        "name": "攀枝花南",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0FFLC2D5L",
+          "name": "攀枝花南站",
+          "address": "",
+          "location": "101.748066,26.468081",
+          "adcode": "510411",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0FFLC2D5L",
+            "name": "攀枝花南站",
+            "address": "",
+            "location": "101.748066,26.468081",
+            "adcode": "510411",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 78037,
+        "duration_s": 4200
+      }
+    },
+    {
+      "area": "云南·双江拉祜族佤族布朗族傣族自治县",
+      "anchor": "云南双江拉祜族佤族布朗族傣族自治县人民政府",
+      "origin": "99.819912,23.482084",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "临沧",
+      "destination_evidence": {
+        "name": "临沧",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0G2YHQV77",
+          "name": "临沧站",
+          "address": "锦绣大道",
+          "location": "100.112267,23.930590",
+          "adcode": "530902",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0G2YHQV77",
+            "name": "临沧站",
+            "address": "锦绣大道",
+            "location": "100.112267,23.930590",
+            "adcode": "530902",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 71715,
+        "duration_s": 3938
+      }
+    },
+    {
+      "area": "云南·大姚县",
+      "anchor": "云南大姚县人民政府",
+      "origin": "101.337428,25.729588",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "元谋西",
+      "destination_evidence": {
+        "name": "元谋西",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0FFKVAQNF",
+          "name": "元谋西站",
+          "address": "",
+          "location": "101.840562,25.708160",
+          "adcode": "532328",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0FFKVAQNF",
+            "name": "元谋西站",
+            "address": "",
+            "location": "101.840562,25.708160",
+            "adcode": "532328",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 114435,
+        "duration_s": 5197
+      }
+    },
+    {
+      "area": "云南·大姚县",
+      "anchor": "云南大姚县人民政府",
+      "origin": "101.337428,25.729588",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "永仁",
+      "destination_evidence": {
+        "name": "永仁",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0FFLACUZ8",
+          "name": "永仁站",
+          "address": "",
+          "location": "101.710362,26.048900",
+          "adcode": "532327",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0FFLACUZ8",
+            "name": "永仁站",
+            "address": "",
+            "location": "101.710362,26.048900",
+            "adcode": "532327",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 75838,
+        "duration_s": 3511
+      }
+    },
+    {
+      "area": "云南·孟连傣族拉祜族佤族自治县",
+      "anchor": "云南孟连傣族拉祜族佤族自治县人民政府",
+      "origin": "99.584071,22.329655",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "普洱",
+      "destination_evidence": {
+        "name": "普洱",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0HA5ALS8P",
+          "name": "普洱站",
+          "address": "土桥路53号",
+          "location": "100.941871,22.775211",
+          "adcode": "530802",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0HA5ALS8P",
+            "name": "普洱站",
+            "address": "土桥路53号",
+            "location": "100.941871,22.775211",
+            "adcode": "530802",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 194708,
+        "duration_s": 10065
+      }
+    },
+    {
+      "area": "云南·巧家县",
+      "anchor": "云南巧家县人民政府",
+      "origin": "102.930074,26.909106",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "德昌西",
+      "destination_evidence": {
+        "name": "德昌西",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0HKCCBQKW",
+          "name": "德昌西站",
+          "address": "",
+          "location": "102.166621,27.396821",
+          "adcode": "513424",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0HKCCBQKW",
+            "name": "德昌西站",
+            "address": "",
+            "location": "102.166621,27.396821",
+            "adcode": "513424",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "https://huoche.qunar.com/train/tickets/dechang-to-panzhihuanan/2026-12-03",
+      "result": {
+        "distance_m": 245482,
+        "duration_s": 11668
+      }
+    },
+    {
+      "area": "云南·巧家县",
+      "anchor": "云南巧家县人民政府",
+      "origin": "102.930074,26.909106",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "西昌西",
+      "destination_evidence": {
+        "name": "西昌西",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0HG5LCNTL",
+          "name": "西昌西站",
+          "address": "宁远大道",
+          "location": "102.161793,27.868233",
+          "adcode": "513401",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0HG5LCNTL",
+            "name": "西昌西站",
+            "address": "宁远大道",
+            "location": "102.161793,27.868233",
+            "adcode": "513401",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 304498,
+        "duration_s": 13630
+      }
+    },
+    {
+      "area": "云南·文山市",
+      "anchor": "云南文山市人民政府",
+      "origin": "104.233237,23.386830",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "普者黑",
+      "destination_evidence": {
+        "name": "普者黑",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0FFHJLE8I",
+          "name": "普者黑站",
+          "address": "",
+          "location": "104.179841,23.969805",
+          "adcode": "532626",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0FFHJLE8I",
+            "name": "普者黑站",
+            "address": "",
+            "location": "104.179841,23.969805",
+            "adcode": "532626",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 94351,
+        "duration_s": 5073
+      }
+    },
+    {
+      "area": "云南·昌宁县",
+      "anchor": "云南昌宁县人民政府",
+      "origin": "99.605802,24.827292",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "保山",
+      "destination_evidence": {
+        "name": "保山",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0H1GSTP3N",
+          "name": "保山站",
+          "address": "",
+          "location": "99.178135,25.153669",
+          "adcode": "530502",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0H1GSTP3N",
+            "name": "保山站",
+            "address": "",
+            "location": "99.178135,25.153669",
+            "adcode": "530502",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 95278,
+        "duration_s": 5042
+      }
+    },
+    {
+      "area": "云南·昌宁县",
+      "anchor": "云南昌宁县人民政府",
+      "origin": "99.605802,24.827292",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "云县",
+      "destination_evidence": {
+        "name": "云县",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0GK5CAUEX",
+          "name": "云县站",
+          "address": "",
+          "location": "100.126877,24.398731",
+          "adcode": "530922",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0GK5CAUEX",
+            "name": "云县站",
+            "address": "",
+            "location": "100.126877,24.398731",
+            "adcode": "530922",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 83587,
+        "duration_s": 3789
+      }
+    },
+    {
+      "area": "云南·易门县",
+      "anchor": "云南易门县人民政府",
+      "origin": "102.161947,24.672156",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "昆阳",
+      "destination_evidence": {
+        "name": "昆阳",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0FFFENE1D",
+          "name": "昆阳站",
+          "address": "郑和路中段",
+          "location": "102.609061,24.662859",
+          "adcode": "530115",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0FFFENE1D",
+            "name": "昆阳站",
+            "address": "郑和路中段",
+            "location": "102.609061,24.662859",
+            "adcode": "530115",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 112869,
+        "duration_s": 5434
+      }
+    },
+    {
+      "area": "云南·易门县",
+      "anchor": "云南易门县人民政府",
+      "origin": "102.161947,24.672156",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "禄丰南",
+      "destination_evidence": {
+        "name": "禄丰南",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0FFFFZMJ0",
+          "name": "禄丰南站",
+          "address": "侏罗纪大街西150米",
+          "location": "102.063658,25.120056",
+          "adcode": "532302",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0FFFFZMJ0",
+            "name": "禄丰南站",
+            "address": "侏罗纪大街西150米",
+            "location": "102.063658,25.120056",
+            "adcode": "532302",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 83848,
+        "duration_s": 4552
+      }
+    },
+    {
+      "area": "云南·景东县",
+      "anchor": "云南省景东彝族自治县人民政府",
+      "origin": "100.834031,24.447794",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "云县",
+      "destination_evidence": {
+        "name": "云县",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0GK5CAUEX",
+          "name": "云县站",
+          "address": "",
+          "location": "100.126877,24.398731",
+          "adcode": "530922",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0GK5CAUEX",
+            "name": "云县站",
+            "address": "",
+            "location": "100.126877,24.398731",
+            "adcode": "530922",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 226560,
+        "duration_s": 10067
+      }
+    },
+    {
+      "area": "云南·景东县",
+      "anchor": "云南省景东彝族自治县人民政府",
+      "origin": "100.834031,24.447794",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "巍山",
+      "destination_evidence": {
+        "name": "巍山",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0G2VSK0OI",
+          "name": "巍山站",
+          "address": "",
+          "location": "100.294004,25.229618",
+          "adcode": "532927",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0G2VSK0OI",
+            "name": "巍山站",
+            "address": "",
+            "location": "100.294004,25.229618",
+            "adcode": "532927",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 129798,
+        "duration_s": 5601
+      }
+    },
+    {
+      "area": "云南·景谷傣族县",
+      "anchor": "云南省景谷傣族彝族自治县人民政府",
+      "origin": "100.703022,23.496761",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "宁洱",
+      "destination_evidence": {
+        "name": "宁洱",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0HA5ALCTJ",
+          "name": "宁洱站",
+          "address": "小何家寨附近",
+          "location": "101.064139,23.048640",
+          "adcode": "530821",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0HA5ALCTJ",
+            "name": "宁洱站",
+            "address": "小何家寨附近",
+            "location": "101.064139,23.048640",
+            "adcode": "530821",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 91937,
+        "duration_s": 7119
+      }
+    },
+    {
+      "area": "云南·梁河县",
+      "anchor": "云南梁河县人民政府",
+      "origin": "98.297472,24.805924",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "蒲缥",
+      "destination_evidence": {
+        "name": "蒲缥",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0M6YCSATO",
+          "name": "蒲缥站",
+          "address": "蒲缥镇侯家村",
+          "location": "99.001704,25.024564",
+          "adcode": "530502",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0M6YCSATO",
+            "name": "蒲缥站",
+            "address": "蒲缥镇侯家村",
+            "location": "99.001704,25.024564",
+            "adcode": "530502",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "https://www.baoshan.gov.cn/info/7711/10357594.htm",
+      "result": {
+        "distance_m": 165113,
+        "duration_s": 8234
+      }
+    },
+    {
+      "area": "云南·梁河县",
+      "anchor": "云南梁河县人民政府",
+      "origin": "98.297472,24.805924",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "保山",
+      "destination_evidence": {
+        "name": "保山",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0H1GSTP3N",
+          "name": "保山站",
+          "address": "",
+          "location": "99.178135,25.153669",
+          "adcode": "530502",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0H1GSTP3N",
+            "name": "保山站",
+            "address": "",
+            "location": "99.178135,25.153669",
+            "adcode": "530502",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 185538,
+        "duration_s": 9327
+      }
+    },
+    {
+      "area": "云南·武定县",
+      "anchor": "云南武定县人民政府",
+      "origin": "102.404693,25.531823",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "元谋西",
+      "destination_evidence": {
+        "name": "元谋西",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0FFKVAQNF",
+          "name": "元谋西站",
+          "address": "",
+          "location": "101.840562,25.708160",
+          "adcode": "532328",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0FFKVAQNF",
+            "name": "元谋西站",
+            "address": "",
+            "location": "101.840562,25.708160",
+            "adcode": "532328",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 95622,
+        "duration_s": 4336
+      }
+    },
+    {
+      "area": "云南·武定县",
+      "anchor": "云南武定县人民政府",
+      "origin": "102.404693,25.531823",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "禄丰南",
+      "destination_evidence": {
+        "name": "禄丰南",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0FFFFZMJ0",
+          "name": "禄丰南站",
+          "address": "侏罗纪大街西150米",
+          "location": "102.063658,25.120056",
+          "adcode": "532302",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0FFFFZMJ0",
+            "name": "禄丰南站",
+            "address": "侏罗纪大街西150米",
+            "location": "102.063658,25.120056",
+            "adcode": "532302",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 83675,
+        "duration_s": 4242
+      }
+    },
+    {
+      "area": "云南·武定县",
+      "anchor": "云南武定县人民政府",
+      "origin": "102.404693,25.531823",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "昆明",
+      "destination_evidence": {
+        "name": "昆明",
+        "mode": "rail",
+        "chosen": {
+          "id": "B036705IZ2",
+          "name": "昆明站",
+          "address": "北京路1号",
+          "location": "102.722277,25.015257",
+          "adcode": "530111",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B036705IZ2",
+            "name": "昆明站",
+            "address": "北京路1号",
+            "location": "102.722277,25.015257",
+            "adcode": "530111",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 80189,
+        "duration_s": 4625
+      }
+    },
+    {
+      "area": "云南·永德县",
+      "anchor": "云南永德县人民政府",
+      "origin": "99.260184,24.020912",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "蒲缥",
+      "destination_evidence": {
+        "name": "蒲缥",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0M6YCSATO",
+          "name": "蒲缥站",
+          "address": "蒲缥镇侯家村",
+          "location": "99.001704,25.024564",
+          "adcode": "530502",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0M6YCSATO",
+            "name": "蒲缥站",
+            "address": "蒲缥镇侯家村",
+            "location": "99.001704,25.024564",
+            "adcode": "530502",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "https://www.baoshan.gov.cn/info/7711/10357594.htm",
+      "result": {
+        "distance_m": 193725,
+        "duration_s": 12346
+      }
+    },
+    {
+      "area": "云南·永德县",
+      "anchor": "云南永德县人民政府",
+      "origin": "99.260184,24.020912",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "临沧",
+      "destination_evidence": {
+        "name": "临沧",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0G2YHQV77",
+          "name": "临沧站",
+          "address": "锦绣大道",
+          "location": "100.112267,23.930590",
+          "adcode": "530902",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0G2YHQV77",
+            "name": "临沧站",
+            "address": "锦绣大道",
+            "location": "100.112267,23.930590",
+            "adcode": "530902",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 178925,
+        "duration_s": 12099
+      }
+    },
+    {
+      "area": "云南·江城县",
+      "anchor": "云南省江城哈尼族彝族自治县人民政府",
+      "origin": "101.862344,22.585851",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "墨江",
+      "destination_evidence": {
+        "name": "墨江",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0GKR7E63N",
+          "name": "墨江站",
+          "address": "",
+          "location": "101.741083,23.434209",
+          "adcode": "530822",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0GKR7E63N",
+            "name": "墨江站",
+            "address": "",
+            "location": "101.741083,23.434209",
+            "adcode": "530822",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 168662,
+        "duration_s": 16933
+      }
+    },
+    {
+      "area": "云南·江城县",
+      "anchor": "云南省江城哈尼族彝族自治县人民政府",
+      "origin": "101.862344,22.585851",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "宁洱",
+      "destination_evidence": {
+        "name": "宁洱",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0HA5ALCTJ",
+          "name": "宁洱站",
+          "address": "小何家寨附近",
+          "location": "101.064139,23.048640",
+          "adcode": "530821",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0HA5ALCTJ",
+            "name": "宁洱站",
+            "address": "小何家寨附近",
+            "location": "101.064139,23.048640",
+            "adcode": "530821",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 152404,
+        "duration_s": 13862
+      }
+    },
+    {
+      "area": "云南·沧源佤族自治县",
+      "anchor": "云南沧源佤族自治县人民政府",
+      "origin": "99.246350,23.146167",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "临沧",
+      "destination_evidence": {
+        "name": "临沧",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0G2YHQV77",
+          "name": "临沧站",
+          "address": "锦绣大道",
+          "location": "100.112267,23.930590",
+          "adcode": "530902",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0G2YHQV77",
+            "name": "临沧站",
+            "address": "锦绣大道",
+            "location": "100.112267,23.930590",
+            "adcode": "530902",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 168393,
+        "duration_s": 10502
+      }
+    },
+    {
+      "area": "云南·泸水市",
+      "anchor": "泸水市六库街道重阳社区",
+      "origin": "98.854383,25.852313",
+      "origin_type": "oldtown_diagnostic",
+      "mode": "rail",
+      "destination": "保山",
+      "destination_evidence": {
+        "name": "保山",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0H1GSTP3N",
+          "name": "保山站",
+          "address": "",
+          "location": "99.178135,25.153669",
+          "adcode": "530502",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0H1GSTP3N",
+            "name": "保山站",
+            "address": "",
+            "location": "99.178135,25.153669",
+            "adcode": "530502",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 110595,
+        "duration_s": 5977
+      }
+    },
+    {
+      "area": "云南·泸水市",
+      "anchor": "泸水市六库街道重阳社区",
+      "origin": "98.854383,25.852313",
+      "origin_type": "oldtown_diagnostic",
+      "mode": "rail",
+      "destination": "蒲缥",
+      "destination_evidence": {
+        "name": "蒲缥",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0M6YCSATO",
+          "name": "蒲缥站",
+          "address": "蒲缥镇侯家村",
+          "location": "99.001704,25.024564",
+          "adcode": "530502",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0M6YCSATO",
+            "name": "蒲缥站",
+            "address": "蒲缥镇侯家村",
+            "location": "99.001704,25.024564",
+            "adcode": "530502",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "https://www.baoshan.gov.cn/info/7711/10357594.htm",
+      "result": {
+        "distance_m": 143299,
+        "duration_s": 7501
+      }
+    },
+    {
+      "area": "云南·澜沧拉祜族自治县",
+      "anchor": "云南澜沧拉祜族自治县人民政府",
+      "origin": "99.932674,22.556568",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "普洱",
+      "destination_evidence": {
+        "name": "普洱",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0HA5ALS8P",
+          "name": "普洱站",
+          "address": "土桥路53号",
+          "location": "100.941871,22.775211",
+          "adcode": "530802",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0HA5ALS8P",
+            "name": "普洱站",
+            "address": "土桥路53号",
+            "location": "100.941871,22.775211",
+            "adcode": "530802",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 147960,
+        "duration_s": 6969
+      }
+    },
+    {
+      "area": "云南·瑞丽市",
+      "anchor": "云南瑞丽市人民政府",
+      "origin": "97.855423,24.018377",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "蒲缥",
+      "destination_evidence": {
+        "name": "蒲缥",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0M6YCSATO",
+          "name": "蒲缥站",
+          "address": "蒲缥镇侯家村",
+          "location": "99.001704,25.024564",
+          "adcode": "530502",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0M6YCSATO",
+            "name": "蒲缥站",
+            "address": "蒲缥镇侯家村",
+            "location": "99.001704,25.024564",
+            "adcode": "530502",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "https://www.baoshan.gov.cn/info/7711/10357594.htm",
+      "result": {
+        "distance_m": 218279,
+        "duration_s": 10300
+      }
+    },
+    {
+      "area": "云南·盈江县",
+      "anchor": "勐腊路86号",
+      "origin": "97.932883,24.714943",
+      "origin_type": "residential_diagnostic",
+      "mode": "rail",
+      "destination": "蒲缥",
+      "destination_evidence": {
+        "name": "蒲缥",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0M6YCSATO",
+          "name": "蒲缥站",
+          "address": "蒲缥镇侯家村",
+          "location": "99.001704,25.024564",
+          "adcode": "530502",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0M6YCSATO",
+            "name": "蒲缥站",
+            "address": "蒲缥镇侯家村",
+            "location": "99.001704,25.024564",
+            "adcode": "530502",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "https://www.baoshan.gov.cn/info/7711/10357594.htm",
+      "result": {
+        "distance_m": 206133,
+        "duration_s": 10001
+      }
+    },
+    {
+      "area": "云南·盈江县",
+      "anchor": "勐腊路86号",
+      "origin": "97.932883,24.714943",
+      "origin_type": "residential_diagnostic",
+      "mode": "rail",
+      "destination": "保山",
+      "destination_evidence": {
+        "name": "保山",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0H1GSTP3N",
+          "name": "保山站",
+          "address": "",
+          "location": "99.178135,25.153669",
+          "adcode": "530502",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0H1GSTP3N",
+            "name": "保山站",
+            "address": "",
+            "location": "99.178135,25.153669",
+            "adcode": "530502",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 226558,
+        "duration_s": 11063
+      }
+    },
+    {
+      "area": "云南·禄劝彝族苗族自治县",
+      "anchor": "云南禄劝彝族苗族自治县人民政府",
+      "origin": "102.472663,25.552884",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "昆明",
+      "destination_evidence": {
+        "name": "昆明",
+        "mode": "rail",
+        "chosen": {
+          "id": "B036705IZ2",
+          "name": "昆明站",
+          "address": "北京路1号",
+          "location": "102.722277,25.015257",
+          "adcode": "530111",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B036705IZ2",
+            "name": "昆明站",
+            "address": "北京路1号",
+            "location": "102.722277,25.015257",
+            "adcode": "530111",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 87429,
+        "duration_s": 5477
+      }
+    },
+    {
+      "area": "云南·禄劝彝族苗族自治县",
+      "anchor": "云南禄劝彝族苗族自治县人民政府",
+      "origin": "102.472663,25.552884",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "元谋西",
+      "destination_evidence": {
+        "name": "元谋西",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0FFKVAQNF",
+          "name": "元谋西站",
+          "address": "",
+          "location": "101.840562,25.708160",
+          "adcode": "532328",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0FFKVAQNF",
+            "name": "元谋西站",
+            "address": "",
+            "location": "101.840562,25.708160",
+            "adcode": "532328",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 102862,
+        "duration_s": 5222
+      }
+    },
+    {
+      "area": "云南·红河县",
+      "anchor": "云南红河县人民政府",
+      "origin": "102.420975,23.369096",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "建水",
+      "destination_evidence": {
+        "name": "建水",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0FFFS4QHJ",
+          "name": "建水站",
+          "address": "金鸡寨",
+          "location": "102.871523,23.657985",
+          "adcode": "532524",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0FFFS4QHJ",
+            "name": "建水站",
+            "address": "金鸡寨",
+            "location": "102.871523,23.657985",
+            "adcode": "532524",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 130428,
+        "duration_s": 6255
+      }
+    },
+    {
+      "area": "云南·绿春县",
+      "anchor": "云南绿春县人民政府",
+      "origin": "102.390028,22.994840",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "建水",
+      "destination_evidence": {
+        "name": "建水",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0FFFS4QHJ",
+          "name": "建水站",
+          "address": "金鸡寨",
+          "location": "102.871523,23.657985",
+          "adcode": "532524",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0FFFS4QHJ",
+            "name": "建水站",
+            "address": "金鸡寨",
+            "location": "102.871523,23.657985",
+            "adcode": "532524",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 158668,
+        "duration_s": 7493
+      }
+    },
+    {
+      "area": "云南·耿马傣族佤族自治县",
+      "anchor": "云南耿马傣族佤族自治县人民政府",
+      "origin": "99.395125,23.536810",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "临沧",
+      "destination_evidence": {
+        "name": "临沧",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0G2YHQV77",
+          "name": "临沧站",
+          "address": "锦绣大道",
+          "location": "100.112267,23.930590",
+          "adcode": "530902",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0G2YHQV77",
+            "name": "临沧站",
+            "address": "锦绣大道",
+            "location": "100.112267,23.930590",
+            "adcode": "530902",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 104017,
+        "duration_s": 5434
+      }
+    },
+    {
+      "area": "云南·腾冲市",
+      "anchor": "云南腾冲市人民政府",
+      "origin": "98.490276,25.020283",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "蒲缥",
+      "destination_evidence": {
+        "name": "蒲缥",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0M6YCSATO",
+          "name": "蒲缥站",
+          "address": "蒲缥镇侯家村",
+          "location": "99.001704,25.024564",
+          "adcode": "530502",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0M6YCSATO",
+            "name": "蒲缥站",
+            "address": "蒲缥镇侯家村",
+            "location": "99.001704,25.024564",
+            "adcode": "530502",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "https://www.baoshan.gov.cn/info/7711/10357594.htm",
+      "result": {
+        "distance_m": 127274,
+        "duration_s": 6829
+      }
+    },
+    {
+      "area": "云南·腾冲市",
+      "anchor": "云南腾冲市人民政府",
+      "origin": "98.490276,25.020283",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "保山",
+      "destination_evidence": {
+        "name": "保山",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0H1GSTP3N",
+          "name": "保山站",
+          "address": "",
+          "location": "99.178135,25.153669",
+          "adcode": "530502",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0H1GSTP3N",
+            "name": "保山站",
+            "address": "",
+            "location": "99.178135,25.153669",
+            "adcode": "530502",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 147699,
+        "duration_s": 7907
+      }
+    },
+    {
+      "area": "云南·芒市",
+      "anchor": "云南芒市人民政府",
+      "origin": "98.588237,24.433727",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "蒲缥",
+      "destination_evidence": {
+        "name": "蒲缥",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0M6YCSATO",
+          "name": "蒲缥站",
+          "address": "蒲缥镇侯家村",
+          "location": "99.001704,25.024564",
+          "adcode": "530502",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0M6YCSATO",
+            "name": "蒲缥站",
+            "address": "蒲缥镇侯家村",
+            "location": "99.001704,25.024564",
+            "adcode": "530502",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "https://www.baoshan.gov.cn/info/7711/10357594.htm",
+      "result": {
+        "distance_m": 125931,
+        "duration_s": 7085
+      }
+    },
+    {
+      "area": "云南·西盟佤族自治县",
+      "anchor": "云南西盟佤族自治县人民政府",
+      "origin": "99.589875,22.644066",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "普洱",
+      "destination_evidence": {
+        "name": "普洱",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0HA5ALS8P",
+          "name": "普洱站",
+          "address": "土桥路53号",
+          "location": "100.941871,22.775211",
+          "adcode": "530802",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0HA5ALS8P",
+            "name": "普洱站",
+            "address": "土桥路53号",
+            "location": "100.941871,22.775211",
+            "adcode": "530802",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 215191,
+        "duration_s": 10643
+      }
+    },
+    {
+      "area": "云南·镇康县",
+      "anchor": "云南镇康县人民政府",
+      "origin": "98.822105,23.764638",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "蒲缥",
+      "destination_evidence": {
+        "name": "蒲缥",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0M6YCSATO",
+          "name": "蒲缥站",
+          "address": "蒲缥镇侯家村",
+          "location": "99.001704,25.024564",
+          "adcode": "530502",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0M6YCSATO",
+            "name": "蒲缥站",
+            "address": "蒲缥镇侯家村",
+            "location": "99.001704,25.024564",
+            "adcode": "530502",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "https://www.baoshan.gov.cn/info/7711/10357594.htm",
+      "result": {
+        "distance_m": 225759,
+        "duration_s": 17433
+      }
+    },
+    {
+      "area": "云南·镇康县",
+      "anchor": "云南镇康县人民政府",
+      "origin": "98.822105,23.764638",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "临沧",
+      "destination_evidence": {
+        "name": "临沧",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0G2YHQV77",
+          "name": "临沧站",
+          "address": "锦绣大道",
+          "location": "100.112267,23.930590",
+          "adcode": "530902",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0G2YHQV77",
+            "name": "临沧站",
+            "address": "锦绣大道",
+            "location": "100.112267,23.930590",
+            "adcode": "530902",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 178833,
+        "duration_s": 8024
+      }
+    },
+    {
+      "area": "云南·镇沅县",
+      "anchor": "云南省镇沅彝族哈尼族拉祜族自治县人民政府",
+      "origin": "101.108058,24.004116",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "墨江",
+      "destination_evidence": {
+        "name": "墨江",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0GKR7E63N",
+          "name": "墨江站",
+          "address": "",
+          "location": "101.741083,23.434209",
+          "adcode": "530822",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0GKR7E63N",
+            "name": "墨江站",
+            "address": "",
+            "location": "101.741083,23.434209",
+            "adcode": "530822",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 125529,
+        "duration_s": 6101
+      }
+    },
+    {
+      "area": "云南·镇沅县",
+      "anchor": "云南省镇沅彝族哈尼族拉祜族自治县人民政府",
+      "origin": "101.108058,24.004116",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "宁洱",
+      "destination_evidence": {
+        "name": "宁洱",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0HA5ALCTJ",
+          "name": "宁洱站",
+          "address": "小何家寨附近",
+          "location": "101.064139,23.048640",
+          "adcode": "530821",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0HA5ALCTJ",
+            "name": "宁洱站",
+            "address": "小何家寨附近",
+            "location": "101.064139,23.048640",
+            "adcode": "530821",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 141376,
+        "duration_s": 8780
+      }
+    },
+    {
+      "area": "云南·陆良县",
+      "anchor": "云南陆良县人民政府",
+      "origin": "103.666732,25.030069",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "石林西",
+      "destination_evidence": {
+        "name": "石林西",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0FFHIANH5",
+          "name": "石林西站",
+          "address": "矣大段附近",
+          "location": "103.243098,24.657319",
+          "adcode": "530126",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0FFHIANH5",
+            "name": "石林西站",
+            "address": "矣大段附近",
+            "location": "103.243098,24.657319",
+            "adcode": "530126",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "https://train-cn.buildhub.top/p/station-shilinxi/",
+      "result": {
+        "distance_m": 81246,
+        "duration_s": 4204
+      }
+    },
+    {
+      "area": "云南·陆良县",
+      "anchor": "云南陆良县人民政府",
+      "origin": "103.666732,25.030069",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "曲靖",
+      "destination_evidence": {
+        "name": "曲靖",
+        "mode": "rail",
+        "chosen": {
+          "id": "B036A00EF5",
+          "name": "曲靖站",
+          "address": "建宁西路250号",
+          "location": "103.791940,25.526128",
+          "adcode": "530302",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B036A00EF5",
+            "name": "曲靖站",
+            "address": "建宁西路250号",
+            "location": "103.791940,25.526128",
+            "adcode": "530302",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 67235,
+        "duration_s": 4657
+      }
+    },
+    {
+      "area": "云南·陇川县",
+      "anchor": "云南陇川县人民政府",
+      "origin": "97.793593,24.183833",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "蒲缥",
+      "destination_evidence": {
+        "name": "蒲缥",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0M6YCSATO",
+          "name": "蒲缥站",
+          "address": "蒲缥镇侯家村",
+          "location": "99.001704,25.024564",
+          "adcode": "530502",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0M6YCSATO",
+            "name": "蒲缥站",
+            "address": "蒲缥镇侯家村",
+            "location": "99.001704,25.024564",
+            "adcode": "530502",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "https://www.baoshan.gov.cn/info/7711/10357594.htm",
+      "result": {
+        "distance_m": 233796,
+        "duration_s": 10692
+      }
+    },
+    {
+      "area": "云南·马关县",
+      "anchor": "云南马关县人民政府",
+      "origin": "104.396351,23.012941",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "普者黑",
+      "destination_evidence": {
+        "name": "普者黑",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0FFHJLE8I",
+          "name": "普者黑站",
+          "address": "",
+          "location": "104.179841,23.969805",
+          "adcode": "532626",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0FFHJLE8I",
+            "name": "普者黑站",
+            "address": "",
+            "location": "104.179841,23.969805",
+            "adcode": "532626",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 155122,
+        "duration_s": 7060
+      }
+    },
+    {
+      "area": "云南·龙陵县",
+      "anchor": "云南龙陵县人民政府",
+      "origin": "98.690084,24.587029",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "蒲缥",
+      "destination_evidence": {
+        "name": "蒲缥",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0M6YCSATO",
+          "name": "蒲缥站",
+          "address": "蒲缥镇侯家村",
+          "location": "99.001704,25.024564",
+          "adcode": "530502",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0M6YCSATO",
+            "name": "蒲缥站",
+            "address": "蒲缥镇侯家村",
+            "location": "99.001704,25.024564",
+            "adcode": "530502",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "https://www.baoshan.gov.cn/info/7711/10357594.htm",
+      "result": {
+        "distance_m": 95067,
+        "duration_s": 5338
+      }
+    },
+    {
+      "area": "云南·龙陵县",
+      "anchor": "云南龙陵县人民政府",
+      "origin": "98.690084,24.587029",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "保山",
+      "destination_evidence": {
+        "name": "保山",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0H1GSTP3N",
+          "name": "保山站",
+          "address": "",
+          "location": "99.178135,25.153669",
+          "adcode": "530502",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0H1GSTP3N",
+            "name": "保山站",
+            "address": "",
+            "location": "99.178135,25.153669",
+            "adcode": "530502",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 115492,
+        "duration_s": 6498
+      }
+    },
+    {
+      "area": "四川·会东县",
+      "anchor": "四川会东县人民政府",
+      "origin": "102.578381,26.634564",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "攀枝花南",
+      "destination_evidence": {
+        "name": "攀枝花南",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0FFLC2D5L",
+          "name": "攀枝花南站",
+          "address": "",
+          "location": "101.748066,26.468081",
+          "adcode": "510411",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0FFLC2D5L",
+            "name": "攀枝花南站",
+            "address": "",
+            "location": "101.748066,26.468081",
+            "adcode": "510411",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 128632,
+        "duration_s": 6336
+      }
+    },
+    {
+      "area": "四川·会东县",
+      "anchor": "四川会东县人民政府",
+      "origin": "102.578381,26.634564",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "米易东",
+      "destination_evidence": {
+        "name": "米易东",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0FFLCDNZY",
+          "name": "米易东站",
+          "address": "",
+          "location": "102.128306,26.905952",
+          "adcode": "510421",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0FFLCDNZY",
+            "name": "米易东站",
+            "address": "",
+            "location": "102.128306,26.905952",
+            "adcode": "510421",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "https://huoche.qunar.com/train/tickets/dechang-to-panzhihuanan/2026-12-03",
+      "result": {
+        "distance_m": 157846,
+        "duration_s": 7224
+      }
+    },
+    {
+      "area": "四川·会理市",
+      "anchor": "四川会理市人民政府",
+      "origin": "102.244617,26.655163",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "米易东",
+      "destination_evidence": {
+        "name": "米易东",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0FFLCDNZY",
+          "name": "米易东站",
+          "address": "",
+          "location": "102.128306,26.905952",
+          "adcode": "510421",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0FFLCDNZY",
+            "name": "米易东站",
+            "address": "",
+            "location": "102.128306,26.905952",
+            "adcode": "510421",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "https://huoche.qunar.com/train/tickets/dechang-to-panzhihuanan/2026-12-03",
+      "result": {
+        "distance_m": 122066,
+        "duration_s": 5638
+      }
+    },
+    {
+      "area": "四川·会理市",
+      "anchor": "四川会理市人民政府",
+      "origin": "102.244617,26.655163",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "德昌西",
+      "destination_evidence": {
+        "name": "德昌西",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0HKCCBQKW",
+          "name": "德昌西站",
+          "address": "",
+          "location": "102.166621,27.396821",
+          "adcode": "513424",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0HKCCBQKW",
+            "name": "德昌西站",
+            "address": "",
+            "location": "102.166621,27.396821",
+            "adcode": "513424",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "https://huoche.qunar.com/train/tickets/dechang-to-panzhihuanan/2026-12-03",
+      "result": {
+        "distance_m": 111809,
+        "duration_s": 5425
+      }
+    },
+    {
+      "area": "四川·宁南县",
+      "anchor": "四川宁南县人民政府",
+      "origin": "102.750539,27.063692",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "德昌西",
+      "destination_evidence": {
+        "name": "德昌西",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0HKCCBQKW",
+          "name": "德昌西站",
+          "address": "",
+          "location": "102.166621,27.396821",
+          "adcode": "513424",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0HKCCBQKW",
+            "name": "德昌西站",
+            "address": "",
+            "location": "102.166621,27.396821",
+            "adcode": "513424",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "https://huoche.qunar.com/train/tickets/dechang-to-panzhihuanan/2026-12-03",
+      "result": {
+        "distance_m": 219498,
+        "duration_s": 9641
+      }
+    },
+    {
+      "area": "四川·宁南县",
+      "anchor": "四川宁南县人民政府",
+      "origin": "102.750539,27.063692",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "西昌西",
+      "destination_evidence": {
+        "name": "西昌西",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0HG5LCNTL",
+          "name": "西昌西站",
+          "address": "宁远大道",
+          "location": "102.161793,27.868233",
+          "adcode": "513401",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0HG5LCNTL",
+            "name": "西昌西站",
+            "address": "宁远大道",
+            "location": "102.161793,27.868233",
+            "adcode": "513401",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 133514,
+        "duration_s": 11198
+      }
+    },
+    {
+      "area": "广东·信宜市",
+      "anchor": "广东信宜市人民政府",
+      "origin": "110.946866,22.354887",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "茂名",
+      "destination_evidence": {
+        "name": "茂名",
+        "mode": "rail",
+        "chosen": {
+          "id": "B029C00B1D",
+          "name": "茂名站",
+          "address": "站前大道",
+          "location": "110.929036,21.642133",
+          "adcode": "440902",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B029C00B1D",
+            "name": "茂名站",
+            "address": "站前大道",
+            "location": "110.929036,21.642133",
+            "adcode": "440902",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "https://train.qunar.com/train/timetable/C6914?date=2026-11-27",
+      "result": {
+        "distance_m": 100689,
+        "duration_s": 4834
+      }
+    },
+    {
+      "area": "海南·五指山市",
+      "anchor": "海南五指山市人民政府",
+      "origin": "109.516784,18.774827",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "陵水",
+      "destination_evidence": {
+        "name": "陵水",
+        "mode": "rail",
+        "chosen": {
+          "id": "B03290LI2M",
+          "name": "陵水站",
+          "address": "站前一横路",
+          "location": "110.033396,18.535868",
+          "adcode": "469028",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B03290LI2M",
+            "name": "陵水站",
+            "address": "站前一横路",
+            "location": "110.033396,18.535868",
+            "adcode": "469028",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "https://hi.people.com.cn/n2/2026/1127/c231190-41762254.html",
+      "result": {
+        "distance_m": 92953,
+        "duration_s": 4426
+      }
+    },
+    {
+      "area": "海南·五指山市",
+      "anchor": "海南五指山市人民政府",
+      "origin": "109.516784,18.774827",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "三亚",
+      "destination_evidence": {
+        "name": "三亚",
+        "mode": "rail",
+        "chosen": {
+          "id": "B03830MO5H",
+          "name": "三亚站",
+          "address": "田独镇下抱坡村育秀路10号",
+          "location": "109.492886,18.296447",
+          "adcode": "460203",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B03830MO5H",
+            "name": "三亚站",
+            "address": "田独镇下抱坡村育秀路10号",
+            "location": "109.492886,18.296447",
+            "adcode": "460203",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "https://hi.people.com.cn/n2/2026/1127/c231190-41762254.html",
+      "result": {
+        "distance_m": 98283,
+        "duration_s": 5995
+      }
+    },
+    {
+      "area": "海南·五指山市",
+      "anchor": "海南五指山市人民政府",
+      "origin": "109.516784,18.774827",
+      "origin_type": "government_proxy",
+      "mode": "rail",
+      "destination": "亚龙湾",
+      "destination_evidence": {
+        "name": "亚龙湾",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0383017RH",
+          "name": "亚龙湾站",
+          "address": "三亚旅游区田独镇吉阳大道",
+          "location": "109.602482,18.302184",
+          "adcode": "460203",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0383017RH",
+            "name": "亚龙湾站",
+            "address": "三亚旅游区田独镇吉阳大道",
+            "location": "109.602482,18.302184",
+            "adcode": "460203",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "https://hi.people.com.cn/n2/2026/1127/c231190-41762254.html",
+      "result": {
+        "distance_m": 83162,
+        "duration_s": 4709
+      }
+    }
+  ],
+  "oldtown_routes": [
+    {
+      "area": "云南·大理市",
+      "anchor": "古城北门生活区",
+      "origin": "100.157061,25.698186",
+      "origin_type": "residential_diagnostic",
+      "mode": "rail",
+      "destination": "大理",
+      "destination_evidence": {
+        "name": "大理",
+        "mode": "rail",
+        "chosen": {
+          "id": "B03680030R",
+          "name": "大理站",
+          "address": "巍山路261号",
+          "location": "100.250635,25.589569",
+          "adcode": "532901",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B03680030R",
+            "name": "大理站",
+            "address": "巍山路261号",
+            "location": "100.250635,25.589569",
+            "adcode": "532901",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 22640,
+        "duration_s": 3313
+      }
+    },
+    {
+      "area": "云南·大理市",
+      "anchor": "古城北门生活区",
+      "origin": "100.157061,25.698186",
+      "origin_type": "residential_diagnostic",
+      "mode": "airport",
+      "destination": "大理凤仪机场",
+      "destination_evidence": {
+        "name": "大理凤仪机场",
+        "mode": "airport",
+        "chosen": {
+          "id": "B0IU5AUZKV",
+          "name": "大理凤仪机场",
+          "address": "机场路",
+          "location": "100.320952,25.646965",
+          "adcode": "532901",
+          "typecode": "150104"
+        },
+        "candidates": [
+          {
+            "id": "B0IU5AUZKV",
+            "name": "大理凤仪机场",
+            "address": "机场路",
+            "location": "100.320952,25.646965",
+            "adcode": "532901",
+            "typecode": "150104"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "result": {
+        "distance_m": 35403,
+        "duration_s": 4104
+      }
+    },
+    {
+      "area": "云南·建水县",
+      "anchor": "临安路古城",
+      "origin": "102.820872,23.611264",
+      "origin_type": "residential_diagnostic",
+      "mode": "rail",
+      "destination": "建水",
+      "destination_evidence": {
+        "name": "建水",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0FFFS4QHJ",
+          "name": "建水站",
+          "address": "金鸡寨",
+          "location": "102.871523,23.657985",
+          "adcode": "532524",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0FFFS4QHJ",
+            "name": "建水站",
+            "address": "金鸡寨",
+            "location": "102.871523,23.657985",
+            "adcode": "532524",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 9226,
+        "duration_s": 1432
+      }
+    },
+    {
+      "area": "云南·建水县",
+      "anchor": "临安路古城",
+      "origin": "102.820872,23.611264",
+      "origin_type": "residential_diagnostic",
+      "mode": "airport",
+      "destination": "昆明长水国际机场",
+      "destination_evidence": {
+        "name": "昆明长水国际机场",
+        "mode": "airport",
+        "chosen": {
+          "id": "B03670W002",
+          "name": "昆明长水国际机场",
+          "address": "大板桥街道长水社区",
+          "location": "102.935835,25.099565",
+          "adcode": "530111",
+          "typecode": "150104"
+        },
+        "candidates": [
+          {
+            "id": "B03670W002",
+            "name": "昆明长水国际机场",
+            "address": "大板桥街道长水社区",
+            "location": "102.935835,25.099565",
+            "adcode": "530111",
+            "typecode": "150104"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "result": {
+        "distance_m": 196569,
+        "duration_s": 9076
+      }
+    },
+    {
+      "area": "云南·永平县",
+      "anchor": "老街社区",
+      "origin": "99.521660,25.462081",
+      "origin_type": "residential_diagnostic",
+      "mode": "rail",
+      "destination": "永平县",
+      "destination_evidence": {
+        "name": "永平县",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0IAGCCN9L",
+          "name": "永平县站",
+          "address": "",
+          "location": "99.541539,25.406003",
+          "adcode": "532928",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0IAGCCN9L",
+            "name": "永平县站",
+            "address": "",
+            "location": "99.541539,25.406003",
+            "adcode": "532928",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 9494,
+        "duration_s": 1221
+      }
+    },
+    {
+      "area": "云南·永平县",
+      "anchor": "老街社区",
+      "origin": "99.521660,25.462081",
+      "origin_type": "residential_diagnostic",
+      "mode": "airport",
+      "destination": "保山云瑞机场",
+      "destination_evidence": {
+        "name": "保山云瑞机场",
+        "mode": "airport",
+        "chosen": {
+          "id": "B036B007VM",
+          "name": "保山云瑞机场",
+          "address": "云瑞街",
+          "location": "99.167978,25.049548",
+          "adcode": "530502",
+          "typecode": "150104"
+        },
+        "candidates": [
+          {
+            "id": "B036B007VM",
+            "name": "保山云瑞机场",
+            "address": "云瑞街",
+            "location": "99.167978,25.049548",
+            "adcode": "530502",
+            "typecode": "150104"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "result": {
+        "distance_m": 96224,
+        "duration_s": 4806
+      }
+    },
+    {
+      "area": "云南·沾益区",
+      "anchor": "曲靖市沾益区西平街道玉林路",
+      "origin": "103.823124,25.592407",
+      "origin_type": "oldtown_diagnostic",
+      "mode": "rail",
+      "destination": "曲靖北",
+      "destination_evidence": {
+        "name": "曲靖北",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0FFGRD2FO",
+          "name": "曲靖北站",
+          "address": "龙泉社区椒树下村77号",
+          "location": "103.783835,25.588864",
+          "adcode": "530303",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0FFGRD2FO",
+            "name": "曲靖北站",
+            "address": "龙泉社区椒树下村77号",
+            "location": "103.783835,25.588864",
+            "adcode": "530303",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 7688,
+        "duration_s": 1013
+      }
+    },
+    {
+      "area": "云南·沾益区",
+      "anchor": "曲靖市沾益区西平街道玉林路",
+      "origin": "103.823124,25.592407",
+      "origin_type": "oldtown_diagnostic",
+      "mode": "airport",
+      "destination": "昆明长水国际机场",
+      "destination_evidence": {
+        "name": "昆明长水国际机场",
+        "mode": "airport",
+        "chosen": {
+          "id": "B03670W002",
+          "name": "昆明长水国际机场",
+          "address": "大板桥街道长水社区",
+          "location": "102.935835,25.099565",
+          "adcode": "530111",
+          "typecode": "150104"
+        },
+        "candidates": [
+          {
+            "id": "B03670W002",
+            "name": "昆明长水国际机场",
+            "address": "大板桥街道长水社区",
+            "location": "102.935835,25.099565",
+            "adcode": "530111",
+            "typecode": "150104"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "result": {
+        "distance_m": 136860,
+        "duration_s": 6319
+      }
+    },
+    {
+      "area": "云南·石屏县",
+      "anchor": "石屏县异龙镇云泉社区",
+      "origin": "102.497531,23.707947",
+      "origin_type": "oldtown_diagnostic",
+      "mode": "rail",
+      "destination": "建水",
+      "destination_evidence": {
+        "name": "建水",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0FFFS4QHJ",
+          "name": "建水站",
+          "address": "金鸡寨",
+          "location": "102.871523,23.657985",
+          "adcode": "532524",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0FFFS4QHJ",
+            "name": "建水站",
+            "address": "金鸡寨",
+            "location": "102.871523,23.657985",
+            "adcode": "532524",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 54784,
+        "duration_s": 3102
+      }
+    },
+    {
+      "area": "云南·石屏县",
+      "anchor": "石屏县异龙镇云泉社区",
+      "origin": "102.497531,23.707947",
+      "origin_type": "oldtown_diagnostic",
+      "mode": "airport",
+      "destination": "昆明长水国际机场",
+      "destination_evidence": {
+        "name": "昆明长水国际机场",
+        "mode": "airport",
+        "chosen": {
+          "id": "B03670W002",
+          "name": "昆明长水国际机场",
+          "address": "大板桥街道长水社区",
+          "location": "102.935835,25.099565",
+          "adcode": "530111",
+          "typecode": "150104"
+        },
+        "candidates": [
+          {
+            "id": "B03670W002",
+            "name": "昆明长水国际机场",
+            "address": "大板桥街道长水社区",
+            "location": "102.935835,25.099565",
+            "adcode": "530111",
+            "typecode": "150104"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "result": {
+        "distance_m": 233739,
+        "duration_s": 10566
+      }
+    },
+    {
+      "area": "云南·蒙自市",
+      "anchor": "义正路",
+      "origin": "103.399049,23.368616",
+      "origin_type": "residential_diagnostic",
+      "mode": "rail",
+      "destination": "红河",
+      "destination_evidence": {
+        "name": "红河",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0H0MZJ7Y1",
+          "name": "红河站",
+          "address": "红河综合交通枢纽南部",
+          "location": "103.352996,23.450455",
+          "adcode": "532503",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0H0MZJ7Y1",
+            "name": "红河站",
+            "address": "红河综合交通枢纽南部",
+            "location": "103.352996,23.450455",
+            "adcode": "532503",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 16656,
+        "duration_s": 1875
+      }
+    },
+    {
+      "area": "云南·蒙自市",
+      "anchor": "义正路",
+      "origin": "103.399049,23.368616",
+      "origin_type": "residential_diagnostic",
+      "mode": "airport",
+      "destination": "文山砚山机场",
+      "destination_evidence": {
+        "name": "文山砚山机场",
+        "mode": "airport",
+        "chosen": {
+          "id": "B036C0NUUC",
+          "name": "文山砚山机场",
+          "address": "",
+          "location": "104.328079,23.556375",
+          "adcode": "532622",
+          "typecode": "150104"
+        },
+        "candidates": [
+          {
+            "id": "B036C0NUUC",
+            "name": "文山砚山机场",
+            "address": "",
+            "location": "104.328079,23.556375",
+            "adcode": "532622",
+            "typecode": "150104"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "result": {
+        "distance_m": 134969,
+        "duration_s": 6461
+      }
+    },
+    {
+      "area": "云南·通海县",
+      "anchor": "古城东路14号",
+      "origin": "102.762076,24.109453",
+      "origin_type": "residential_diagnostic",
+      "mode": "rail",
+      "destination": "通海",
+      "destination_evidence": {
+        "name": "通海",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0FFFAEZTI",
+          "name": "通海站",
+          "address": "九龙村前",
+          "location": "102.668564,24.116377",
+          "adcode": "530423",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0FFFAEZTI",
+            "name": "通海站",
+            "address": "九龙村前",
+            "location": "102.668564,24.116377",
+            "adcode": "530423",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 10390,
+        "duration_s": 1601
+      }
+    },
+    {
+      "area": "云南·通海县",
+      "anchor": "古城东路14号",
+      "origin": "102.762076,24.109453",
+      "origin_type": "residential_diagnostic",
+      "mode": "airport",
+      "destination": "昆明长水国际机场",
+      "destination_evidence": {
+        "name": "昆明长水国际机场",
+        "mode": "airport",
+        "chosen": {
+          "id": "B03670W002",
+          "name": "昆明长水国际机场",
+          "address": "大板桥街道长水社区",
+          "location": "102.935835,25.099565",
+          "adcode": "530111",
+          "typecode": "150104"
+        },
+        "candidates": [
+          {
+            "id": "B03670W002",
+            "name": "昆明长水国际机场",
+            "address": "大板桥街道长水社区",
+            "location": "102.935835,25.099565",
+            "adcode": "530111",
+            "typecode": "150104"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "result": {
+        "distance_m": 135043,
+        "duration_s": 6272
+      }
+    },
+    {
+      "area": "云南·隆阳区",
+      "anchor": "兰城路下巷街",
+      "origin": "99.167971,25.110731",
+      "origin_type": "residential_diagnostic",
+      "mode": "rail",
+      "destination": "保山",
+      "destination_evidence": {
+        "name": "保山",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0H1GSTP3N",
+          "name": "保山站",
+          "address": "",
+          "location": "99.178135,25.153669",
+          "adcode": "530502",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0H1GSTP3N",
+            "name": "保山站",
+            "address": "",
+            "location": "99.178135,25.153669",
+            "adcode": "530502",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 6330,
+        "duration_s": 1037
+      }
+    },
+    {
+      "area": "云南·隆阳区",
+      "anchor": "兰城路下巷街",
+      "origin": "99.167971,25.110731",
+      "origin_type": "residential_diagnostic",
+      "mode": "airport",
+      "destination": "保山云瑞机场",
+      "destination_evidence": {
+        "name": "保山云瑞机场",
+        "mode": "airport",
+        "chosen": {
+          "id": "B036B007VM",
+          "name": "保山云瑞机场",
+          "address": "云瑞街",
+          "location": "99.167978,25.049548",
+          "adcode": "530502",
+          "typecode": "150104"
+        },
+        "candidates": [
+          {
+            "id": "B036B007VM",
+            "name": "保山云瑞机场",
+            "address": "云瑞街",
+            "location": "99.167978,25.049548",
+            "adcode": "530502",
+            "typecode": "150104"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "result": {
+        "distance_m": 13757,
+        "duration_s": 1224
+      }
+    },
+    {
+      "area": "浙江·温岭市",
+      "anchor": "温岭市太平街道东辉社区",
+      "origin": "121.369691,28.373170",
+      "origin_type": "oldtown_diagnostic",
+      "mode": "rail",
+      "destination": "温岭西",
+      "destination_evidence": {
+        "name": "温岭西",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0L0YA5R2V",
+          "name": "温岭西站",
+          "address": "温峤镇焦桐村九龙大道与疏港公路",
+          "location": "121.297562,28.394144",
+          "adcode": "331081",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0L0YA5R2V",
+            "name": "温岭西站",
+            "address": "温峤镇焦桐村九龙大道与疏港公路",
+            "location": "121.297562,28.394144",
+            "adcode": "331081",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 8264,
+        "duration_s": 1206
+      }
+    },
+    {
+      "area": "浙江·温岭市",
+      "anchor": "温岭市太平街道东辉社区",
+      "origin": "121.369691,28.373170",
+      "origin_type": "oldtown_diagnostic",
+      "mode": "airport",
+      "destination": "台州路桥机场",
+      "destination_evidence": {
+        "name": "台州路桥机场",
+        "mode": "airport",
+        "chosen": {
+          "id": "B024005I6T",
+          "name": "台州路桥机场",
+          "address": "空港大道1号",
+          "location": "121.432826,28.559605",
+          "adcode": "331004",
+          "typecode": "150104"
+        },
+        "candidates": [
+          {
+            "id": "B024005I6T",
+            "name": "台州路桥机场",
+            "address": "空港大道1号",
+            "location": "121.432826,28.559605",
+            "adcode": "331004",
+            "typecode": "150104"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "result": {
+        "distance_m": 27445,
+        "duration_s": 2903
+      }
+    },
+    {
+      "area": "云南·泸水市",
+      "anchor": "泸水市六库街道重阳社区",
+      "origin": "98.854383,25.852313",
+      "origin_type": "oldtown_diagnostic",
+      "mode": "rail",
+      "destination": "保山",
+      "destination_evidence": {
+        "name": "保山",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0H1GSTP3N",
+          "name": "保山站",
+          "address": "",
+          "location": "99.178135,25.153669",
+          "adcode": "530502",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0H1GSTP3N",
+            "name": "保山站",
+            "address": "",
+            "location": "99.178135,25.153669",
+            "adcode": "530502",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained",
+      "result": {
+        "distance_m": 110595,
+        "duration_s": 5977
+      }
+    },
+    {
+      "area": "云南·泸水市",
+      "anchor": "泸水市六库街道重阳社区",
+      "origin": "98.854383,25.852313",
+      "origin_type": "oldtown_diagnostic",
+      "mode": "airport",
+      "destination": "保山云瑞机场",
+      "destination_evidence": {
+        "name": "保山云瑞机场",
+        "mode": "airport",
+        "chosen": {
+          "id": "B036B007VM",
+          "name": "保山云瑞机场",
+          "address": "云瑞街",
+          "location": "99.167978,25.049548",
+          "adcode": "530502",
+          "typecode": "150104"
+        },
+        "candidates": [
+          {
+            "id": "B036B007VM",
+            "name": "保山云瑞机场",
+            "address": "云瑞街",
+            "location": "99.167978,25.049548",
+            "adcode": "530502",
+            "typecode": "150104"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "result": {
+        "distance_m": 122300,
+        "duration_s": 5850
+      }
+    },
+    {
+      "area": "云南·盈江县",
+      "anchor": "勐腊路86号",
+      "origin": "97.932883,24.714943",
+      "origin_type": "residential_diagnostic",
+      "mode": "rail",
+      "destination": "蒲缥",
+      "destination_evidence": {
+        "name": "蒲缥",
+        "mode": "rail",
+        "chosen": {
+          "id": "B0M6YCSATO",
+          "name": "蒲缥站",
+          "address": "蒲缥镇侯家村",
+          "location": "99.001704,25.024564",
+          "adcode": "530502",
+          "typecode": "150200"
+        },
+        "candidates": [
+          {
+            "id": "B0M6YCSATO",
+            "name": "蒲缥站",
+            "address": "蒲缥镇侯家村",
+            "location": "99.001704,25.024564",
+            "adcode": "530502",
+            "typecode": "150200"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "service_source": "https://www.baoshan.gov.cn/info/7711/10357594.htm",
+      "result": {
+        "distance_m": 206133,
+        "duration_s": 10001
+      }
+    },
+    {
+      "area": "云南·盈江县",
+      "anchor": "勐腊路86号",
+      "origin": "97.932883,24.714943",
+      "origin_type": "residential_diagnostic",
+      "mode": "airport",
+      "destination": "德宏芒市国际机场",
+      "destination_evidence": {
+        "name": "德宏芒市国际机场",
+        "mode": "airport",
+        "chosen": {
+          "id": "B02B4004N2",
+          "name": "德宏芒市国际机场",
+          "address": "风平镇320国道旁",
+          "location": "98.531945,24.399057",
+          "adcode": "533103",
+          "typecode": "150104"
+        },
+        "candidates": [
+          {
+            "id": "B02B4004N2",
+            "name": "德宏芒市国际机场",
+            "address": "风平镇320国道旁",
+            "location": "98.531945,24.399057",
+            "adcode": "533103",
+            "typecode": "150104"
+          }
+        ],
+        "status": "EXACT_POI"
+      },
+      "status": "ROUTE_OK",
+      "result": {
+        "distance_m": 112392,
+        "duration_s": 5240
+      }
+    }
+  ],
+  "scope": "candidate roads only; no exhaustive nearest proof, no formal rating"
+}
