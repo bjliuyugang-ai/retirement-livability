@@ -1,0 +1,240 @@
+{
+  "schema": "anju_local_hospital_evidence_v1_3",
+  "date": "2026-12-03",
+  "baseline": "V1.1 official frozen, 70岁前 sheet coverage 0.7 rows = 78 (local evidence gap); 19 coverage 1, 13 coverage 0.3",
+  "scope": "Evidence only. Candidate record coverage is NOT verified complete medical score. No score/grade/workbook changes.",
+  "records": [
+    {
+      "area": "云南·武定县",
+      "hospital": "武定县人民医院",
+      "grade": "二甲综合",
+      "grade_evidence": "县政府2025机构简介",
+      "emergency": "120急救中心、疑难危重病救治",
+      "limitation": "24小时成人急诊未明确",
+      "urls": [
+        "https://www.ynwd.gov.cn/info/3904/73760.htm",
+        "https://ynwd.gov.cn/info/2546/45440.htm"
+      ]
+    },
+    {
+      "area": "云南·凤庆县",
+      "hospital": "凤庆县人民医院",
+      "grade": "三乙综合",
+      "grade_evidence": "医院官网：2023年7月评审认定",
+      "emergency": "急诊急救五大中心通过验收；第三方就医指南全天24小时应诊",
+      "limitation": "24小时证据为第三方",
+      "urls": [
+        "https://www.fqxrmyy.com/index.php?c=category&id=2",
+        "https://www.dayi.org.cn/hospital/3826.html"
+      ]
+    },
+    {
+      "area": "云南·马关县",
+      "hospital": "马关县人民医院",
+      "grade": "二甲综合",
+      "grade_evidence": "县政府2026工作报告确认2025复核",
+      "emergency": "急诊医学科、ICU；第三方就医指南全天24小时应诊",
+      "limitation": "24小时证据为第三方",
+      "urls": [
+        "https://ynmg.gov.cn/mgxrmzfw/a2026nzfwj/pc/content/content_2057357164096610304.html",
+        "https://www.dayi.org.cn/hospital/1156509"
+      ]
+    },
+    {
+      "area": "云南·陆良县",
+      "hospital": "陆良县第一人民医院",
+      "grade": "三乙综合",
+      "grade_evidence": "2025医院公众号招聘公告转载；2025媒体交叉佐证",
+      "emergency": "120院前急救、院内急诊、急诊监护；2019基层版胸痛中心",
+      "limitation": "24小时制度待核",
+      "urls": [
+        "https://yunnan.m.jinbiaochi.com/ynylws/news_740851.html",
+        "https://www.sohu.com/a/880887567_121434689",
+        "https://www.bohe.cn/hospital/35083/department/220025.html"
+      ]
+    },
+    {
+      "area": "云南·宣威市",
+      "hospital": "宣威市第一人民医院",
+      "grade": "三级综合（等次未核）",
+      "grade_evidence": "第三方医院资料；2025曲靖政府证实两院整合",
+      "emergency": "2026上海市政府证实急诊抢救值守和危重患者救治；第三方全天24小时应诊",
+      "limitation": "24小时第三方，等次未知",
+      "urls": [
+        "https://s.dayi.org.cn/mip/s/hospital/1154670.html",
+        "https://www.shanghai.gov.cn/nw15343/20260706/6ec8aa77245541f59f35afc13a1526b1.html",
+        "https://qj.gov.cn/html/2025/xqdt2_0314/272363.html"
+      ]
+    },
+    {
+      "area": "云南·宾川县",
+      "hospital": "宾川县人民医院",
+      "grade": "二甲综合",
+      "grade_evidence": "2025年3月第二次复评审，百度健康医院简介；2021医保名单互证",
+      "emergency": "县域急救中心、急诊医学科省级补短板培育项目",
+      "limitation": "24小时未核",
+      "urls": [
+        "https://health.baidu.com/doctordec/hospital/1013959",
+        "https://www.cqspb.gov.cn/bm/qybj_64217/zhgl_64237/202101/t20210129_8842205.html"
+      ]
+    },
+    {
+      "area": "云南·巍山县",
+      "hospital": "巍山县人民医院",
+      "grade": "二甲综合候选",
+      "grade_evidence": "2026招聘平台医院简介与丁香园当前等级均为二甲；后者旧正文仍为二乙；2022政府报告转录支持复审",
+      "emergency": "急诊科、ICU",
+      "limitation": "24小时未核；保留旧级别冲突",
+      "urls": [
+        "https://3g.kq36.com/25/c-16983",
+        "https://y.dxy.cn/hospital/3787",
+        "https://zh.wikisource.org/zh-hans/2022%E5%B9%B4%E5%B7%8D%E5%B1%B1%E5%BD%9D%E6%97%8F%E5%9B%9E%E6%97%8F%E8%87%AA%E6%B2%BB%E5%8E%BF%E4%BA%BA%E6%B0%91%E6%94%BF%E5%BA%9C%E5%B7%A5%E4%BD%9C%E6%8A%A5%E5%91%8A"
+      ]
+    },
+    {
+      "area": "云南·漾濞县",
+      "hospital": "漾濞县人民医院",
+      "grade": "二甲/二乙冲突，等次未知",
+      "grade_evidence": "2025招聘信息及医保网站二乙；2026第三方文章二甲；无权威现行评审结论",
+      "emergency": "未取得可靠独立综合急诊证据",
+      "limitation": "不得确定甲等",
+      "urls": [
+        "https://www.kq36.com/25/?Job_ClassI_Id=2&areaid=488&cityid=57&provinceid=4&stype=0",
+        "https://www.zgylbx.com/index.php?a=lists&c=index&catid=106&m=content&page=1165",
+        "https://tsight.io/articles/19710692"
+      ]
+    },
+    {
+      "area": "四川·盐边县",
+      "hospital": "盐边县人民医院",
+      "grade": "二甲综合历史参考",
+      "grade_evidence": "百度健康医院简介：2016年通过二甲评审，当前等次未独立核实",
+      "emergency": "急诊、ICU",
+      "limitation": "24小时未核",
+      "urls": [
+        "https://health.baidu.com/doctordec/hosintro/1011949"
+      ]
+    },
+    {
+      "area": "云南·江城县",
+      "hospital": "江城县人民医院",
+      "grade": "二甲综合参考",
+      "grade_evidence": "国家心脑血管平台医院详情；简介较旧",
+      "emergency": "县域医疗救治中心，120联系电话",
+      "limitation": "不从120电话推断全天急诊",
+      "urls": [
+        "https://csp.ncmi.cn/WebManage/StrokeRecognition/CzdtUUDetailWeb?uid=26667"
+      ]
+    },
+    {
+      "area": "云南·墨江哈尼族自治县",
+      "hospital": "墨江县人民医院",
+      "grade": "二甲综合参考",
+      "grade_evidence": "有来医生医院简介",
+      "emergency": "未取得独立急诊能力证据",
+      "limitation": "24小时未核",
+      "urls": [
+        "https://m.youlai.cn/hospitalrank/358_39_x.html"
+      ]
+    },
+    {
+      "area": "云南·镇沅县",
+      "hospital": "镇沅县人民医院",
+      "grade": "二甲综合参考",
+      "grade_evidence": "有来医生医院简介",
+      "emergency": "医院简介含急救服务",
+      "limitation": "24小时未核",
+      "urls": [
+        "https://m.youlai.cn/hospitalrank/358_39_x.html"
+      ]
+    }
+  ],
+  "consolidated_audit": {
+    "baseline_local_gap_count": 78,
+    "matched_new_or_prior_evidence": 44,
+    "checked": [
+      "云南·五华区",
+      "云南·盘龙区",
+      "云南·西山区",
+      "云南·官渡区",
+      "云南·砚山县",
+      "云南·弥渡县",
+      "福建·洛江区",
+      "云南·宾川县",
+      "云南·巍山县",
+      "云南·安宁市",
+      "云南·武定县",
+      "四川·西区",
+      "云南·宣威市",
+      "云南·马关县",
+      "云南·呈贡区",
+      "四川·盐边县",
+      "云南·峨山县",
+      "云南·漾濞县",
+      "云南·陆良县",
+      "云南·新平彝族傣族自治县",
+      "云南·江川区",
+      "云南·龙陵县",
+      "四川·米易县",
+      "浙江·玉环市",
+      "云南·凤庆县",
+      "云南·富民县",
+      "云南·易门县",
+      "云南·泸西县",
+      "云南·禄劝彝族苗族自治县",
+      "云南·宁洱县",
+      "云南·晋宁区",
+      "云南·石林县",
+      "云南·南涧县",
+      "云南·寻甸回族县",
+      "云南·嵩明县",
+      "云南·永平县",
+      "云南·石屏县",
+      "云南·墨江哈尼族自治县",
+      "云南·东川区",
+      "云南·镇沅县",
+      "云南·景东县",
+      "云南·云龙县",
+      "云南·绿春县",
+      "云南·江城县"
+    ],
+    "not_yet_matched": 34,
+    "outstanding": [
+      "福建·集美区",
+      "云南·元谋县",
+      "四川·德昌县",
+      "云南·勐海县",
+      "云南·建水县",
+      "云南·丘北县",
+      "云南·华宁县",
+      "云南·永仁县",
+      "云南·禄丰市",
+      "云南·弥勒市",
+      "福建·泉港区",
+      "云南·双江拉祜族佤族布朗族傣族自治县",
+      "浙江·洞头区",
+      "云南·宜良县",
+      "云南·澜沧拉祜族自治县",
+      "云南·澄江市",
+      "云南·沾益区",
+      "云南·华坪县",
+      "云南·耿马傣族佤族自治县",
+      "云南·勐腊县",
+      "云南·泸水市",
+      "广东·南澳县",
+      "四川·会东县",
+      "云南·孟连傣族拉祜族佤族自治县",
+      "云南·西盟佤族自治县",
+      "云南·永德县",
+      "海南·五指山市",
+      "云南·沧源佤族自治县",
+      "四川·会理市",
+      "云南·元阳县",
+      "四川·宁南县",
+      "云南·景谷傣族县",
+      "云南·红河县",
+      "云南·镇康县"
+    ],
+    "warning": "matched means a new evidence record exists, including conflicting or historical grades; not all sufficient for final scoring. Exact area names used."
+  }
+}
