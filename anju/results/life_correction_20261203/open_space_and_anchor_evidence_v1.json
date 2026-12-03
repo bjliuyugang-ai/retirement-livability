@@ -1,0 +1,2595 @@
+{
+  "schema": "anju_life_open_space_and_anchor_evidence_v1",
+  "date": "2026-12-03",
+  "sources": [
+    {
+      "path": "anju/results/parks_open_space_1km/latest.json",
+      "sha": "85df5357f006741ef78b320a435b7fdaf85e048c"
+    },
+    {
+      "path": "anju/results/residential_evidence_closure_20261202/latest.json",
+      "sha": "93a9ae44225df2e7acea0653e81b6b1dc6d5136e"
+    },
+    {
+      "path": "anju/results/pharmacy_1km/latest.json",
+      "sha": "3f5e5c4de2e4605bec52f746bf3fa25dc5cb497d"
+    }
+  ],
+  "baseline_open_space_no_hit_areas": [
+    "云南·建水县",
+    "云南·大理市",
+    "云南·隆阳区",
+    "云南·沾益区",
+    "云南·石屏县"
+  ],
+  "positive_existing_origin": 105,
+  "original_no_hit_dispositions": [
+    {
+      "area": "云南·建水县",
+      "original_status": "UNKNOWN_NOT_DETECTED",
+      "residential_positive_evidence": [
+        {
+          "anchor": "临安路古城",
+          "candidates": [
+            {
+              "category": "square",
+              "name": "文安府广场",
+              "id": "B0HB3XAN83",
+              "address": "临安路268号建水文庙内(东侧)",
+              "location": "102.823081,23.614215"
+            },
+            {
+              "category": "square",
+              "name": "孔子文化广场",
+              "id": "B0FFG24I2T",
+              "address": "临安路268号建水文庙(东北角)",
+              "location": "102.822991,23.615125"
+            }
+          ]
+        }
+      ],
+      "disposition": "POSITIVE_DIAGNOSTIC_ANCHOR_EVIDENCE"
+    },
+    {
+      "area": "云南·大理市",
+      "original_status": "UNKNOWN_NOT_DETECTED",
+      "residential_positive_evidence": [
+        {
+          "anchor": "下关西大街社区",
+          "candidates": [
+            {
+              "category": "park",
+              "name": "天宝公园",
+              "id": "B0368002PU",
+              "address": "",
+              "location": "100.216831,25.588578"
+            },
+            {
+              "category": "park",
+              "name": "人民公园",
+              "id": "B03680001X",
+              "address": "建设西路56号",
+              "location": "100.217469,25.585567"
+            },
+            {
+              "category": "square",
+              "name": "正阳广场",
+              "id": "B0MRGLNOKT",
+              "address": "天宝街与子台巷交叉口东100米",
+              "location": "100.217375,25.588525"
+            }
+          ]
+        },
+        {
+          "anchor": "古城北门生活区",
+          "candidates": [
+            {
+              "category": "park",
+              "name": "三塔倒影公园",
+              "id": "B036800C0O",
+              "address": "大理镇三塔公园南侧",
+              "location": "100.150023,25.701939"
+            },
+            {
+              "category": "square",
+              "name": "大理古城-书文化广场",
+              "id": "B0FFJ01FDB",
+              "address": "古城区大理古城一塔路42号大理古城内(西南角)",
+              "location": "100.160192,25.692710"
+            }
+          ]
+        }
+      ],
+      "disposition": "POSITIVE_DIAGNOSTIC_ANCHOR_EVIDENCE"
+    },
+    {
+      "area": "云南·隆阳区",
+      "original_status": "UNKNOWN_NOT_DETECTED",
+      "residential_positive_evidence": [
+        {
+          "anchor": "兰城路下巷街",
+          "candidates": [
+            {
+              "category": "park",
+              "name": "枫林公园",
+              "id": "B0FFKCRKP1",
+              "address": "兰城路23号仁源大厦",
+              "location": "99.167598,25.110208"
+            },
+            {
+              "category": "park",
+              "name": "永昌公园",
+              "id": "B0FFFTWHIN",
+              "address": "同仁街45号华硕电脑",
+              "location": "99.161582,25.109176"
+            },
+            {
+              "category": "square",
+              "name": "保山保岫广场灵动乐源",
+              "id": "B0KR1RQM9O",
+              "address": "九隆街道办事处保岫西路41号附3号(保岫广场正对面)",
+              "location": "99.162002,25.113731"
+            },
+            {
+              "category": "square",
+              "name": "保岫广场",
+              "id": "B036B004HV",
+              "address": "保岫西路56号",
+              "location": "99.162277,25.114536"
+            },
+            {
+              "category": "square",
+              "name": "法治文化广场",
+              "id": "B0FFKIWY0Q",
+              "address": "保岫东路与永昌路交叉口东100米",
+              "location": "99.176610,25.110640"
+            }
+          ]
+        }
+      ],
+      "disposition": "POSITIVE_DIAGNOSTIC_ANCHOR_EVIDENCE"
+    },
+    {
+      "area": "云南·沾益区",
+      "original_status": "UNKNOWN_NOT_DETECTED",
+      "residential_positive_evidence": [],
+      "disposition": "TARGETED_RECHECK"
+    },
+    {
+      "area": "云南·石屏县",
+      "original_status": "UNKNOWN_NOT_DETECTED",
+      "residential_positive_evidence": [],
+      "disposition": "TARGETED_RECHECK"
+    }
+  ],
+  "all_110_original_rows": [
+    {
+      "area": "云南·红塔区",
+      "park": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·腾冲市",
+      "park": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 3,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·蒙自市",
+      "park": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·个旧市",
+      "park": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·建水县",
+      "park": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "disposition": "UNKNOWN_NOT_DETECTED"
+    },
+    {
+      "area": "云南·临翔区",
+      "park": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·云县",
+      "park": {
+        "observed": 3,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·大理市",
+      "park": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "disposition": "UNKNOWN_NOT_DETECTED"
+    },
+    {
+      "area": "云南·开远市",
+      "park": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·思茅区",
+      "park": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·楚雄市",
+      "park": {
+        "observed": 3,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 3,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·祥云县",
+      "park": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·隆阳区",
+      "park": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "disposition": "UNKNOWN_NOT_DETECTED"
+    },
+    {
+      "area": "四川·德昌县",
+      "park": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "四川·西昌市",
+      "park": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·姚安县",
+      "park": {
+        "observed": 4,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·永仁县",
+      "park": {
+        "observed": 3,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·五华区",
+      "park": {
+        "observed": 11,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 9,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·华宁县",
+      "park": {
+        "observed": 3,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·峨山县",
+      "park": {
+        "observed": 3,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 4,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·弥勒市",
+      "park": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·文山市",
+      "park": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·新平彝族傣族自治县",
+      "park": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 4,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·易门县",
+      "park": {
+        "observed": 3,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 5,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·江川区",
+      "park": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·泸水市",
+      "park": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·澄江市",
+      "park": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·禄丰市",
+      "park": {
+        "observed": 4,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·芒市",
+      "park": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 3,
+        "status": "RETURNED_1_TO_24"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·通海县",
+      "park": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·麒麟区",
+      "park": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "四川·会东县",
+      "park": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 4,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "四川·会理市",
+      "park": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 4,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "四川·盐边县",
+      "park": {
+        "observed": 3,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "四川·米易县",
+      "park": {
+        "observed": 4,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·南华县",
+      "park": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 3,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·丘北县",
+      "park": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·东川区",
+      "park": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·云龙县",
+      "park": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·元谋县",
+      "park": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 3,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·元阳县",
+      "park": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·凤庆县",
+      "park": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·勐海县",
+      "park": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·勐腊县",
+      "park": {
+        "observed": 3,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·华坪县",
+      "park": {
+        "observed": 4,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·南涧县",
+      "park": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·双柏县",
+      "park": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·双江拉祜族佤族布朗族傣族自治县",
+      "park": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·呈贡区",
+      "park": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 3,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·墨江哈尼族自治县",
+      "park": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·大姚县",
+      "park": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·孟连傣族拉祜族佤族自治县",
+      "park": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·宁洱县",
+      "park": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·安宁市",
+      "park": {
+        "observed": 3,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 3,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·官渡区",
+      "park": {
+        "observed": 3,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·宜良县",
+      "park": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·宣威市",
+      "park": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·宾川县",
+      "park": {
+        "observed": 4,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·富民县",
+      "park": {
+        "observed": 3,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·寻甸回族县",
+      "park": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·嵩明县",
+      "park": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·巍山县",
+      "park": {
+        "observed": 9,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 7,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·巧家县",
+      "park": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·弥渡县",
+      "park": {
+        "observed": 5,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·施甸县",
+      "park": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·昌宁县",
+      "park": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·晋宁区",
+      "park": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·景东县",
+      "park": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 5,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·景谷傣族县",
+      "park": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 3,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·梁河县",
+      "park": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·武定县",
+      "park": {
+        "observed": 4,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·永平县",
+      "park": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·永德县",
+      "park": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·江城县",
+      "park": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·沧源佤族自治县",
+      "park": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·沾益区",
+      "park": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "disposition": "UNKNOWN_NOT_DETECTED"
+    },
+    {
+      "area": "云南·泸西县",
+      "park": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·漾濞县",
+      "park": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·澜沧拉祜族自治县",
+      "park": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·牟定县",
+      "park": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·瑞丽市",
+      "park": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·盈江县",
+      "park": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·盘龙区",
+      "park": {
+        "observed": 7,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 6,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·石屏县",
+      "park": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "disposition": "UNKNOWN_NOT_DETECTED"
+    },
+    {
+      "area": "云南·石林县",
+      "park": {
+        "observed": 3,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·砚山县",
+      "park": {
+        "observed": 3,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·禄劝彝族苗族自治县",
+      "park": {
+        "observed": 5,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·红河县",
+      "park": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·绿春县",
+      "park": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·耿马傣族佤族自治县",
+      "park": {
+        "observed": 3,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·西山区",
+      "park": {
+        "observed": 4,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·西盟佤族自治县",
+      "park": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·镇康县",
+      "park": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·镇沅县",
+      "park": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·陆良县",
+      "park": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·陇川县",
+      "park": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·马关县",
+      "park": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "云南·龙陵县",
+      "park": {
+        "observed": 3,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "四川·宁南县",
+      "park": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "四川·西区",
+      "park": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "广东·信宜市",
+      "park": {
+        "observed": 7,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "广东·南澳县",
+      "park": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "广东·陆河县",
+      "park": {
+        "observed": 4,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "square": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "浙江·洞头区",
+      "park": {
+        "observed": 4,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "浙江·温岭市",
+      "park": {
+        "observed": 11,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 5,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "浙江·玉环市",
+      "park": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "海南·五指山市",
+      "park": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "福建·泉港区",
+      "park": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "福建·洛江区",
+      "park": {
+        "observed": 1,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 2,
+        "status": "RETURNED_1_TO_24"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    },
+    {
+      "area": "福建·集美区",
+      "park": {
+        "observed": 3,
+        "status": "RETURNED_1_TO_24"
+      },
+      "garden": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "square": {
+        "observed": 0,
+        "status": "NO_POI_RETURNED_UNKNOWN"
+      },
+      "disposition": "POSITIVE_OPEN_SPACE_POI"
+    }
+  ],
+  "samples": [
+    {
+      "area": "云南·大理市",
+      "anchor": "下关西大街社区",
+      "center": "100.212237,25.582983",
+      "displacement_km": 13.885,
+      "counts": {
+        "market": {
+          "observed": 4,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "supermarket": {
+          "observed": 8,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "convenience": {
+          "observed": 49,
+          "saturated": true,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "pharmacy": {
+          "observed": 36,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "park": {
+          "observed": 2,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "garden": {
+          "observed": 0,
+          "saturated": false,
+          "status": "UNKNOWN_NOT_DETECTED"
+        },
+        "square": {
+          "observed": 1,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "housing": {
+          "observed": 49,
+          "saturated": true,
+          "status": "POSITIVE_LOWER_BOUND"
+        }
+      },
+      "open_space_candidates": [
+        {
+          "category": "park",
+          "name": "天宝公园",
+          "id": "B0368002PU",
+          "address": "",
+          "location": "100.216831,25.588578"
+        },
+        {
+          "category": "park",
+          "name": "人民公园",
+          "id": "B03680001X",
+          "address": "建设西路56号",
+          "location": "100.217469,25.585567"
+        },
+        {
+          "category": "square",
+          "name": "正阳广场",
+          "id": "B0MRGLNOKT",
+          "address": "天宝街与子台巷交叉口东100米",
+          "location": "100.217375,25.588525"
+        }
+      ],
+      "supermarket_suspect": [
+        {
+          "name": "兔喜快递超市(河畔阳光店)",
+          "id": "B0J2MRUYC9",
+          "address": "洱河北路与龙溪路交叉口西北160米"
+        }
+      ],
+      "pharmacy_suspect": [
+        {
+          "name": "继中堂中医诊所",
+          "id": "B0G336RFA7",
+          "address": "下关镇幸福路66号"
+        }
+      ],
+      "scope": "diagnostic sample, not official score; suspect items require semantic distinction, not necessarily invalid"
+    },
+    {
+      "area": "云南·大理市",
+      "anchor": "古城北门生活区",
+      "center": "100.157061,25.698186",
+      "displacement_km": 14.672,
+      "counts": {
+        "market": {
+          "observed": 4,
+          "saturated": true,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "supermarket": {
+          "observed": 17,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "convenience": {
+          "observed": 48,
+          "saturated": true,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "pharmacy": {
+          "observed": 27,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "park": {
+          "observed": 1,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "garden": {
+          "observed": 0,
+          "saturated": false,
+          "status": "UNKNOWN_NOT_DETECTED"
+        },
+        "square": {
+          "observed": 1,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "housing": {
+          "observed": 49,
+          "saturated": true,
+          "status": "POSITIVE_LOWER_BOUND"
+        }
+      },
+      "open_space_candidates": [
+        {
+          "category": "park",
+          "name": "三塔倒影公园",
+          "id": "B036800C0O",
+          "address": "大理镇三塔公园南侧",
+          "location": "100.150023,25.701939"
+        },
+        {
+          "category": "square",
+          "name": "大理古城-书文化广场",
+          "id": "B0FFJ01FDB",
+          "address": "古城区大理古城一塔路42号大理古城内(西南角)",
+          "location": "100.160192,25.692710"
+        }
+      ],
+      "supermarket_suspect": [],
+      "pharmacy_suspect": [],
+      "scope": "diagnostic sample, not official score; suspect items require semantic distinction, not necessarily invalid"
+    },
+    {
+      "area": "云南·隆阳区",
+      "anchor": "兰城路下巷街",
+      "center": "99.167971,25.110731",
+      "displacement_km": 10.218,
+      "counts": {
+        "market": {
+          "observed": 3,
+          "saturated": true,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "supermarket": {
+          "observed": 17,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "convenience": {
+          "observed": 46,
+          "saturated": true,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "pharmacy": {
+          "observed": 50,
+          "saturated": true,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "park": {
+          "observed": 2,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "garden": {
+          "observed": 0,
+          "saturated": false,
+          "status": "UNKNOWN_NOT_DETECTED"
+        },
+        "square": {
+          "observed": 3,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "housing": {
+          "observed": 50,
+          "saturated": true,
+          "status": "POSITIVE_LOWER_BOUND"
+        }
+      },
+      "open_space_candidates": [
+        {
+          "category": "park",
+          "name": "枫林公园",
+          "id": "B0FFKCRKP1",
+          "address": "兰城路23号仁源大厦",
+          "location": "99.167598,25.110208"
+        },
+        {
+          "category": "park",
+          "name": "永昌公园",
+          "id": "B0FFFTWHIN",
+          "address": "同仁街45号华硕电脑",
+          "location": "99.161582,25.109176"
+        },
+        {
+          "category": "square",
+          "name": "保山保岫广场灵动乐源",
+          "id": "B0KR1RQM9O",
+          "address": "九隆街道办事处保岫西路41号附3号(保岫广场正对面)",
+          "location": "99.162002,25.113731"
+        },
+        {
+          "category": "square",
+          "name": "保岫广场",
+          "id": "B036B004HV",
+          "address": "保岫西路56号",
+          "location": "99.162277,25.114536"
+        },
+        {
+          "category": "square",
+          "name": "法治文化广场",
+          "id": "B0FFKIWY0Q",
+          "address": "保岫东路与永昌路交叉口东100米",
+          "location": "99.176610,25.110640"
+        }
+      ],
+      "supermarket_suspect": [
+        {
+          "name": "妈妈驿站快递超市(兰城路店)",
+          "id": "B0ID7UBWEZ",
+          "address": "瑞国寺巷与二府街交叉口东40米"
+        }
+      ],
+      "pharmacy_suspect": [
+        {
+          "name": "滇地产中草药材",
+          "id": "B0KBCSJ5I1",
+          "address": "兰城路与晏公巷交叉口东北40米"
+        },
+        {
+          "name": "光德中草药经营部",
+          "id": "B0JK4CS6LX",
+          "address": "气象巷与九龙路交叉口东120米"
+        },
+        {
+          "name": "八艾中草药店",
+          "id": "B0M69DATGR",
+          "address": "春晓巷与如意巷交叉口西北20米"
+        }
+      ],
+      "scope": "diagnostic sample, not official score; suspect items require semantic distinction, not necessarily invalid"
+    },
+    {
+      "area": "云南·蒙自市",
+      "anchor": "义正路",
+      "center": "103.399049,23.368616",
+      "displacement_km": 4.639,
+      "counts": {
+        "market": {
+          "observed": 4,
+          "saturated": true,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "supermarket": {
+          "observed": 7,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "convenience": {
+          "observed": 49,
+          "saturated": true,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "pharmacy": {
+          "observed": 45,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "park": {
+          "observed": 1,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "garden": {
+          "observed": 0,
+          "saturated": false,
+          "status": "UNKNOWN_NOT_DETECTED"
+        },
+        "square": {
+          "observed": 2,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "housing": {
+          "observed": 50,
+          "saturated": true,
+          "status": "POSITIVE_LOWER_BOUND"
+        }
+      },
+      "open_space_candidates": [
+        {
+          "category": "park",
+          "name": "南湖公园",
+          "id": "B0369005IB",
+          "address": "南湖南路7号",
+          "location": "103.402150,23.362827"
+        },
+        {
+          "category": "square",
+          "name": "蒙自市玉皇阁广场",
+          "id": "B0FFGICVY3",
+          "address": "玉皇阁",
+          "location": "103.402846,23.367319"
+        },
+        {
+          "category": "square",
+          "name": "蒙自市南湖休闲广场",
+          "id": "B0369149CD",
+          "address": "文澜镇见湖路",
+          "location": "103.402138,23.365226"
+        }
+      ],
+      "supermarket_suspect": [],
+      "pharmacy_suspect": [
+        {
+          "name": "中草药铺",
+          "id": "B0LB5NTNMP",
+          "address": "镇署街与联大路交叉口西南40米"
+        },
+        {
+          "name": "石记中草药",
+          "id": "B0FFHEZ9NO",
+          "address": "文澜镇保安街6号"
+        },
+        {
+          "name": "文山李氏祖传中草药",
+          "id": "B0I02CG9HT",
+          "address": "承恩街与人民中路交叉口西南20米"
+        },
+        {
+          "name": "韩记中草药堂",
+          "id": "B0KG271CQB",
+          "address": "人民西路61号"
+        }
+      ],
+      "scope": "diagnostic sample, not official score; suspect items require semantic distinction, not necessarily invalid"
+    },
+    {
+      "area": "云南·永平县",
+      "anchor": "老街社区",
+      "center": "99.521660,25.462081",
+      "displacement_km": 2.193,
+      "counts": {
+        "market": {
+          "observed": 3,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "supermarket": {
+          "observed": 2,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "convenience": {
+          "observed": 41,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "pharmacy": {
+          "observed": 28,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "park": {
+          "observed": 1,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "garden": {
+          "observed": 0,
+          "saturated": false,
+          "status": "UNKNOWN_NOT_DETECTED"
+        },
+        "square": {
+          "observed": 0,
+          "saturated": false,
+          "status": "UNKNOWN_NOT_DETECTED"
+        },
+        "housing": {
+          "observed": 40,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        }
+      },
+      "open_space_candidates": [
+        {
+          "category": "park",
+          "name": "绿趣苑",
+          "id": "B0FFF2V6C1",
+          "address": "博南路与永兴路交叉口东60米",
+          "location": "99.528498,25.458489"
+        }
+      ],
+      "supermarket_suspect": [],
+      "pharmacy_suspect": [],
+      "scope": "diagnostic sample, not official score; suspect items require semantic distinction, not necessarily invalid"
+    },
+    {
+      "area": "云南·通海县",
+      "anchor": "古城东路14号",
+      "center": "102.762076,24.109453",
+      "displacement_km": 3.726,
+      "counts": {
+        "market": {
+          "observed": 2,
+          "saturated": true,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "supermarket": {
+          "observed": 13,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "convenience": {
+          "observed": 47,
+          "saturated": true,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "pharmacy": {
+          "observed": 47,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "park": {
+          "observed": 4,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "garden": {
+          "observed": 0,
+          "saturated": false,
+          "status": "UNKNOWN_NOT_DETECTED"
+        },
+        "square": {
+          "observed": 0,
+          "saturated": false,
+          "status": "UNKNOWN_NOT_DETECTED"
+        },
+        "housing": {
+          "observed": 50,
+          "saturated": true,
+          "status": "POSITIVE_LOWER_BOUND"
+        }
+      },
+      "open_space_candidates": [
+        {
+          "category": "park",
+          "name": "庆丰社区主题文化公园",
+          "id": "B0FFLGFJ0R",
+          "address": "长虹路与富康街交叉口西南60米",
+          "location": "102.754472,24.111546"
+        },
+        {
+          "category": "park",
+          "name": "城西公园(西街)",
+          "id": "B0FFG0N5CI",
+          "address": "富康街与气象路交叉口东南80米",
+          "location": "102.753757,24.111835"
+        },
+        {
+          "category": "park",
+          "name": "西山公园",
+          "id": "B036D0N2BJ",
+          "address": "富善巷与001乡道交叉口西南150米",
+          "location": "102.753183,24.106459"
+        },
+        {
+          "category": "park",
+          "name": "玉溪通海秀山历史文化公园-清凉台",
+          "id": "B0M677Z5G3",
+          "address": "秀山街道文献里46号玉溪通海秀山历史文化公园内(东侧)",
+          "location": "102.755365,24.103066"
+        }
+      ],
+      "supermarket_suspect": [],
+      "pharmacy_suspect": [
+        {
+          "name": "人民医院中药房",
+          "id": "B0GKVZ2J6P",
+          "address": "秀山街道富善街34号通海县人民医院"
+        },
+        {
+          "name": "通海仁康医疗器械店",
+          "id": "B0ID7CDDGK",
+          "address": "通海县人民医院东门旁"
+        }
+      ],
+      "scope": "diagnostic sample, not official score; suspect items require semantic distinction, not necessarily invalid"
+    },
+    {
+      "area": "云南·建水县",
+      "anchor": "临安路古城",
+      "center": "102.820872,23.611264",
+      "displacement_km": 2.787,
+      "counts": {
+        "market": {
+          "observed": 7,
+          "saturated": true,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "supermarket": {
+          "observed": 8,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "convenience": {
+          "observed": 50,
+          "saturated": true,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "pharmacy": {
+          "observed": 35,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "park": {
+          "observed": 0,
+          "saturated": false,
+          "status": "UNKNOWN_NOT_DETECTED"
+        },
+        "garden": {
+          "observed": 0,
+          "saturated": false,
+          "status": "UNKNOWN_NOT_DETECTED"
+        },
+        "square": {
+          "observed": 2,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "housing": {
+          "observed": 47,
+          "saturated": true,
+          "status": "POSITIVE_LOWER_BOUND"
+        }
+      },
+      "open_space_candidates": [
+        {
+          "category": "square",
+          "name": "文安府广场",
+          "id": "B0HB3XAN83",
+          "address": "临安路268号建水文庙内(东侧)",
+          "location": "102.823081,23.614215"
+        },
+        {
+          "category": "square",
+          "name": "孔子文化广场",
+          "id": "B0FFG24I2T",
+          "address": "临安路268号建水文庙(东北角)",
+          "location": "102.822991,23.615125"
+        }
+      ],
+      "supermarket_suspect": [
+        {
+          "name": "兔喜快递超市",
+          "id": "B0MDOZWEOD",
+          "address": "金银街与迎恩路交叉口西60米"
+        }
+      ],
+      "pharmacy_suspect": [
+        {
+          "name": "清和中草药店",
+          "id": "B0FFG37C4V",
+          "address": "临安镇朝阳北路104建民中学对面"
+        }
+      ],
+      "scope": "diagnostic sample, not official score; suspect items require semantic distinction, not necessarily invalid"
+    },
+    {
+      "area": "云南·盈江县",
+      "anchor": "勐腊路86号",
+      "center": "97.932883,24.714943",
+      "displacement_km": 2.691,
+      "counts": {
+        "market": {
+          "observed": 0,
+          "saturated": false,
+          "status": "UNKNOWN_NOT_DETECTED"
+        },
+        "supermarket": {
+          "observed": 11,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "convenience": {
+          "observed": 50,
+          "saturated": true,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "pharmacy": {
+          "observed": 29,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "park": {
+          "observed": 1,
+          "saturated": false,
+          "status": "POSITIVE_LOWER_BOUND"
+        },
+        "garden": {
+          "observed": 0,
+          "saturated": false,
+          "status": "UNKNOWN_NOT_DETECTED"
+        },
+        "square": {
+          "observed": 0,
+          "saturated": false,
+          "status": "UNKNOWN_NOT_DETECTED"
+        },
+        "housing": {
+          "observed": 50,
+          "saturated": true,
+          "status": "POSITIVE_LOWER_BOUND"
+        }
+      },
+      "open_space_candidates": [
+        {
+          "category": "park",
+          "name": "盈湖公园",
+          "id": "B02B400814",
+          "address": "蜜回路86号",
+          "location": "97.936337,24.709376"
+        }
+      ],
+      "supermarket_suspect": [],
+      "pharmacy_suspect": [
+        {
+          "name": "三七天麻中草药",
+          "id": "B0MDDXQOCQ",
+          "address": "盈江县疾病预防控制中心西南门旁"
+        },
+        {
+          "name": "现代医院24小时药房",
+          "id": "B0K0V1H6S5",
+          "address": "318省道与039县道交叉口西北40米"
+        }
+      ],
+      "scope": "diagnostic sample, not official score; suspect items require semantic distinction, not necessarily invalid"
+    }
+  ],
+  "pharmacy_counts": {
+    "capped": 67,
+    "uncapped": 43,
+    "meaning": "Capped lower bound is POI count, not certified pharmacy count; avoid false exact total. Uncapped also observed POI only."
+  },
+  "freeze": "No score/threshold/workbook changes. Dali Xiaguan is diagnostic only, not a new official region."
+}
