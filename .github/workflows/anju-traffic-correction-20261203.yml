@@ -1,0 +1,106 @@
+name: Anju targeted transportation correction 20261203
+on:
+  push:
+    branches: [anju-production-pharmacy-20261125]
+    paths: [".github/workflows/anju-traffic-correction-20261203.yml"]
+permissions:
+  contents: write
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      AMAP_WEB_KEY: ${{ secrets.AMAP_WEB_SERVICE_KEY || secrets.AMAP_WEB_KEY || secrets.AMAP_KEY }}
+      ANJU_MAX_REQUESTS: "160"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect targeted route evidence
+        run: |
+          PYTHONPATH=anju/scripts python - <<'PY'
+          import hospital_access_110 as api
+          import json,pathlib,datetime,re,math
+          manifest=json.loads("{\"date\":\"2026-12-03\",\"baseline\":\"安居_交通110片区保守下限转化_V1.1_20261201.xlsx\",\"scope\":\"39 original unconfirmed rail rows only plus 11 previously identified mature residential diagnostic anchors; candidate station selection not exhaustive; no rating changes\",\"candidate_rail\":{\"东川区\":[\"嵩明\"],\"云龙县\":[\"永平县\",\"漾濞\"],\"华坪县\":[\"盐边\",\"攀枝花南\"],\"双江拉祜族佤族布朗族傣族自治县\":[\"临沧\"],\"大姚县\":[\"元谋西\",\"永仁\"],\"孟连傣族拉祜族佤族自治县\":[\"普洱\"],\"巧家县\":[\"德昌西\",\"西昌西\"],\"文山市\":[\"普者黑\"],\"昌宁县\":[\"保山\",\"云县\"],\"易门县\":[\"昆阳\",\"禄丰南\"],\"景东县\":[\"云县\",\"巍山\"],\"景谷傣族县\":[\"宁洱\"],\"梁河县\":[\"蒲缥\",\"保山\"],\"武定县\":[\"元谋西\",\"禄丰南\",\"昆明\"],\"永德县\":[\"蒲缥\",\"临沧\"],\"江城县\":[\"墨江\",\"宁洱\"],\"沧源佤族自治县\":[\"临沧\"],\"泸水市\":[\"保山\",\"蒲缥\"],\"澜沧拉祜族自治县\":[\"普洱\"],\"瑞丽市\":[\"蒲缥\"],\"盈江县\":[\"蒲缥\",\"保山\"],\"禄劝彝族苗族自治县\":[\"昆明\",\"元谋西\"],\"红河县\":[\"建水\"],\"绿春县\":[\"建水\"],\"耿马傣族佤族自治县\":[\"临沧\"],\"腾冲市\":[\"蒲缥\",\"保山\"],\"芒市\":[\"蒲缥\"],\"西盟佤族自治县\":[\"普洱\"],\"镇康县\":[\"蒲缥\",\"临沧\"],\"镇沅县\":[\"墨江\",\"宁洱\"],\"陆良县\":[\"石林西\",\"曲靖\"],\"陇川县\":[\"蒲缥\"],\"马关县\":[\"普者黑\"],\"龙陵县\":[\"蒲缥\",\"保山\"],\"会东县\":[\"攀枝花南\",\"米易东\"],\"会理市\":[\"米易东\",\"德昌西\"],\"宁南县\":[\"德昌西\",\"西昌西\"],\"信宜市\":[\"茂名\"],\"五指山市\":[\"陵水\",\"三亚\",\"亚龙湾\"]},\"oldtown\":{\"大理市\":[\"大理\",\"大理凤仪机场\"],\"建水县\":[\"建水\",\"昆明长水国际机场\"],\"永平县\":[\"永平县\",\"保山云瑞机场\"],\"沾益区\":[\"曲靖北\",\"昆明长水国际机场\"],\"石屏县\":[\"建水\",\"昆明长水国际机场\"],\"蒙自市\":[\"红河\",\"文山砚山机场\"],\"通海县\":[\"通海\",\"昆明长水国际机场\"],\"隆阳区\":[\"保山\",\"保山云瑞机场\"],\"温岭市\":[\"温岭西\",\"台州路桥机场\"],\"泸水市\":[\"保山\",\"保山云瑞机场\"],\"盈江县\":[\"蒲缥\",\"德宏芒市国际机场\"]},\"stationProvince\":{\"德昌西\":\"51\",\"西昌西\":\"51\",\"米易东\":\"51\",\"盐边\":\"51\",\"攀枝花南\":\"51\",\"茂名\":\"44\",\"陵水\":\"46\",\"三亚\":\"46\",\"亚龙湾\":\"46\",\"温岭西\":\"33\"},\"station_service_evidence\":{\"default\":\"station confirmed G/D/C passenger service in existing 71-area workbook, 12306 sample evidence retained\",\"蒲缥\":\"https://www.baoshan.gov.cn/info/7711/10357594.htm\",\"茂名\":\"https://train.qunar.com/train/timetable/C6914?date=2026-11-27\",\"陵水\":\"https://hi.people.com.cn/n2/2026/1127/c231190-41762254.html\",\"三亚\":\"https://hi.people.com.cn/n2/2026/1127/c231190-41762254.html\",\"亚龙湾\":\"https://hi.people.com.cn/n2/2026/1127/c231190-41762254.html\",\"米易东\":\"https://huoche.qunar.com/train/tickets/dechang-to-panzhihuanan/2026-12-03\",\"德昌西\":\"https://huoche.qunar.com/train/tickets/dechang-to-panzhihuanan/2026-12-03\",\"石林西\":\"https://train-cn.buildhub.top/p/station-shilinxi/\"}}")
+          def load(p):return json.loads(pathlib.Path("anju/results/"+p).read_text())
+          refs={r["area"].split("·",1)[-1]:{"area":r["area"],"center":r["center_gcj02"],"anchor":r.get("anchor","原政府参考点"),"origin_type":"government_proxy"} for r in load("pharmacy_1km/latest.json")["rows"]}
+          old={}
+          for r in load("oldtown_spatial_audit_20261202/latest.json")["rows"]:
+            t=[t for t in r.get("oldtown_targets",[]) if t.get("status")=="DIAGNOSTIC_LOCATION" and t.get("center")]
+            if len(t)==1:old[r["area"].split("·",1)[-1]]={"area":r["area"],"center":t[0]["center"],"anchor":t[0].get("query"),"origin_type":"oldtown_diagnostic"}
+          for r in load("residential_evidence_closure_20261202/latest.json")["rows"]:
+            if not r.get("center") or (r["area"]=="云南·大理市" and "下关" in r["anchor"]):continue
+            old[r["area"].split("·",1)[-1]]={"area":r["area"],"center":r["center"],"anchor":r["anchor"],"origin_type":"residential_diagnostic"}
+          cache={}
+          def dist(a,b):
+            try:
+              x,y=map(float,a.split(","));u,v=map(float,b.split(","));return math.hypot((x-u)*111.32*math.cos(math.radians((y+v)/2)),(y-v)*111.32)
+            except:return float("inf")
+          def destination(name,is_air=False):
+            if (name,is_air) in cache:return cache[(name,is_air)]
+            prov=manifest["stationProvince"].get(name,"53")
+            if is_air and name=="台州路桥机场":prov="33"
+            q=name if is_air else name+"站"
+            aliases={q}
+            if is_air:
+              aliases.update({"保山云瑞机场":"保山机场","德宏芒市国际机场":"芒市机场","大理凤仪机场":"大理机场","台州路桥机场":"台州机场"}.get(name,name).split("|"))
+            candidates={}
+            for kw in [q]+sorted(aliases-{q}):
+              d,e=api.amap_json("/v5/place/text",{"keywords":kw,"region":prov+"0000","city_limit":"true","page_size":"25","page_num":"1"})
+              for p in (d or {}).get("pois",[]):
+                n=str(p.get("name",""));loc=str(p.get("location",""))
+                if n not in aliases or not str(p.get("adcode","")).startswith(prov) or not re.fullmatch(r"\d{1,3}\.\d+,\d{1,2}\.\d+",loc):continue
+                if not str(p.get("typecode","")).startswith("150"):continue
+                candidates[p.get("id") or n+loc]={k:p.get(k,"") for k in ("id","name","address","location","adcode","typecode")}
+              if candidates:break
+            ps=list(candidates.values());chosen=ps[0] if ps and max(dist(a["location"],b["location"]) for a in ps for b in ps)<=0.7 else None
+            r={"name":name,"mode":"airport" if is_air else "rail","chosen":chosen,"candidates":ps,"status":"EXACT_POI" if chosen else "UNRESOLVED_POI"}
+            cache[(name,is_air)]=r;return r
+          def route(ref,name,is_air=False):
+            d=destination(name,is_air)
+            row={"area":ref["area"],"anchor":ref["anchor"],"origin":ref["center"],"origin_type":ref["origin_type"],"mode":d["mode"],"destination":name,"destination_evidence":d,"status":d["status"]}
+            if not is_air:row["service_source"]=manifest["station_service_evidence"].get(name,manifest["station_service_evidence"]["default"])
+            if d["chosen"] and ref["center"]:
+              r,e=api.route(ref["center"],d["chosen"]["location"]);row.update(status=e or "ROUTE_OK",result=r)
+            return row
+          rows=[]
+          for a,ns in manifest["candidate_rail"].items():
+            ref=old.get(a,refs.get(a))
+            if not ref:rows.append({"area":a,"status":"UNRESOLVED_ORIGIN"});continue
+            for n in ns:
+              if api.HALT:break
+              rows.append(route(ref,n))
+          diag=[]
+          for a,(n,air) in manifest["oldtown"].items():
+            if api.HALT:break
+            if a not in old:diag.append({"area":a,"status":"UNRESOLVED_OLDTOWN_ORIGIN"});continue
+            # Do not duplicate already measured rail route from identical anchor.
+            existing=next((r for r in rows if r.get("area")==old[a]["area"] and r.get("destination")==n and r.get("origin")==old[a]["center"]),None)
+            diag.append(existing or route(old[a],n))
+            if not api.HALT:diag.append(route(old[a],air,True))
+          p=pathlib.Path("anju/results/traffic_correction_20261203/latest.json");p.parent.mkdir(parents=True,exist_ok=True)
+          p.write_text(json.dumps({"date_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"manifest":manifest,"requests":api.REQUESTS,"halt":api.HALT,"rail_routes":rows,"oldtown_routes":diag,"scope":"candidate roads only; no exhaustive nearest proof, no formal rating"},ensure_ascii=False,indent=2))
+          print(json.dumps({"requests":api.REQUESTS,"halt":api.HALT,"rail":[[r.get("area"),r.get("destination"),r.get("status"),r.get("result")] for r in rows],"oldtown":[[r.get("area"),r.get("destination"),r.get("status"),r.get("result")] for r in diag]},ensure_ascii=False))
+          PY
+      - name: Preserve evidence artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: traffic-correction-evidence-20261203
+          path: anju/results/traffic_correction_20261203/latest.json
+          if-no-files-found: error
+      - name: Persist evidence with rebase retry
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          f=anju/results/traffic_correction_20261203/latest.json
+          test -f "$f"
+          git add "$f"
+          if ! git diff --cached --quiet; then
+            git commit -m 'Persist targeted traffic correction evidence'
+            for i in 1 2 3; do
+              git fetch origin anju-production-pharmacy-20261125
+              git rebase FETCH_HEAD
+              if git push origin HEAD:anju-production-pharmacy-20261125; then exit 0; fi
+            done
+            exit 1
+          fi
