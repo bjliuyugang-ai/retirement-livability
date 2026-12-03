@@ -1,0 +1,385 @@
+{
+  "schema": "anju_local_hospital_evidence_v1_4",
+  "date": "2026-12-03",
+  "baseline": "V1.1 frozen",
+  "records": [
+    {
+      "area": "福建·集美区",
+      "hospital": "厦门医学院附属第二医院",
+      "grade": "三甲综合",
+      "emergency": "急诊科、ICU；第三方24小时应诊",
+      "limitation": "第三方互证，24h尚未获官网确认",
+      "urls": [
+        "https://s.dayi.org.cn/mip/s/hospital/1136696.html",
+        "https://y.dxy.cn/hospital/1706"
+      ]
+    },
+    {
+      "area": "云南·元谋县",
+      "hospital": "元谋县第一人民医院",
+      "grade": "二甲综合",
+      "emergency": "急诊、重症医学科、老年医学科",
+      "limitation": "2026县政府，成人24h未知",
+      "urls": [
+        "https://www.yncxym.gov.cn/info/2245/247777.htm"
+      ]
+    },
+    {
+      "area": "四川·德昌县",
+      "hospital": "德昌县人民医院",
+      "grade": "三乙综合参考",
+      "emergency": "急诊、ICU、全天应诊",
+      "limitation": "第三方医院资料",
+      "urls": [
+        "https://s.dayi.org.cn/mip/s/hospital/1152557.html"
+      ]
+    },
+    {
+      "area": "云南·勐海县",
+      "hospital": "勐海县人民医院",
+      "grade": "三丙综合",
+      "emergency": "急诊科、ICU",
+      "limitation": "2026人民网报道明确晋级三丙，旧二甲保留，成人24h未知",
+      "urls": [
+        "https://yn.people.com.cn/news/yunnan/n2/2026/0701/c402678-41626346.html",
+        "https://www.dayi.org.cn/hospital/1156357.html",
+        "https://csp.ncmi.cn/WebManage/StrokeRecognition/CzdtUUDetailWeb?uid=24926"
+      ]
+    },
+    {
+      "area": "云南·建水县",
+      "hospital": "建水县人民医院",
+      "grade": "三乙综合",
+      "emergency": "急诊急救五大中心验收、120急救站、ICU及心脑血管介入",
+      "limitation": "官网明确2024晋级；成人24h未知",
+      "urls": [
+        "https://ynjsrmyy.cn/cnPc/yyjj/1.html",
+        "https://ynjsrmyy.cn/",
+        "https://www.hhjs.gov.cn/info/2391/345701.htm"
+      ]
+    },
+    {
+      "area": "云南·丘北县",
+      "hospital": "丘北县人民医院",
+      "grade": "二甲参考",
+      "emergency": "2024县域胸痛、卒中、创伤救治业务记录；医院胸痛创伤中心第三方证据",
+      "limitation": "三级建设目标不是晋级，成人24h未知",
+      "urls": [
+        "https://www.ynqb.gov.cn/qbxrmzf/ylws/pc/content/content_1881191216932282368.html",
+        "https://m.youlai.cn/yyk/hospindex/8148/hospintro.html"
+      ]
+    },
+    {
+      "area": "云南·华宁县",
+      "hospital": "华宁县人民医院",
+      "grade": "二甲综合",
+      "emergency": "急诊医学部、120、胸痛和卒中救治",
+      "limitation": "政府2022及2024证据，成人24h未知",
+      "urls": [
+        "https://www.huaning.gov.cn/hnxzfxxgk/ylfwxxgkhnxwjj/20221128/1402711.html",
+        "https://www.huaning.gov.cn/hnxzfxxgk/ylfwxxgkhnxwjj/20201023/1192958.html",
+        "https://www.huaning.gov.cn/hnxzfxxgk/wsjklyggqsydwygxx/20240823/1550466.html"
+      ]
+    },
+    {
+      "area": "云南·永仁县",
+      "hospital": "永仁县人民医院",
+      "grade": "二甲综合",
+      "emergency": "五大中心通过验收、120急救中心",
+      "limitation": "县政府，成人24h未知",
+      "urls": [
+        "https://yr.gov.cn/info/2875/75625.htm",
+        "https://yr.gov.cn/zwzt/qsydwxxgk/yl/yrxrmyy.htm"
+      ]
+    },
+    {
+      "area": "云南·禄丰市",
+      "hospital": "禄丰市人民医院",
+      "grade": "三乙综合",
+      "emergency": "急诊医学科、ICU",
+      "limitation": "卫健局2024决算公开确认晋升三乙；第三方三甲表述不采信，成人24h未知",
+      "urls": [
+        "https://ynlf.gov.cn/info/3746/164404.htm",
+        "https://ynlf.gov.cn/info/1143/207324.htm"
+      ]
+    },
+    {
+      "area": "云南·弥勒市",
+      "hospital": "弥勒第一医院",
+      "grade": "三乙综合",
+      "emergency": "区域医疗及急救中心",
+      "limitation": "县政府明确2022晋级，成人24h未知",
+      "urls": [
+        "https://www.hhml.gov.cn/info/3371/900782.htm"
+      ]
+    },
+    {
+      "area": "福建·泉港区",
+      "hospital": "泉港区医院",
+      "grade": "二甲候选",
+      "emergency": "综合急诊证据尚待独立确认",
+      "limitation": "百度健康科普仅作候选，需独立核实医院等级；闽南分院需确认自身等级及急诊",
+      "urls": [
+        "https://health.baidu.com/m/detail/ar_6912072561314251665"
+      ]
+    },
+    {
+      "area": "云南·双江拉祜族佤族布朗族傣族自治县",
+      "hospital": "双江自治县人民医院",
+      "grade": "二甲综合",
+      "emergency": "急诊急救五大中心通过国家、省级验收",
+      "limitation": "2026省公共就业服务网，成人24h未知",
+      "urls": [
+        "https://hrss.yn.gov.cn/jyj/Print.aspx?ClassID=1091&newsid=64393"
+      ]
+    },
+    {
+      "area": "浙江·洞头区",
+      "hospital": "洞头区人民医院",
+      "grade": "二级综合，甲乙冲突",
+      "emergency": "急诊、120急救站",
+      "limitation": "第三方页面二甲标题与二乙正文冲突，24h现状未知",
+      "urls": [
+        "https://3g.kq36.com/25/c-15953",
+        "https://health.baidu.com/doctordec/hospital/1012200"
+      ]
+    },
+    {
+      "area": "云南·宜良县",
+      "hospital": "宜良县第一人民医院",
+      "grade": "三级综合，等次未知",
+      "emergency": "急救、急性胸痛救治网络",
+      "limitation": "2025高校交流报道确认晋级三级，甲乙丙未知",
+      "urls": [
+        "https://yxy.kmu.edu.cn/info/1014/2674.htm",
+        "https://s.dayi.org.cn/mip/s/hospital/1155463.html"
+      ]
+    },
+    {
+      "area": "云南·澜沧拉祜族自治县",
+      "hospital": "澜沧县第一人民医院",
+      "grade": "二甲综合",
+      "emergency": "急诊科；胸痛、卒中、创伤中心；24小时脑梗静脉溶栓",
+      "limitation": "官网明确二甲，卒中24h不等同成人综合急诊24h",
+      "urls": [
+        "https://www.lcxdyrmyy.com/index/article/onecontent?parent_id=21&son_id=22",
+        "https://lcxdyrmyy.com/index/article/allcontent/parent_id/57/son_id/61/aid/706.html"
+      ]
+    },
+    {
+      "area": "云南·澄江市",
+      "hospital": "澄江市人民医院",
+      "grade": "二甲综合",
+      "emergency": "五大中心已建成、急诊科和急诊外科",
+      "limitation": "县政府2024决算，成人24h未知",
+      "urls": [
+        "https://www.yncj.gov.cn/cjxzfxxgk/yjsgkzl/20250922/1624512.html",
+        "https://www.yncj.gov.cn/cjxzfxxgk/yljggsl/20221126/1409464.html"
+      ]
+    },
+    {
+      "area": "云南·沾益区",
+      "hospital": "曲靖市沾益区人民医院",
+      "grade": "二甲综合参考",
+      "emergency": "医疗应急处置、心脑血管救治",
+      "limitation": "招聘资料及2019/2021历史互证，现行成人24h未知",
+      "urls": [
+        "https://3g.kq36.com/25/c-27549",
+        "https://www.cqspb.gov.cn/bm/qybj_64217/zhgl_64237/202101/t20210129_8842205.html"
+      ]
+    },
+    {
+      "area": "云南·华坪县",
+      "hospital": "华坪县人民医院",
+      "grade": "二甲候选",
+      "emergency": "县域医疗急救中心",
+      "limitation": "多个第三方资料二甲、另有二乙旧描述，等次仍需确认",
+      "urls": [
+        "https://m.youlai.cn/yyk/hospindex/8160/hospintro.html",
+        "https://y.dxy.cn/hospital/6040",
+        "https://health.baidu.com/doctordec/hosintro/1013279"
+      ]
+    },
+    {
+      "area": "云南·耿马傣族佤族自治县",
+      "hospital": "耿马县人民医院",
+      "grade": "二甲综合",
+      "emergency": "综合急救；第三方胸痛、卒中中心及120站",
+      "limitation": "2026省人社官网确认等级，成人24h未知",
+      "urls": [
+        "https://hrss.yn.gov.cn/jyj/NewsView.aspx?ClassID=1091&NewsID=64673",
+        "https://m.youlai.cn/yyk/hospindex/8145/hospintro.html"
+      ]
+    },
+    {
+      "area": "云南·勐腊县",
+      "hospital": "勐腊县人民医院",
+      "grade": "二甲综合参考",
+      "emergency": "120急救中心、急诊科和ICU",
+      "limitation": "国家心脑血管平台医院简介，资料日期未标注，成人24h未知",
+      "urls": [
+        "https://csp.ncmi.cn/WebManage/StrokeRecognition/CzdtUUDetailWeb?type=&uid=24748"
+      ]
+    },
+    {
+      "area": "云南·泸水市",
+      "hospital": "怒江州人民医院",
+      "grade": "三甲综合",
+      "emergency": "急诊科、卒中、胸痛、创伤中心",
+      "limitation": "2025医院培训简章第一页核查三甲；院区实际急诊路线需另测",
+      "urls": [
+        "https://www.ynwsjkrc.cn/temp/1750812068146091712.pdf"
+      ]
+    },
+    {
+      "area": "广东·南澳县",
+      "hospital": "南澳县人民医院（汕头市）",
+      "grade": "二甲历史参考",
+      "emergency": "综合急救",
+      "limitation": "第三方旧简介，现行等级及成人24h未知；排除深圳同名医院",
+      "urls": [
+        "https://zhongyibaodian.net/a/30204.html",
+        "https://www.thinkdid.com/hospitalInfo/city/hospital/23787.html"
+      ]
+    },
+    {
+      "area": "四川·会东县",
+      "hospital": "会东县人民医院",
+      "grade": "三乙综合参考",
+      "emergency": "州急救中心会东分中心、急诊科",
+      "limitation": "第三方，成人24h未知",
+      "urls": [
+        "https://s.dayi.org.cn/mip/s/hospital/1155602.html"
+      ]
+    },
+    {
+      "area": "云南·孟连傣族拉祜族佤族自治县",
+      "hospital": "孟连县人民医院",
+      "grade": "二甲综合候选",
+      "emergency": "成人急诊能力未核",
+      "limitation": "医院招聘简介，缺少权威复评资料",
+      "urls": [
+        "https://3g.kq36.com/25/c-1917"
+      ]
+    },
+    {
+      "area": "云南·西盟佤族自治县",
+      "hospital": "西盟县人民医院",
+      "grade": "二甲综合参考",
+      "emergency": "急救服务",
+      "limitation": "2026地方宣传报道，成人24h未知",
+      "urls": [
+        "https://ynxmmgw.com/news/20260824/5d353b0a67f9629794b2b2f849e68b089bcbc7b3922b845b068de20955b5444b.html"
+      ]
+    },
+    {
+      "area": "云南·永德县",
+      "hospital": "永德县人民医院",
+      "grade": "二甲综合参考",
+      "emergency": "急诊证据未独立确认",
+      "limitation": "2026县卫健局招聘转载，成人24h未知",
+      "urls": [
+        "https://fenbi.com/page/fenxiaozhaokaodetail/13/3727/465739897129984"
+      ]
+    },
+    {
+      "area": "海南·五指山市",
+      "hospital": "海南省第二人民医院",
+      "grade": "三级综合，等次未知",
+      "emergency": "急救服务、急诊科",
+      "limitation": "医院官网明确三级，不能套用托管三甲等级",
+      "urls": [
+        "https://www.hnwzs.cn/col.jsp?id=435",
+        "https://www.hnwzs.cn/"
+      ]
+    },
+    {
+      "area": "云南·沧源佤族自治县",
+      "hospital": "沧源县人民医院",
+      "grade": "二甲综合",
+      "emergency": "急诊医学科、五大中心达标",
+      "limitation": "2026医院预算明确2025年12月复审通过，成人24h未知",
+      "urls": [
+        "https://cangyuan.gov.cn/zfxxgk_cyx_czj/artview/959/346895.html",
+        "https://www.lcdaily.cn/pc/content/202601/20/c2479.html"
+      ]
+    },
+    {
+      "area": "四川·会理市",
+      "hospital": "会理市人民医院",
+      "grade": "三乙综合参考",
+      "emergency": "基层胸痛中心、急救",
+      "limitation": "第三方，成人24h未知",
+      "urls": [
+        "https://www.dayi.org.cn/hospital/1155606.html"
+      ]
+    },
+    {
+      "area": "云南·元阳县",
+      "hospital": "元阳县人民医院",
+      "grade": "二甲综合",
+      "emergency": "综合急救服务",
+      "limitation": "2022州卫健委有效答复，更新现行证据不足，成人24h未知",
+      "urls": [
+        "https://www.hh.gov.cn/info/12761/871032.htm"
+      ]
+    },
+    {
+      "area": "四川·宁南县",
+      "hospital": "宁南县人民医院",
+      "grade": "三乙综合参考",
+      "emergency": "急诊科、ICU",
+      "limitation": "第三方综合医院资料，不采用中医医院等级",
+      "urls": [
+        "https://s.dayi.org.cn/mip/s/hospital/476.html"
+      ]
+    },
+    {
+      "area": "云南·景谷傣族县",
+      "hospital": "景谷县人民医院",
+      "grade": "二甲综合参考",
+      "emergency": "急诊急救五大中心验收",
+      "limitation": "2022地方报道，成人24h未知",
+      "urls": [
+        "https://www.ynpejg.com/contents/126/13789.html"
+      ]
+    },
+    {
+      "area": "云南·红河县",
+      "hospital": "红河县人民医院",
+      "grade": "二甲综合",
+      "emergency": "120急救",
+      "limitation": "2026公开的2025年部门决算，成人24h未知",
+      "urls": [
+        "https://www.hhx.gov.cn/info/3431/452111.htm",
+        "https://csp.ncmi.cn/WebManage/StrokeRecognition/CzdtUUDetailWeb?type=&uid=26400"
+      ]
+    },
+    {
+      "area": "云南·镇康县",
+      "hospital": "镇康县人民医院",
+      "grade": "二甲综合历史参考",
+      "emergency": "急危重病救治",
+      "limitation": "2018县政府资料，仅历史，成人24h未知",
+      "urls": [
+        "https://ynzk.gov.cn/zfxxgk_zkx_wsjkj/artview/268/193432.html"
+      ]
+    }
+  ],
+  "coverage": {
+    "prior_gap_total": 78,
+    "prior_evidence_covered": 44,
+    "new_matches": 34,
+    "total_evidence_covered": 78,
+    "unmatched": [],
+    "meaning": "evidence presence only; does not assert current grade or complete 24-hour emergency scoring"
+  },
+  "route_correction_required": [
+    {
+      "area": "云南·泸水市",
+      "hospital": "怒江州人民医院",
+      "reason": "2025 hospital training brochure p1 explicitly tertiary A; old cross-city route may be materially wrong; verify exact campus and emergency origin before recalculation"
+    }
+  ],
+  "disposition": "Do not change final table/score/grade until all five dimensions corrected. Retain uncertain grade and 24h as unknown; no score substitution."
+}
