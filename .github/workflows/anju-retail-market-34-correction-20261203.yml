@@ -1,0 +1,80 @@
+name: Anju targeted retail market count correction
+on:
+  push:
+    branches: [anju-production-pharmacy-20261125]
+    paths: [".github/workflows/anju-retail-market-34-correction-20261203.yml"]
+permissions:
+  contents: write
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      AMAP_WEB_KEY: ${{ secrets.AMAP_WEB_SERVICE_KEY || secrets.AMAP_WEB_KEY || secrets.AMAP_KEY }}
+      ANJU_MAX_REQUESTS: "160"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify independent market POIs in prior high-grade procurement areas
+        run: |
+          PYTHONPATH=anju/scripts python - <<'PY'
+          import hospital_access_110 as api
+          import json,pathlib,datetime,math,re
+          audit=json.loads(pathlib.Path("anju/results/life_correction_20261203/market_semantic_audit_110.json").read_text())
+          pharmacy=json.loads(pathlib.Path("anju/results/pharmacy_1km/latest.json").read_text())
+          oldtown=json.loads(pathlib.Path("anju/results/oldtown_spatial_audit_20261202/latest.json").read_text())
+          refs={r["area"]:{"center":r["center_gcj02"],"adcode":r["adcode"],"anchor":"原政府参考点","type":"government_proxy"} for r in pharmacy["rows"]}
+          for r in oldtown["rows"]:
+            t=[t for t in r.get("oldtown_targets",[]) if t.get("status")=="DIAGNOSTIC_LOCATION" and t.get("center")]
+            if len(t)==1 and r["area"] in ("云南·隆阳区","云南·蒙自市","云南·泸水市"):
+              refs[r["area"]].update(center=t[0]["center"],anchor=t[0].get("query","老城样点"),type="oldtown_diagnostic")
+          areas=[r["area"] for r in audit["records"] if r["prior_top_procurement"]]
+          def dist(a,b):
+            try:
+              x,y=map(float,a.split(","));u,v=map(float,b.split(","));return math.hypot((x-u)*111.32*math.cos(math.radians((y+v)/2)),(y-v)*111.32)
+            except: return float("inf")
+          def classify(n):
+            if re.search(r"店[）)]?$|经营部|门市|商行|摊位|肉行|屠宰|配送|代办处|出入口|停车场|交易区|[0-9一二三四五六七八九十]+[栋幢号摊]|[A-Z]区$|超市|便利店|生鲜驿站|供应站",n):return "excluded_component"
+            if re.search(r"(农贸市场|菜市场|集贸市场|综合市场|菜场|农贸城|农贸中心市场|综合集市|农贸集市|农贸综合市场)([（(][^）)]{1,30}[）)])?$",n) and not re.search(r"批发|市场店|菜场店",n):return "likely_independent_market"
+            return "uncertain"
+          rows=[]
+          for area in areas:
+            ref=refs[area];center=ref["center"];items={};queries=[]
+            # Three targeted name queries; same 1-km radius and source. Retain uncertainty rather than assume non-detection = zero.
+            for kw in ("农贸市场","菜市场","集贸市场"):
+              for page in (1,2):
+                if api.HALT:break
+                d,err=api.amap_json("/v5/place/around",{"location":center,"radius":"1000","keywords":kw,"types":"060700","page_size":"25","page_num":str(page)})
+                ps=(d or {}).get("pois",[])
+                queries.append({"keyword":kw,"page":page,"returned":len(ps),"error":err})
+                for p in ps:
+                  n=str(p.get("name",""));loc=str(p.get("location",""))
+                  if str(p.get("adcode"))!=str(ref["adcode"]) or dist(center,loc)>1.03:continue
+                  x={k:p.get(k,"") for k in ("id","name","address","location","typecode","adcode")}
+                  x["classification"]=classify(n)
+                  items[p.get("id") or n+loc]=x
+                if err or len(ps)<25:break
+            likely=[];duplicates=[]
+            for p in items.values():
+              if p["classification"]!="likely_independent_market":continue
+              norm=re.sub(r"\s|[（(].*?[）)]","",p["name"])
+              prior=next((x for x in likely if x["normalized_name"]==norm and dist(x["location"],p["location"])<0.2),None)
+              if prior:duplicates.append(p);continue
+              likely.append({**p,"normalized_name":norm})
+            rows.append({"area":area,**ref,"queries":queries,"total_unique_returned":len(items),"likely_independent_market_count":len(likely),"likely_markets":likely,"duplicates":duplicates,"other_pois":[p for p in items.values() if p["classification"]!="likely_independent_market"],"status":"PARTIAL_QUERY" if len(queries)<3 or any(q["error"] for q in queries) else "NAME_SCREENED_LOWER_BOUND","caution":"Named candidate facilities, not exhaustive or independently confirmed total; non-detection unknown; government anchor may be spatially biased."})
+          p=pathlib.Path("anju/results/life_correction_20261203/retail_market_34/latest.json");p.parent.mkdir(parents=True,exist_ok=True)
+          p.write_text(json.dumps({"date_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"requests":api.REQUESTS,"halt":api.HALT,"area_count":len(rows),"rows":rows,"scope":"prior highest procurement grade 34 only; evidence only; no scores, thresholds or workbook changes"},ensure_ascii=False,indent=2))
+          print(json.dumps({"requests":api.REQUESTS,"halt":api.HALT,"rows":[{"area":r["area"],"count":r["likely_independent_market_count"],"status":r["status"]} for r in rows]},ensure_ascii=False))
+          PY
+      - name: Persist evidence only
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          f=anju/results/life_correction_20261203/retail_market_34/latest.json
+          if [ -f "$f" ]; then
+            git add "$f"
+            if ! git diff --cached --quiet; then
+              git commit -m 'Persist targeted retail market semantic correction evidence'
+              git push origin HEAD:anju-production-pharmacy-20261125
+            fi
+          fi
