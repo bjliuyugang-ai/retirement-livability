@@ -1,0 +1,2608 @@
+{
+  "date": "2026-12-03",
+  "baseline": "V1.1 frozen; no changes to scoring, thresholds, final workbook",
+  "sources": [
+    "anju/results/life_correction_20261203/retail_market_34/latest.json",
+    "anju/results/life_correction_20261203/market_semantic_audit_110.json",
+    "anju/results/residential_evidence_closure_20261202/latest.json"
+  ],
+  "stats": {
+    "route_requests": 134,
+    "areas": 34,
+    "raw_sum": 1479,
+    "screened_sum": 95,
+    "removed": 2,
+    "ge2": 25,
+    "eq1": 8,
+    "eq0": 1,
+    "max": 6,
+    "other_positive": 54,
+    "other_missing": 22
+  },
+  "high_grade_procurement": [
+    {
+      "area": "云南·云县",
+      "raw_unique_poi": 33,
+      "prior_name_screened": 2,
+      "retained_candidate_count": 2,
+      "candidates": [
+        {
+          "name": "北河农贸市场",
+          "address": "357国道与云茂线交叉口西360米",
+          "location": "100.129264,24.449699",
+          "id": "B0L6PYC2LA"
+        },
+        {
+          "name": "云县新兴街农贸市场",
+          "address": "新兴街晨光大厦",
+          "location": "100.127788,24.435861",
+          "id": "B0FFM6CEOL"
+        }
+      ],
+      "removed": [],
+      "origin": "100.130300,24.444461",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "云南·思茅区",
+      "raw_unique_poi": 52,
+      "prior_name_screened": 2,
+      "retained_candidate_count": 2,
+      "candidates": [
+        {
+          "name": "复兴农贸市场",
+          "address": "茶城大道15号思电小区",
+          "location": "100.974825,22.781825",
+          "id": "B0MDUR0PJY"
+        },
+        {
+          "name": "思茅五一农贸市场",
+          "address": "物资巷与边城西路交汇处西150米",
+          "location": "100.967626,22.785184",
+          "id": "B036F0029H"
+        }
+      ],
+      "removed": [],
+      "origin": "100.977069,22.786769",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "云南·楚雄市",
+      "raw_unique_poi": 51,
+      "prior_name_screened": 2,
+      "retained_candidate_count": 2,
+      "candidates": [
+        {
+          "name": "楚雄祥瑞综合农贸市场",
+          "address": "彝族鹿城镇中大街125号祥瑞农资市场",
+          "location": "101.549779,25.033962",
+          "id": "B0FFGK3TD3"
+        },
+        {
+          "name": "蔡家巷农贸市场",
+          "address": "楚雄水闸口市场",
+          "location": "101.548975,25.035975",
+          "id": "B0MD4OK2X2"
+        }
+      ],
+      "removed": [],
+      "origin": "101.546242,25.032945",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "云南·祥云县",
+      "raw_unique_poi": 19,
+      "prior_name_screened": 2,
+      "retained_candidate_count": 2,
+      "candidates": [
+        {
+          "name": "小贝壳城西农贸市场",
+          "address": "祥宾公路与鼓楼西街交叉口东南100米",
+          "location": "100.549025,25.474925",
+          "id": "B0MADLJM6B"
+        },
+        {
+          "name": "大商汇综合市场",
+          "address": "清红路",
+          "location": "100.550241,25.492717",
+          "id": "B0FFKZFD20"
+        }
+      ],
+      "removed": [],
+      "origin": "100.549980,25.483758",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "四川·德昌县",
+      "raw_unique_poi": 51,
+      "prior_name_screened": 2,
+      "retained_candidate_count": 2,
+      "candidates": [
+        {
+          "name": "半边花园农贸市场",
+          "address": "德州镇祥和街134号",
+          "location": "102.176864,27.404317",
+          "id": "B0H2H1KUHB"
+        },
+        {
+          "name": "德昌县商业场老农贸综合市场",
+          "address": "文庙街与下翔街南段交叉口南80米",
+          "location": "102.180425,27.401375",
+          "id": "B0MUG7NSO3"
+        }
+      ],
+      "removed": [],
+      "origin": "102.177950,27.409585",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "云南·五华区",
+      "raw_unique_poi": 60,
+      "prior_name_screened": 1,
+      "retained_candidate_count": 1,
+      "candidates": [
+        {
+          "name": "好顺路农贸市场",
+          "address": "钱局街31号",
+          "location": "102.699340,25.048057",
+          "id": "B0367013F1"
+        }
+      ],
+      "removed": [],
+      "origin": "102.707766,25.043890",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "云南·新平彝族傣族自治县",
+      "raw_unique_poi": 28,
+      "prior_name_screened": 5,
+      "retained_candidate_count": 5,
+      "candidates": [
+        {
+          "name": "商茂城菜市场",
+          "address": "拓新路与东园路交叉口东40米",
+          "location": "101.989587,24.066986",
+          "id": "B0MALR77AB"
+        },
+        {
+          "name": "东菜园集贸市场",
+          "address": "拓新路与东园路交叉口东60米",
+          "location": "101.989850,24.066674",
+          "id": "B036D0N3YZ"
+        },
+        {
+          "name": "商贸城农贸市场",
+          "address": "新平大道与东园路交叉口西北100米",
+          "location": "101.989625,24.064575",
+          "id": "B0FFIBWWGN"
+        },
+        {
+          "name": "宏源集贸市场",
+          "address": "龙马路与河滨路交叉口东北60米",
+          "location": "101.997278,24.066054",
+          "id": "B0IRJLNJCY"
+        },
+        {
+          "name": "望湖苑集贸市场",
+          "address": "望湖苑西北门旁",
+          "location": "101.980913,24.067978",
+          "id": "B0KRKD7KY1"
+        }
+      ],
+      "removed": [],
+      "origin": "101.989899,24.070653",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "云南·麒麟区",
+      "raw_unique_poi": 67,
+      "prior_name_screened": 1,
+      "retained_candidate_count": 1,
+      "candidates": [
+        {
+          "name": "张三口便民蔬菜市场",
+          "address": "云南省曲靖市麒麟区春雨路119号",
+          "location": "103.812578,25.490127",
+          "id": "B0FFI2U18Q"
+        }
+      ],
+      "removed": [],
+      "origin": "103.808461,25.493114",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "四川·会东县",
+      "raw_unique_poi": 52,
+      "prior_name_screened": 6,
+      "retained_candidate_count": 6,
+      "candidates": [
+        {
+          "name": "社区中心农贸市场",
+          "address": "人和街与人和西巷交叉口北120米",
+          "location": "102.576775,26.634225",
+          "id": "B0MAR95JZE"
+        },
+        {
+          "name": "鱼城街道中心农贸市场",
+          "address": "人和街与政通路交叉口西南100米",
+          "location": "102.576425,26.634675",
+          "id": "B0MAR95TVU"
+        },
+        {
+          "name": "城北农贸市场(蜀锦路)",
+          "address": "蜀锦路与文星巷交叉口东40米",
+          "location": "102.581682,26.636743",
+          "id": "B0FFIBU5V0"
+        },
+        {
+          "name": "城南小区菜市场",
+          "address": "城南小区",
+          "location": "102.577011,26.628497",
+          "id": "B0FFGZ86YJ"
+        },
+        {
+          "name": "会东县满矿花园农贸市场",
+          "address": "滩王路31号满矿花园",
+          "location": "102.581879,26.627647",
+          "id": "B0FFKZEG1R"
+        },
+        {
+          "name": "垭口菜市场",
+          "address": "垭口农贸市场内米线3号摊位",
+          "location": "102.585958,26.628884",
+          "id": "B0FFHJ7AOD"
+        }
+      ],
+      "removed": [],
+      "origin": "102.578381,26.634564",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "云南·南华县",
+      "raw_unique_poi": 22,
+      "prior_name_screened": 1,
+      "retained_candidate_count": 1,
+      "candidates": [
+        {
+          "name": "北城综合农贸市场",
+          "address": "龙川镇龙山路烟草公司隔壁",
+          "location": "101.277305,25.198098",
+          "id": "B0FFFFZFUW"
+        }
+      ],
+      "removed": [],
+      "origin": "101.283264,25.200182",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "云南·丘北县",
+      "raw_unique_poi": 23,
+      "prior_name_screened": 2,
+      "retained_candidate_count": 2,
+      "candidates": [
+        {
+          "name": "锦屏镇新农贸市场",
+          "address": "新都雅苑",
+          "location": "104.168175,24.048325",
+          "id": "B0MGH1TYER"
+        },
+        {
+          "name": "石岗坝综合农贸市场",
+          "address": "大街石岗坝60米",
+          "location": "104.170802,24.047988",
+          "id": "B0FFFP2DAR"
+        }
+      ],
+      "removed": [],
+      "origin": "104.167868,24.049500",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "云南·东川区",
+      "raw_unique_poi": 53,
+      "prior_name_screened": 6,
+      "retained_candidate_count": 6,
+      "candidates": [
+        {
+          "name": "集义农贸市场",
+          "address": "桂苑街15号",
+          "location": "103.185302,26.087296",
+          "id": "B036705HVW"
+        },
+        {
+          "name": "深沟过渡农贸市场",
+          "address": "桂苑路深沟",
+          "location": "103.185125,26.087525",
+          "id": "B0FFF2N86D"
+        },
+        {
+          "name": "铜都农贸市场",
+          "address": "碧云街60号(华联购物广场附近)",
+          "location": "103.180210,26.081582",
+          "id": "B03670ZBWM"
+        },
+        {
+          "name": "丰源农贸市场",
+          "address": "兴玉路与白玉路交叉口西北140米",
+          "location": "103.187842,26.074988",
+          "id": "B0FFGYCGO5"
+        },
+        {
+          "name": "新桥综合市场",
+          "address": "集义路与碧云街交叉口东北100米",
+          "location": "103.181317,26.089159",
+          "id": "B03670309E"
+        },
+        {
+          "name": "集义农贸综合市场",
+          "address": "集义路与碧云街交叉口北20米",
+          "location": "103.180583,26.088787",
+          "id": "B0FFIUMJWE"
+        }
+      ],
+      "removed": [],
+      "origin": "103.187135,26.082204",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "云南·元谋县",
+      "raw_unique_poi": 39,
+      "prior_name_screened": 4,
+      "retained_candidate_count": 4,
+      "candidates": [
+        {
+          "name": "能禹镇农贸市场",
+          "address": "马街北路与龙川街交叉口西北100米",
+          "location": "101.871225,25.703825",
+          "id": "B0MG9HPDT9"
+        },
+        {
+          "name": "元马农贸市场",
+          "address": "元马镇马街北路21号",
+          "location": "101.870241,25.704066",
+          "id": "B036E145OI"
+        },
+        {
+          "name": "双东智慧农贸市场",
+          "address": "环城南路22号",
+          "location": "101.876945,25.700495",
+          "id": "B0I3FLVGAY"
+        },
+        {
+          "name": "七棵树农贸市场",
+          "address": "发祥路与团结路交叉口东南40米",
+          "location": "101.865682,25.704696",
+          "id": "B0FFHWOF1X"
+        }
+      ],
+      "removed": [],
+      "origin": "101.874734,25.704346",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "云南·勐海县",
+      "raw_unique_poi": 51,
+      "prior_name_screened": 5,
+      "retained_candidate_count": 5,
+      "candidates": [
+        {
+          "name": "象山集贸市场",
+          "address": "景管路与象山路交叉口西140米",
+          "location": "100.447068,21.958410",
+          "id": "B0FFGKYZ0S"
+        },
+        {
+          "name": "宏福集贸市场",
+          "address": "",
+          "location": "100.446663,21.957314",
+          "id": "B0FFHTO8QO"
+        },
+        {
+          "name": "勐海镇农贸市场",
+          "address": "景管路与茶乡路交叉口东北140米",
+          "location": "100.446858,21.959766",
+          "id": "B0KRM1X566"
+        },
+        {
+          "name": "宏福综合农贸市场",
+          "address": "西定路与景养路交叉口西140米",
+          "location": "100.448625,21.952625",
+          "id": "B0MRB1CI4H"
+        },
+        {
+          "name": "勐海县老农贸市场",
+          "address": "佳园明珠商贸城",
+          "location": "100.445982,21.958050",
+          "id": "B0KRM14C6B"
+        }
+      ],
+      "removed": [],
+      "origin": "100.452667,21.957509",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "云南·双柏县",
+      "raw_unique_poi": 30,
+      "prior_name_screened": 1,
+      "retained_candidate_count": 1,
+      "candidates": [
+        {
+          "name": "双柏县瑞福源农贸市场",
+          "address": "虎乡大道长晟中央广场三楼",
+          "location": "101.635057,24.689614",
+          "id": "B0HBNPWFLS"
+        }
+      ],
+      "removed": [],
+      "origin": "101.643004,24.689528",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "云南·呈贡区",
+      "raw_unique_poi": 21,
+      "prior_name_screened": 1,
+      "retained_candidate_count": 1,
+      "candidates": [
+        {
+          "name": "洛龙社区临时过渡性集贸市场",
+          "address": "洛龙街道",
+          "location": "102.824742,24.893033",
+          "id": "B0I1M795JD"
+        }
+      ],
+      "removed": [],
+      "origin": "102.822130,24.885973",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "云南·官渡区",
+      "raw_unique_poi": 51,
+      "prior_name_screened": 6,
+      "retained_candidate_count": 5,
+      "candidates": [
+        {
+          "name": "季官过渡农贸市场",
+          "address": "珥季路辅路与秀河路交叉口西南120米",
+          "location": "102.743225,24.953275",
+          "id": "B0MB31G1BQ"
+        },
+        {
+          "name": "官渡区后所村过渡农贸市场",
+          "address": "珥季路辅路与古滇大道交叉口西南160米",
+          "location": "102.741025,24.951575",
+          "id": "B0MUMRXO59"
+        },
+        {
+          "name": "秀英村农贸市场",
+          "address": "九转花街d1号官渡古镇内(南侧)",
+          "location": "102.755348,24.953566",
+          "id": "B0MUDLL1UD"
+        },
+        {
+          "name": "尚义村综合市场",
+          "address": "九转花街d1号官渡古镇内(西侧)",
+          "location": "102.755025,24.954975",
+          "id": "B0MGVRG39L"
+        },
+        {
+          "name": "中营农贸市场",
+          "address": "云秀路古镇云瑞医院旁",
+          "location": "102.740844,24.944526",
+          "id": "B03670W0PQ"
+        }
+      ],
+      "removed": [
+        {
+          "name": "后所农贸市场(暂停营业)",
+          "reason": "明显停业或内部商户名称，排除"
+        }
+      ],
+      "origin": "102.748493,24.949416",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "云南·宜良县",
+      "raw_unique_poi": 56,
+      "prior_name_screened": 6,
+      "retained_candidate_count": 6,
+      "candidates": [
+        {
+          "name": "马槽田菜市场",
+          "address": "兴盛路附近",
+          "location": "103.143996,24.921073",
+          "id": "B03670VR8B"
+        },
+        {
+          "name": "西山营新村综合农贸市场",
+          "address": "白鹭街与鱼龙街交叉口西南20米",
+          "location": "103.136455,24.921903",
+          "id": "B0FFFENIPS"
+        },
+        {
+          "name": "迎宾农贸市场",
+          "address": "迎宾路63号迎宾商业广场",
+          "location": "103.146675,24.917475",
+          "id": "B0MU67V0VS"
+        },
+        {
+          "name": "广利辰综合市场(育才路)",
+          "address": "人民路广利辰综合市场内",
+          "location": "103.147473,24.923133",
+          "id": "B0FFGI2KD4"
+        },
+        {
+          "name": "天桥农贸市场",
+          "address": "新华街与匡山西路交叉口西北260米",
+          "location": "103.134575,24.916075",
+          "id": "B0M11S1623"
+        },
+        {
+          "name": "永安农贸市场(永安路)",
+          "address": "永安路1号",
+          "location": "103.149658,24.922039",
+          "id": "B036708ID8"
+        }
+      ],
+      "removed": [],
+      "origin": "103.141613,24.919864",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "云南·宣威市",
+      "raw_unique_poi": 50,
+      "prior_name_screened": 2,
+      "retained_candidate_count": 2,
+      "candidates": [
+        {
+          "name": "虞阳农贸市场",
+          "address": "北门街与向阳东街交叉口南40米",
+          "location": "104.106764,26.223442",
+          "id": "B0FFLASQR5"
+        },
+        {
+          "name": "大沙坝农贸市场",
+          "address": "大沙坝商业城西南门旁",
+          "location": "104.099133,26.218132",
+          "id": "BY0001LHBO"
+        }
+      ],
+      "removed": [],
+      "origin": "104.106330,26.220508",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "云南·宾川县",
+      "raw_unique_poi": 23,
+      "prior_name_screened": 0,
+      "retained_candidate_count": 0,
+      "candidates": [],
+      "removed": [],
+      "origin": "100.590473,25.829828",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "云南·寻甸回族县",
+      "raw_unique_poi": 40,
+      "prior_name_screened": 5,
+      "retained_candidate_count": 5,
+      "candidates": [
+        {
+          "name": "国永盛农贸市场",
+          "address": "旭东西路29号",
+          "location": "103.259633,25.558611",
+          "id": "B03670VRFM"
+        },
+        {
+          "name": "金所乡新农贸市场",
+          "address": "旭东西路29号国永盛农贸市场",
+          "location": "103.259675,25.558625",
+          "id": "B0MUXN88SP"
+        },
+        {
+          "name": "仁德镇永兴综合市场",
+          "address": "仁德街道华联超市旁",
+          "location": "103.260633,25.558968",
+          "id": "B0367052P5"
+        },
+        {
+          "name": "寻甸新农贸市场",
+          "address": "龙泉路与029乡道交叉口西140米",
+          "location": "103.264525,25.555925",
+          "id": "B0MRPKH7K6"
+        },
+        {
+          "name": "北营农贸市场",
+          "address": "旭东路金世纪小区",
+          "location": "103.264783,25.556627",
+          "id": "B03670VYJQ"
+        }
+      ],
+      "removed": [],
+      "origin": "103.256219,25.558512",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "云南·巧家县",
+      "raw_unique_poi": 49,
+      "prior_name_screened": 2,
+      "retained_candidate_count": 2,
+      "candidates": [
+        {
+          "name": "金江明珠农贸市场",
+          "address": "金江明珠",
+          "location": "102.926025,26.911825",
+          "id": "B0M1O94XX3"
+        },
+        {
+          "name": "龙潭片区农贸市场",
+          "address": "白鹤滩镇巧家县步行街",
+          "location": "102.934529,26.905983",
+          "id": "B0FFIAIGBO"
+        }
+      ],
+      "removed": [],
+      "origin": "102.930074,26.909106",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "云南·武定县",
+      "raw_unique_poi": 36,
+      "prior_name_screened": 1,
+      "retained_candidate_count": 1,
+      "candidates": [
+        {
+          "name": "武定县南街集贸市场",
+          "address": "南街与武康路交叉口西北140米",
+          "location": "102.405454,25.528415",
+          "id": "B036E0IDLO"
+        }
+      ],
+      "removed": [],
+      "origin": "102.404693,25.531823",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "云南·永德县",
+      "raw_unique_poi": 30,
+      "prior_name_screened": 1,
+      "retained_candidate_count": 1,
+      "candidates": [
+        {
+          "name": "德党镇新农贸市场",
+          "address": "永顺路166号",
+          "location": "99.261541,24.022695",
+          "id": "B0JALD9OGY"
+        }
+      ],
+      "removed": [],
+      "origin": "99.260184,24.020912",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "云南·澜沧拉祜族自治县",
+      "raw_unique_poi": 48,
+      "prior_name_screened": 4,
+      "retained_candidate_count": 4,
+      "candidates": [
+        {
+          "name": "福繁综合集贸市场",
+          "address": "佛房路565号",
+          "location": "99.935893,22.554599",
+          "id": "B036F0IHCE"
+        },
+        {
+          "name": "老街村农贸市场",
+          "address": "东朗路云华电器旁",
+          "location": "99.929558,22.554385",
+          "id": "B036F15ZKT"
+        },
+        {
+          "name": "澜沧公商联农贸市场",
+          "address": "东朗路与温泉路交叉口西北120米",
+          "location": "99.929275,22.553975",
+          "id": "B0MDY9W5GR"
+        },
+        {
+          "name": "澜沧中玉综合集贸市场",
+          "address": "勐朗镇温泉路12号",
+          "location": "99.928647,22.552057",
+          "id": "B0FFJ7JHXC"
+        }
+      ],
+      "removed": [],
+      "origin": "99.932674,22.556568",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "云南·牟定县",
+      "raw_unique_poi": 45,
+      "prior_name_screened": 3,
+      "retained_candidate_count": 3,
+      "candidates": [
+        {
+          "name": "中园综合市场",
+          "address": "中园东路62号",
+          "location": "101.545132,25.310690",
+          "id": "B036E0IDIY"
+        },
+        {
+          "name": "龙川智慧农贸市场",
+          "address": "龙川路与东兴路交叉口北120米",
+          "location": "101.543875,25.314925",
+          "id": "B0FFGK599N"
+        },
+        {
+          "name": "福利来综合农贸市场",
+          "address": "南街与文庙街交叉口南200米",
+          "location": "101.539073,25.311859",
+          "id": "B0FFFC546O"
+        }
+      ],
+      "removed": [],
+      "origin": "101.546274,25.312125",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "云南·瑞丽市",
+      "raw_unique_poi": 35,
+      "prior_name_screened": 2,
+      "retained_candidate_count": 2,
+      "candidates": [
+        {
+          "name": "台丽农贸市场",
+          "address": "瑞京路5号",
+          "location": "97.858334,24.015112",
+          "id": "B0FFIEXLGP"
+        },
+        {
+          "name": "城北农贸市场(目瑙路)",
+          "address": "目瑙路38号",
+          "location": "97.863971,24.020350",
+          "id": "B02B400FYI"
+        }
+      ],
+      "removed": [],
+      "origin": "97.855423,24.018377",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "云南·盘龙区",
+      "raw_unique_poi": 59,
+      "prior_name_screened": 4,
+      "retained_candidate_count": 3,
+      "candidates": [
+        {
+          "name": "桃源综合市场",
+          "address": "桃源街39集丰附近(穿心鼓楼地铁站B口步行310米)",
+          "location": "102.717486,25.048391",
+          "id": "B036708DIA"
+        },
+        {
+          "name": "惠全农贸市场",
+          "address": "北京路947多尔惠民族文化广场",
+          "location": "102.722391,25.059220",
+          "id": "B0FFIRBY06"
+        },
+        {
+          "name": "北站农贸市场",
+          "address": "环城北路188号",
+          "location": "102.716939,25.056498",
+          "id": "B0FFKTVHVA"
+        }
+      ],
+      "removed": [
+        {
+          "name": "锐源酒坊北站农贸市场",
+          "reason": "明显停业或内部商户名称，排除"
+        }
+      ],
+      "origin": "102.724226,25.051123",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "云南·禄劝彝族苗族自治县",
+      "raw_unique_poi": 58,
+      "prior_name_screened": 1,
+      "retained_candidate_count": 1,
+      "candidates": [
+        {
+          "name": "向阳集贸市场(掌鸠河西路)",
+          "address": "掌鸠河西路35号",
+          "location": "102.469510,25.558861",
+          "id": "B036708J6X"
+        }
+      ],
+      "removed": [],
+      "origin": "102.472663,25.552884",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "云南·西山区",
+      "raw_unique_poi": 69,
+      "prior_name_screened": 5,
+      "retained_candidate_count": 5,
+      "candidates": [
+        {
+          "name": "瑞丰集贸市场",
+          "address": "肿瘤医院正门旁",
+          "location": "102.666403,25.041989",
+          "id": "B0FFGIAVN9"
+        },
+        {
+          "name": "海源庄永锐农贸市场",
+          "address": "梁源小区2区南1门旁",
+          "location": "102.661875,25.034175",
+          "id": "B0HDBCFDDW"
+        },
+        {
+          "name": "海源菜市场",
+          "address": "海源南路与新发巷交叉口南140米",
+          "location": "102.660934,25.034562",
+          "id": "B0IAZCW2R8"
+        },
+        {
+          "name": "三江世纪综合农贸市场",
+          "address": "智苑巷41号三江世纪购物中心",
+          "location": "102.659768,25.035084",
+          "id": "B0FFG4H1IK"
+        },
+        {
+          "name": "大粮仓粮油海鲜综合市场",
+          "address": "云山路357号云善时尚广场附近",
+          "location": "102.671214,25.037341",
+          "id": "B0FFFWXEI0"
+        }
+      ],
+      "removed": [],
+      "origin": "102.664077,25.039092",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "云南·陆良县",
+      "raw_unique_poi": 54,
+      "prior_name_screened": 2,
+      "retained_candidate_count": 2,
+      "candidates": [
+        {
+          "name": "东门农贸市场(东门街)",
+          "address": "东门街146号",
+          "location": "103.668536,25.030082",
+          "id": "B036A0IVUL"
+        },
+        {
+          "name": "北门菜市场(春光路)",
+          "address": "春光路与中兴北路交叉口东80米",
+          "location": "103.661264,25.034112",
+          "id": "B0FFLDZZT9"
+        }
+      ],
+      "removed": [],
+      "origin": "103.666732,25.030069",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "云南·马关县",
+      "raw_unique_poi": 28,
+      "prior_name_screened": 5,
+      "retained_candidate_count": 5,
+      "candidates": [
+        {
+          "name": "源生骏城农贸市场",
+          "address": "马白镇骏城路31号",
+          "location": "104.393628,23.014347",
+          "id": "B0FFG0CTKN"
+        },
+        {
+          "name": "商达农贸市场",
+          "address": "马白镇骏城路31号源生骏城农贸市场",
+          "location": "104.393375,23.014575",
+          "id": "B0MUAGZI4H"
+        },
+        {
+          "name": "永安综合市场",
+          "address": "永安路与信合路交叉口西100米",
+          "location": "104.401865,23.011990",
+          "id": "B036C0NKDN"
+        },
+        {
+          "name": "文山马关县老农贸市场",
+          "address": "丽中西路与马中路交叉口东北240米",
+          "location": "104.396868,23.007746",
+          "id": "B0FFI781WP"
+        },
+        {
+          "name": "马关县智慧综合农贸市场",
+          "address": "文化路中段(文化花园旁)",
+          "location": "104.392464,23.007879",
+          "id": "B0GK3SUPZW"
+        }
+      ],
+      "removed": [],
+      "origin": "104.396351,23.012941",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "云南·龙陵县",
+      "raw_unique_poi": 27,
+      "prior_name_screened": 3,
+      "retained_candidate_count": 3,
+      "candidates": [
+        {
+          "name": "凤凰城农贸市场",
+          "address": "龙山路与长庚路交叉口南160米",
+          "location": "98.690985,24.587169",
+          "id": "B0I3JZ7KQP"
+        },
+        {
+          "name": "龙陵县中心农贸市场",
+          "address": "龙华路122号",
+          "location": "98.692925,24.588968",
+          "id": "B0L6BDXOBS"
+        },
+        {
+          "name": "龙山镇农贸市场",
+          "address": "兴农路与龙山路交叉口南60米",
+          "location": "98.693275,24.589875",
+          "id": "B0M69DA984"
+        }
+      ],
+      "removed": [],
+      "origin": "98.690084,24.587029",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    },
+    {
+      "area": "广东·陆河县",
+      "raw_unique_poi": 69,
+      "prior_name_screened": 2,
+      "retained_candidate_count": 2,
+      "candidates": [
+        {
+          "name": "联发综合市场",
+          "address": "建设路与联发一街交叉口东南20米",
+          "location": "115.659802,23.298226",
+          "id": "B0294000E7"
+        },
+        {
+          "name": "朝阳综合市场",
+          "address": "河田街道河田社区吉祥路6号",
+          "location": "115.654256,23.303856",
+          "id": "B0FFGBLDZB"
+        }
+      ],
+      "removed": [],
+      "origin": "115.661239,23.301391",
+      "origin_type": "government_proxy",
+      "original_A_count_evidence": "原A级要求≥15独立市场，本轮未取得支持；数量为名称筛查候选，不证明实际不足15；仍须统一裁决",
+      "status": "NAME_SCREENED_LOWER_BOUND"
+    }
+  ],
+  "remaining_76": [
+    {
+      "area": "云南·红塔区",
+      "origin": "102.527978,24.344442",
+      "within1km_sample_candidate": 1,
+      "candidates": [
+        {
+          "name": "冯井集贸市场",
+          "address": "冯井路冯井中心小学西北",
+          "id": "B036D004D4",
+          "location": "102.526293,24.340543"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·腾冲市",
+      "origin": "98.490276,25.020283",
+      "within1km_sample_candidate": 0,
+      "candidates": [],
+      "status": "NO_POSITIVE_CANDIDATE_IN_LIMITED_SAMPLE"
+    },
+    {
+      "area": "云南·蒙自市",
+      "origin": "103.364936,23.396111",
+      "within1km_sample_candidate": 0,
+      "candidates": [],
+      "status": "NO_POSITIVE_CANDIDATE_IN_LIMITED_SAMPLE"
+    },
+    {
+      "area": "云南·个旧市",
+      "origin": "103.153586,23.376859",
+      "within1km_sample_candidate": 1,
+      "candidates": [
+        {
+          "name": "鄢棚商品综合市场",
+          "address": "建设路个旧市鄢棚小学西南100米",
+          "id": "B0FFGZ6H6M",
+          "location": "103.155564,23.385542"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·建水县",
+      "origin": "102.826178,23.635824",
+      "within1km_sample_candidate": 1,
+      "candidates": [
+        {
+          "name": "迎恩商业农贸市场",
+          "address": "仁和路西南130米",
+          "id": "B0FFG0N8SB",
+          "location": "102.829717,23.628205"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·临翔区",
+      "origin": "100.082864,23.896481",
+      "within1km_sample_candidate": 1,
+      "candidates": [
+        {
+          "name": "华旭农贸市场",
+          "address": "旗山路465号",
+          "id": "B0373000Y5",
+          "location": "100.083351,23.888262"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·大理市",
+      "origin": "100.301620,25.678190",
+      "within1km_sample_candidate": 0,
+      "candidates": [],
+      "status": "NO_POSITIVE_CANDIDATE_IN_LIMITED_SAMPLE"
+    },
+    {
+      "area": "云南·开远市",
+      "origin": "103.266908,23.714518",
+      "within1km_sample_candidate": 2,
+      "candidates": [
+        {
+          "name": "河滨集贸市场(临江社区东)",
+          "address": "临江北路181号",
+          "id": "B0FFGIAQKV",
+          "location": "103.259997,23.714581"
+        },
+        {
+          "name": "东山庄集贸市场",
+          "address": "建设东路与东山庄巷交叉口西40米",
+          "id": "B0FFKIX6W6",
+          "location": "103.264146,23.717592"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·隆阳区",
+      "origin": "99.177576,25.019359",
+      "within1km_sample_candidate": 0,
+      "candidates": [],
+      "status": "NO_POSITIVE_CANDIDATE_IN_LIMITED_SAMPLE"
+    },
+    {
+      "area": "四川·西昌市",
+      "origin": "102.264478,27.894662",
+      "within1km_sample_candidate": 1,
+      "candidates": [
+        {
+          "name": "滨河路农贸市场",
+          "address": "滨河路三段与新市场交叉口东北140米",
+          "id": "B0342001MM",
+          "location": "102.268909,27.890036"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·姚安县",
+      "origin": "101.242378,25.503171",
+      "within1km_sample_candidate": 1,
+      "candidates": [
+        {
+          "name": "栋川镇农贸市场",
+          "address": "宝城路与德润路交叉口东北120米",
+          "id": "B0JK566RWH",
+          "location": "101.237141,25.504471"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·永仁县",
+      "origin": "101.666795,26.049522",
+      "within1km_sample_candidate": 3,
+      "candidates": [
+        {
+          "name": "永仁古城农贸市场",
+          "address": "永仁古城市场区4幢1号(永定镇永定河东路27号)",
+          "id": "B0FFFFYCPU",
+          "location": "101.672506,26.051954"
+        },
+        {
+          "name": "永仁县环城北路小农贸市场",
+          "address": "清华街与文庙街交叉口北100米",
+          "id": "B0FFKH654J",
+          "location": "101.669556,26.057911"
+        },
+        {
+          "name": "古城老农贸市场",
+          "address": "永桥路与和顺路交叉口东北140米",
+          "id": "B0MDLXLUYJ",
+          "location": "101.674475,26.054575"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·华宁县",
+      "origin": "102.929893,24.193440",
+      "within1km_sample_candidate": 1,
+      "candidates": [
+        {
+          "name": "亚玛综合农贸市场",
+          "address": "东风路与河滨路交叉口西160米",
+          "id": "B0FFIBWWGR",
+          "location": "102.936074,24.186496"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·峨山县",
+      "origin": "102.406144,24.168921",
+      "within1km_sample_candidate": 1,
+      "candidates": [
+        {
+          "name": "时代广场农贸市场",
+          "address": "嶍峨时代广场",
+          "id": "B0MRTZWIQY",
+          "location": "102.407625,24.171875"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·弥勒市",
+      "origin": "103.414817,24.411774",
+      "within1km_sample_candidate": 0,
+      "candidates": [],
+      "status": "NO_POSITIVE_CANDIDATE_IN_LIMITED_SAMPLE"
+    },
+    {
+      "area": "云南·文山市",
+      "origin": "104.233237,23.386830",
+      "within1km_sample_candidate": 1,
+      "candidates": [
+        {
+          "name": "七乡现代综合农贸市场",
+          "address": "普阳东路与金石路交叉口北160米",
+          "id": "B036C0ODBE",
+          "location": "104.233967,23.392192"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·易门县",
+      "origin": "102.161947,24.672156",
+      "within1km_sample_candidate": 1,
+      "candidates": [
+        {
+          "name": "易门县履和桥集贸市场",
+          "address": "长青路28号",
+          "id": "B0L6N5TZQ2",
+          "location": "102.161659,24.677346"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·江川区",
+      "origin": "102.748048,24.299848",
+      "within1km_sample_candidate": 1,
+      "candidates": [
+        {
+          "name": "仁和街农贸市场",
+          "address": "宝凤路12号大街市场",
+          "id": "B0KRKD2Y5J",
+          "location": "102.750075,24.294225"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·泸水市",
+      "origin": "98.857723,25.822579",
+      "within1km_sample_candidate": 0,
+      "candidates": [],
+      "status": "NO_POSITIVE_CANDIDATE_IN_LIMITED_SAMPLE"
+    },
+    {
+      "area": "云南·澄江市",
+      "origin": "102.904290,24.675797",
+      "within1km_sample_candidate": 0,
+      "candidates": [],
+      "status": "NO_POSITIVE_CANDIDATE_IN_LIMITED_SAMPLE"
+    },
+    {
+      "area": "云南·禄丰市",
+      "origin": "102.078882,25.150451",
+      "within1km_sample_candidate": 0,
+      "candidates": [],
+      "status": "NO_POSITIVE_CANDIDATE_IN_LIMITED_SAMPLE"
+    },
+    {
+      "area": "云南·芒市",
+      "origin": "98.588237,24.433727",
+      "within1km_sample_candidate": 3,
+      "candidates": [
+        {
+          "name": "芒市宏利综合市场",
+          "address": "勐焕路10号附1号",
+          "id": "B0HBRU7BND",
+          "location": "98.580410,24.432567"
+        },
+        {
+          "name": "芒罕农贸市场",
+          "address": "傣族景颇族自治州金塔大道",
+          "id": "B02B40MA4E",
+          "location": "98.591588,24.430785"
+        },
+        {
+          "name": "芒市东风集贸市场",
+          "address": "勐焕路中段(宏利农贸市场旁)",
+          "id": "B0H1YDWOI1",
+          "location": "98.579614,24.433425"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·通海县",
+      "origin": "102.725443,24.111033",
+      "within1km_sample_candidate": 0,
+      "candidates": [],
+      "status": "NO_POSITIVE_CANDIDATE_IN_LIMITED_SAMPLE"
+    },
+    {
+      "area": "四川·会理市",
+      "origin": "102.244617,26.655163",
+      "within1km_sample_candidate": 7,
+      "candidates": [
+        {
+          "name": "会理综合市场",
+          "address": "顺城东路340号",
+          "id": "B03420070E",
+          "location": "102.247743,26.651495"
+        },
+        {
+          "name": "会理城南综合市场",
+          "address": "城北街道古城街道公园路72号会理古城(东南角)",
+          "id": "B0342005QH",
+          "location": "102.247702,26.655887"
+        },
+        {
+          "name": "中兴菜市场",
+          "address": "会理城南综合市场",
+          "id": "B0HK01LYRU",
+          "location": "102.247775,26.656275"
+        },
+        {
+          "name": "佳福百货综合市场",
+          "address": "滨河路11号",
+          "id": "B0342009PC",
+          "location": "102.251573,26.654721"
+        },
+        {
+          "name": "会理城北综合市场",
+          "address": "古城街道北关103号",
+          "id": "B0FFH8TITS",
+          "location": "102.244913,26.662673"
+        },
+        {
+          "name": "65队菜市场",
+          "address": "顺城东路340号会理综合市场",
+          "id": "B0LKAH8RVF",
+          "location": "102.247875,26.651625"
+        },
+        {
+          "name": "城西综合市场",
+          "address": "西环线中段与县府街交叉口西南200米",
+          "id": "B0FFGK56XI",
+          "location": "102.240008,26.653562"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "四川·盐边县",
+      "origin": "101.856405,26.680670",
+      "within1km_sample_candidate": 3,
+      "candidates": [
+        {
+          "name": "云归农贸市场",
+          "address": "桐子林镇东环南路41号月潭小区37栋",
+          "id": "B032C00FV7",
+          "location": "101.854209,26.674351"
+        },
+        {
+          "name": "盐边县鑫盛农贸市场",
+          "address": "桐子林镇中环北路红星小区42栋",
+          "id": "B032C0MCQ9",
+          "location": "101.854490,26.679864"
+        },
+        {
+          "name": "中心农贸市场",
+          "address": "中环北路与文华路交叉口东120米",
+          "id": "B0HDLYV2CL",
+          "location": "101.854525,26.679825"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "四川·米易县",
+      "origin": "102.113591,26.897415",
+      "within1km_sample_candidate": 0,
+      "candidates": [],
+      "status": "NO_POSITIVE_CANDIDATE_IN_LIMITED_SAMPLE"
+    },
+    {
+      "area": "云南·云龙县",
+      "origin": "99.370216,25.885278",
+      "within1km_sample_candidate": 2,
+      "candidates": [
+        {
+          "name": "开发区农贸市场",
+          "address": "沿江路与沿河路交叉口北200米",
+          "id": "B0FFF296D6",
+          "location": "99.366207,25.889442"
+        },
+        {
+          "name": "云龙县县城综合农贸市场",
+          "address": "沿江路与石石段交叉口西北120米",
+          "id": "B0L16ZRQ5N",
+          "location": "99.369125,25.883525"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·元阳县",
+      "origin": "102.836126,23.219810",
+      "within1km_sample_candidate": 2,
+      "candidates": [
+        {
+          "name": "元阳县南沙供销社常青农贸市场",
+          "address": "鼎兴园",
+          "id": "B0IAL97ZBY",
+          "location": "102.838724,23.218101"
+        },
+        {
+          "name": "老街农贸市场",
+          "address": "人民路与南沙路交叉口西北220米",
+          "id": "B0FFG0GFR7",
+          "location": "102.830317,23.221654"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·凤庆县",
+      "origin": "99.928730,24.580559",
+      "within1km_sample_candidate": 0,
+      "candidates": [],
+      "status": "NO_POSITIVE_CANDIDATE_IN_LIMITED_SAMPLE"
+    },
+    {
+      "area": "云南·勐腊县",
+      "origin": "101.565033,21.460581",
+      "within1km_sample_candidate": 0,
+      "candidates": [],
+      "status": "NO_POSITIVE_CANDIDATE_IN_LIMITED_SAMPLE"
+    },
+    {
+      "area": "云南·华坪县",
+      "origin": "101.265846,26.630661",
+      "within1km_sample_candidate": 2,
+      "candidates": [
+        {
+          "name": "华坪县农贸市场",
+          "address": "梭罗路水岸良园",
+          "id": "B0FFKPUQ6K",
+          "location": "101.266346,26.633672"
+        },
+        {
+          "name": "中心镇北街综合集贸市场",
+          "address": "北街与水井街交叉口东南80米",
+          "id": "B0378159AP",
+          "location": "101.263617,26.628916"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·南涧县",
+      "origin": "100.512180,25.030124",
+      "within1km_sample_candidate": 0,
+      "candidates": [],
+      "status": "NO_POSITIVE_CANDIDATE_IN_LIMITED_SAMPLE"
+    },
+    {
+      "area": "云南·双江拉祜族佤族布朗族傣族自治县",
+      "origin": "99.819912,23.482084",
+      "within1km_sample_candidate": 5,
+      "candidates": [
+        {
+          "name": "勐库农贸市场",
+          "address": "勐勐镇北回归大道51-39",
+          "id": "B0FFGZ7R1D",
+          "location": "99.824075,23.476075"
+        },
+        {
+          "name": "汇金集贸市场",
+          "address": "北回归大道与阿布谷路交叉口西北100米",
+          "id": "B0HRVL7AMT",
+          "location": "99.824461,23.474647"
+        },
+        {
+          "name": "勐勐集贸市场",
+          "address": "北回归大道51号",
+          "id": "B037300ONI",
+          "location": "99.824375,23.475175"
+        },
+        {
+          "name": "双江县汇金农贸市场",
+          "address": "阳光巷与弄翔路交叉口西60米",
+          "id": "B0MRTAVNE7",
+          "location": "99.823425,23.476625"
+        },
+        {
+          "name": "利众农贸市场",
+          "address": "尹景花园小区",
+          "id": "B0KKV73VMI",
+          "location": "99.822273,23.485541"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·墨江哈尼族自治县",
+      "origin": "101.692500,23.431936",
+      "within1km_sample_candidate": 2,
+      "candidates": [
+        {
+          "name": "联珠集贸市场",
+          "address": "哈尼大道与323国道交叉口东100米",
+          "id": "B036F0IHE4",
+          "location": "101.689121,23.431134"
+        },
+        {
+          "name": "天溪综合市场",
+          "address": "环城路21号",
+          "id": "B036F15HYD",
+          "location": "101.693067,23.430790"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·大姚县",
+      "origin": "101.337428,25.729588",
+      "within1km_sample_candidate": 1,
+      "candidates": [
+        {
+          "name": "金碧家园农贸市场",
+          "address": "金碧镇金民路",
+          "id": "B0H1UUXRGG",
+          "location": "101.340342,25.725994"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·孟连傣族拉祜族佤族自治县",
+      "origin": "99.584071,22.329655",
+      "within1km_sample_candidate": 2,
+      "candidates": [
+        {
+          "name": "孟连集贸市场",
+          "address": "帕当路与建设路交叉口东北120米",
+          "id": "B036F0IGWF",
+          "location": "99.588579,22.328069"
+        },
+        {
+          "name": "劲足公司南垒农贸市场",
+          "address": "大街孟连实验学校附近",
+          "id": "B036F15XZJ",
+          "location": "99.582937,22.328840"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·宁洱县",
+      "origin": "101.045743,23.048809",
+      "within1km_sample_candidate": 0,
+      "candidates": [],
+      "status": "NO_POSITIVE_CANDIDATE_IN_LIMITED_SAMPLE"
+    },
+    {
+      "area": "云南·安宁市",
+      "origin": "102.479083,24.918204",
+      "within1km_sample_candidate": 0,
+      "candidates": [],
+      "status": "NO_POSITIVE_CANDIDATE_IN_LIMITED_SAMPLE"
+    },
+    {
+      "area": "云南·富民县",
+      "origin": "102.497599,25.223664",
+      "within1km_sample_candidate": 0,
+      "candidates": [],
+      "status": "NO_POSITIVE_CANDIDATE_IN_LIMITED_SAMPLE"
+    },
+    {
+      "area": "云南·嵩明县",
+      "origin": "103.043839,25.326878",
+      "within1km_sample_candidate": 0,
+      "candidates": [],
+      "status": "NO_POSITIVE_CANDIDATE_IN_LIMITED_SAMPLE"
+    },
+    {
+      "area": "云南·巍山县",
+      "origin": "100.306977,25.227065",
+      "within1km_sample_candidate": 6,
+      "candidates": [
+        {
+          "name": "巍山县大富农贸市场",
+          "address": "大富街与开南路交叉口西南60米",
+          "id": "B0JD7OC4W8",
+          "location": "100.302385,25.231567"
+        },
+        {
+          "name": "老农贸市场",
+          "address": "巍城西路与城西路交叉口东南60米",
+          "id": "B0M6F90IHK",
+          "location": "100.305325,25.230775"
+        },
+        {
+          "name": "南诏镇农贸市场",
+          "address": "龙池路与开南路交叉口东北80米",
+          "id": "B0MDUL1KJA",
+          "location": "100.303625,25.231025"
+        },
+        {
+          "name": "南诏镇综合市场",
+          "address": "水坝街与巍城西路交叉口西南20米",
+          "id": "B0MRGRMMW5",
+          "location": "100.305025,25.228925"
+        },
+        {
+          "name": "巍山彝族回族自治县综合市场",
+          "address": "华兴街与文献街交叉口东南100米",
+          "id": "B0MDF1A8YI",
+          "location": "100.309225,25.234925"
+        },
+        {
+          "name": "南诏新城综合市场",
+          "address": "兴茂街30号南诏新城",
+          "id": "B0MD798O1P",
+          "location": "100.309325,25.235475"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·弥渡县",
+      "origin": "100.491038,25.343778",
+      "within1km_sample_candidate": 3,
+      "candidates": [
+        {
+          "name": "西街农贸市场",
+          "address": "人民西路与人民路交叉口西100米",
+          "id": "B0FFGZ4ST6",
+          "location": "100.483851,25.342887"
+        },
+        {
+          "name": "建设路综合市场",
+          "address": "太和街与建设路交叉口南100米",
+          "id": "B0FFGT7ZNH",
+          "location": "100.493375,25.342375"
+        },
+        {
+          "name": "太宇综合市场",
+          "address": "人民路与东顺城交叉口西南80米",
+          "id": "B0MRMRUUV1",
+          "location": "100.484175,25.342725"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·施甸县",
+      "origin": "99.188583,24.722968",
+      "within1km_sample_candidate": 4,
+      "candidates": [
+        {
+          "name": "施甸县城南农贸市场",
+          "address": "甸阳路与甸阳南路交叉口东南200米",
+          "id": "B0FFGXGZDZ",
+          "location": "99.185825,24.720075"
+        },
+        {
+          "name": "甸阳镇农贸市场",
+          "address": "甸阳路嘉城·名都广场",
+          "id": "B036B00TYR",
+          "location": "99.183438,24.721136"
+        },
+        {
+          "name": "仁和农贸市场",
+          "address": "广场南路与人民路交叉口西南160米",
+          "id": "B0K06K2V7F",
+          "location": "99.186575,24.720275"
+        },
+        {
+          "name": "成南农贸市场",
+          "address": "广场南路与人民路交叉口西南100米",
+          "id": "B0MU31QF2Z",
+          "location": "99.186725,24.720725"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·昌宁县",
+      "origin": "99.605802,24.827292",
+      "within1km_sample_candidate": 2,
+      "candidates": [
+        {
+          "name": "田园镇农贸市场",
+          "address": "昌宁商业广场北1门东90米",
+          "id": "B0H01CO76R",
+          "location": "99.609786,24.825769"
+        },
+        {
+          "name": "城南农贸市场",
+          "address": "南门寨路与武华路交叉口西20米",
+          "id": "B0FFG0R567",
+          "location": "99.605490,24.821346"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·晋宁区",
+      "origin": "102.594590,24.669223",
+      "within1km_sample_candidate": 1,
+      "candidates": [
+        {
+          "name": "挨山村农贸市场",
+          "address": "郑和路25号",
+          "id": "B03670VVK0",
+          "location": "102.590434,24.671014"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·景东县",
+      "origin": "100.834031,24.447794",
+      "within1km_sample_candidate": 2,
+      "candidates": [
+        {
+          "name": "银生集贸市场",
+          "address": "凤玉路9号",
+          "id": "B036F0IFX5",
+          "location": "100.838536,24.450484"
+        },
+        {
+          "name": "春凤农贸市场",
+          "address": "景川路153号",
+          "id": "B0FFL0Z94D",
+          "location": "100.835019,24.448672"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·景谷傣族县",
+      "origin": "100.703022,23.496761",
+      "within1km_sample_candidate": 1,
+      "candidates": [
+        {
+          "name": "大农贸市场",
+          "address": "威远镇文明路16号",
+          "id": "B0FFGZ8J3N",
+          "location": "100.706355,23.496134"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·梁河县",
+      "origin": "98.297472,24.805924",
+      "within1km_sample_candidate": 1,
+      "candidates": [
+        {
+          "name": "梁河县广信农贸市场",
+          "address": "遮岛镇振兴路89号",
+          "id": "B0KKTC77H0",
+          "location": "98.302029,24.808247"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·永平县",
+      "origin": "99.543335,25.464367",
+      "within1km_sample_candidate": 0,
+      "candidates": [],
+      "status": "NO_POSITIVE_CANDIDATE_IN_LIMITED_SAMPLE"
+    },
+    {
+      "area": "云南·江城县",
+      "origin": "101.862344,22.585851",
+      "within1km_sample_candidate": 4,
+      "candidates": [
+        {
+          "name": "江城农贸市场",
+          "address": "新大新酒店(三江大道北)",
+          "id": "B0FFG0MQTX",
+          "location": "101.864743,22.580425"
+        },
+        {
+          "name": "腾达集贸市场",
+          "address": "民族街27号",
+          "id": "B036F0IGNP",
+          "location": "101.858788,22.583822"
+        },
+        {
+          "name": "九龙农贸市场",
+          "address": "联谊路40号附近",
+          "id": "B0FFKUQVQ0",
+          "location": "101.856648,22.585873"
+        },
+        {
+          "name": "新大农贸市场",
+          "address": "勐烈镇牛洛河宾馆",
+          "id": "B0FFH3EPPG",
+          "location": "101.863550,22.583017"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·沧源佤族自治县",
+      "origin": "99.246350,23.146167",
+      "within1km_sample_candidate": 2,
+      "candidates": [
+        {
+          "name": "沧源农贸市场",
+          "address": "欣源宾馆(沧源广场东南)",
+          "id": "B0FFFZZ8RX",
+          "location": "99.250816,23.149562"
+        },
+        {
+          "name": "勐懂老农贸市场",
+          "address": "广允路与314省道交叉口东南180米",
+          "id": "B0LK5RUA1C",
+          "location": "99.249825,23.147625"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·沾益区",
+      "origin": "103.891232,25.749777",
+      "within1km_sample_candidate": 1,
+      "candidates": [
+        {
+          "name": "花山新综合农贸市场",
+          "address": "",
+          "id": "B0JBHS0J6S",
+          "location": "103.892185,25.751659"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·泸西县",
+      "origin": "103.766879,24.532436",
+      "within1km_sample_candidate": 3,
+      "candidates": [
+        {
+          "name": "粮贸综合市场(环城东路)",
+          "address": "中枢镇莲花塘42号东门",
+          "id": "B036914D6L",
+          "location": "103.767407,24.528122"
+        },
+        {
+          "name": "大老虎上综合市场",
+          "address": "锦辉广场",
+          "id": "B0MAD9JN77",
+          "location": "103.764375,24.534425"
+        },
+        {
+          "name": "秀山菜市场",
+          "address": "环城东路与秀东路交叉口西80米",
+          "id": "B0MURK7BFB",
+          "location": "103.767725,24.527675"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·漾濞县",
+      "origin": "99.956554,25.669714",
+      "within1km_sample_candidate": 1,
+      "candidates": [
+        {
+          "name": "苍山西镇农贸市场",
+          "address": "文化巷与漾江中路交叉口西南150米",
+          "id": "B0FFIBS0NH",
+          "location": "99.956751,25.669044"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·盈江县",
+      "origin": "97.940124,24.691686",
+      "within1km_sample_candidate": 1,
+      "candidates": [
+        {
+          "name": "允燕综合农贸市场",
+          "address": "榛桑响路与棒桑响路交叉口南180米",
+          "id": "B0FFJGDBW3",
+          "location": "97.942500,24.696451"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·石屏县",
+      "origin": "102.497755,23.705568",
+      "within1km_sample_candidate": 1,
+      "candidates": [
+        {
+          "name": "大鲜生集贸市场",
+          "address": "汇源路",
+          "id": "B0G0BS1DM9",
+          "location": "102.488351,23.703881"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·石林县",
+      "origin": "103.290536,24.771761",
+      "within1km_sample_candidate": 0,
+      "candidates": [],
+      "status": "NO_POSITIVE_CANDIDATE_IN_LIMITED_SAMPLE"
+    },
+    {
+      "area": "云南·砚山县",
+      "origin": "104.337865,23.605300",
+      "within1km_sample_candidate": 2,
+      "candidates": [
+        {
+          "name": "江那智慧农贸市场",
+          "address": "新丰路124号",
+          "id": "B0IB3UBDQM",
+          "location": "104.337450,23.611461"
+        },
+        {
+          "name": "老菜市场",
+          "address": "江那镇砚华中路24号江那综合市场",
+          "id": "B0M6ARZJ77",
+          "location": "104.338825,23.606975"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·红河县",
+      "origin": "102.420975,23.369096",
+      "within1km_sample_candidate": 1,
+      "candidates": [
+        {
+          "name": "红河跑马路综合农贸市场",
+          "address": "跑马路133号",
+          "id": "B03690I64N",
+          "location": "102.414614,23.366071"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·绿春县",
+      "origin": "102.390028,22.994840",
+      "within1km_sample_candidate": 2,
+      "candidates": [
+        {
+          "name": "绿春县商业广场农贸市场",
+          "address": "镇东巷与大兴街交叉口东南20米",
+          "id": "B03690I7YY",
+          "location": "102.397398,22.994217"
+        },
+        {
+          "name": "同兴农贸市场",
+          "address": "镇东巷与219国道交叉口北120米",
+          "id": "B0JKJ9DP4U",
+          "location": "102.397184,22.995441"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·耿马傣族佤族自治县",
+      "origin": "99.395125,23.536810",
+      "within1km_sample_candidate": 0,
+      "candidates": [],
+      "status": "NO_POSITIVE_CANDIDATE_IN_LIMITED_SAMPLE"
+    },
+    {
+      "area": "云南·西盟佤族自治县",
+      "origin": "99.589875,22.644066",
+      "within1km_sample_candidate": 1,
+      "candidates": [
+        {
+          "name": "西盟县集贸市场",
+          "address": "勐梭镇西盟客运站(勐卡路)西南123米",
+          "id": "B036F0IG01",
+          "location": "99.596772,22.642972"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·镇康县",
+      "origin": "98.822105,23.764638",
+      "within1km_sample_candidate": 5,
+      "candidates": [
+        {
+          "name": "镇康县农贸市场",
+          "address": "泰和路28号",
+          "id": "B037300OOP",
+          "location": "98.831472,23.765412"
+        },
+        {
+          "name": "文明新村农贸市场",
+          "address": "文明新村",
+          "id": "B0FFGKYKP3",
+          "location": "98.821617,23.757429"
+        },
+        {
+          "name": "老城农贸市场",
+          "address": "南伞镇羊勐线与民族街交叉路口东南侧",
+          "id": "B0FFGKYKLV",
+          "location": "98.826255,23.770540"
+        },
+        {
+          "name": "地块一农贸市场",
+          "address": "德胜街与民族街交叉口南200米",
+          "id": "B0L1DUTXKQ",
+          "location": "98.822675,23.770525"
+        },
+        {
+          "name": "新城农贸市场",
+          "address": "南伞街与民族街交叉口东南80米",
+          "id": "B0LGFOT77T",
+          "location": "98.826729,23.770165"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·镇沅县",
+      "origin": "101.108058,24.004116",
+      "within1km_sample_candidate": 3,
+      "candidates": [
+        {
+          "name": "镇峰集贸市场",
+          "address": "恩水路3号",
+          "id": "B036F0IGX9",
+          "location": "101.107610,24.006297"
+        },
+        {
+          "name": "蜂农贸市场",
+          "address": "恩水路3号镇峰集贸市场",
+          "id": "B0MUP1GASV",
+          "location": "101.107725,24.006525"
+        },
+        {
+          "name": "恩乐集贸市场",
+          "address": "恩水路与迎宾路交叉口东180米",
+          "id": "B0I197Y4EO",
+          "location": "101.113275,24.003825"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "云南·陇川县",
+      "origin": "97.793593,24.183833",
+      "within1km_sample_candidate": 0,
+      "candidates": [],
+      "status": "NO_POSITIVE_CANDIDATE_IN_LIMITED_SAMPLE"
+    },
+    {
+      "area": "四川·宁南县",
+      "origin": "102.750539,27.063692",
+      "within1km_sample_candidate": 1,
+      "candidates": [
+        {
+          "name": "顺城街农贸市场",
+          "address": "顺城北街与顺城街交叉口南40米",
+          "id": "B0FFKLEBRO",
+          "location": "102.758022,27.068394"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "四川·西区",
+      "origin": "101.630557,26.597700",
+      "within1km_sample_candidate": 5,
+      "candidates": [
+        {
+          "name": "瑞云综合市场",
+          "address": "西区清香坪苏铁中路100号圆通快递旁",
+          "id": "B032C0M3ZW",
+          "location": "101.636630,26.597964"
+        },
+        {
+          "name": "清香平瑞云菜市场",
+          "address": "瑞云综合市场",
+          "id": "B0M6XUS322",
+          "location": "101.637025,26.598425"
+        },
+        {
+          "name": "清香平家属区菜市场",
+          "address": "清香坪街与康家东路交叉口东60米",
+          "id": "B0H0BO39K4",
+          "location": "101.636575,26.592175"
+        },
+        {
+          "name": "攀钢家属区菜市场",
+          "address": "智学北路3号1栋",
+          "id": "B0FFHGFE8B",
+          "location": "101.636375,26.590975"
+        },
+        {
+          "name": "标准化菜市场",
+          "address": "建利巷与苏铁中路交叉口北80米",
+          "id": "B0JDXOBWJV",
+          "location": "101.636187,26.598237"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "广东·信宜市",
+      "origin": "110.946866,22.354887",
+      "within1km_sample_candidate": 2,
+      "candidates": [
+        {
+          "name": "沃沃农贸·信宜锦江智慧农贸市场",
+          "address": "锦江市场三楼",
+          "id": "B029C01FDA",
+          "location": "110.946844,22.351344"
+        },
+        {
+          "name": "沃沃农贸·信宜竹山智慧农贸市场",
+          "address": "竹山路7号",
+          "id": "B0FFM1SG6I",
+          "location": "110.954858,22.354790"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "广东·南澳县",
+      "origin": "117.024057,23.421789",
+      "within1km_sample_candidate": 1,
+      "candidates": [
+        {
+          "name": "恒通商城农贸市场",
+          "address": "后宅镇光明路3号南澳岛生态旅游区内(西侧)",
+          "id": "B0J6GZI8SR",
+          "location": "117.025368,23.426840"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "浙江·洞头区",
+      "origin": "121.155709,27.834680",
+      "within1km_sample_candidate": 3,
+      "candidates": [
+        {
+          "name": "洞头北岙农贸市场",
+          "address": "北岙街道中心街55号",
+          "id": "B024105HSN",
+          "location": "121.155225,27.833975"
+        },
+        {
+          "name": "烈士墓农贸菜市场",
+          "address": "东屏街道仙岩东路89号洞头风景名胜区",
+          "id": "B0FFIBVN3V",
+          "location": "121.155015,27.834123"
+        },
+        {
+          "name": "新城农贸市场",
+          "address": "东屏街道仙岩东路89号洞头风景名胜区",
+          "id": "B0FFH1IS5J",
+          "location": "121.158365,27.841462"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "浙江·温岭市",
+      "origin": "121.357489,28.394481",
+      "within1km_sample_candidate": 0,
+      "candidates": [],
+      "status": "NO_POSITIVE_CANDIDATE_IN_LIMITED_SAMPLE"
+    },
+    {
+      "area": "浙江·玉环市",
+      "origin": "121.233310,28.138568",
+      "within1km_sample_candidate": 1,
+      "candidates": [
+        {
+          "name": "城关中心菜市场",
+          "address": "玉城街道广陵路75号玉环市民政局西",
+          "id": "B0H3YC8T0Q",
+          "location": "121.232818,28.130644"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "海南·五指山市",
+      "origin": "109.516784,18.774827",
+      "within1km_sample_candidate": 2,
+      "candidates": [
+        {
+          "name": "新农贸市场",
+          "address": "奥雅路与爱民路交叉口东180米",
+          "id": "B0J2KM1RT2",
+          "location": "109.517824,18.772217"
+        },
+        {
+          "name": "第三农贸市场",
+          "address": "雅蓄路6号",
+          "id": "B0FFKG6HR0",
+          "location": "109.521691,18.778593"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "福建·泉港区",
+      "origin": "118.915804,25.120399",
+      "within1km_sample_candidate": 1,
+      "candidates": [
+        {
+          "name": "聚福农贸市场",
+          "address": "聚福小区1期南门西130米",
+          "id": "B0JDTM14DN",
+          "location": "118.919418,25.127809"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "福建·洛江区",
+      "origin": "118.670213,24.938554",
+      "within1km_sample_candidate": 1,
+      "candidates": [
+        {
+          "name": "万安农贸市场(安泰路)",
+          "address": "万发街57号",
+          "id": "B02530R8F8",
+          "location": "118.670336,24.944811"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    },
+    {
+      "area": "福建·集美区",
+      "origin": "118.097407,24.575976",
+      "within1km_sample_candidate": 1,
+      "candidates": [
+        {
+          "name": "夏商(集美)农贸市场",
+          "address": "岑东路140号",
+          "id": "B0FFMHJ1VY",
+          "location": "118.098844,24.573036"
+        }
+      ],
+      "status": "EXISTING_POSITIVE_CANDIDATE"
+    }
+  ],
+  "existing_oldtown_diagnostic_anchors": [
+    {
+      "area": "云南·大理市",
+      "anchor": "下关西大街社区",
+      "center": "100.212237,25.582983",
+      "counts": {
+        "market": {
+          "observed": 4,
+          "saturated": false
+        },
+        "supermarket": {
+          "observed": 8,
+          "saturated": false
+        },
+        "convenience": {
+          "observed": 49,
+          "saturated": true
+        },
+        "pharmacy": {
+          "observed": 36,
+          "saturated": false
+        },
+        "park": {
+          "observed": 2,
+          "saturated": false
+        },
+        "garden": {
+          "observed": 0,
+          "saturated": false
+        },
+        "square": {
+          "observed": 1,
+          "saturated": false
+        },
+        "housing": {
+          "observed": 49,
+          "saturated": true
+        }
+      }
+    },
+    {
+      "area": "云南·大理市",
+      "anchor": "古城北门生活区",
+      "center": "100.157061,25.698186",
+      "counts": {
+        "market": {
+          "observed": 4,
+          "saturated": true
+        },
+        "supermarket": {
+          "observed": 17,
+          "saturated": false
+        },
+        "convenience": {
+          "observed": 48,
+          "saturated": true
+        },
+        "pharmacy": {
+          "observed": 27,
+          "saturated": false
+        },
+        "park": {
+          "observed": 1,
+          "saturated": false
+        },
+        "garden": {
+          "observed": 0,
+          "saturated": false
+        },
+        "square": {
+          "observed": 1,
+          "saturated": false
+        },
+        "housing": {
+          "observed": 49,
+          "saturated": true
+        }
+      }
+    },
+    {
+      "area": "云南·隆阳区",
+      "anchor": "兰城路下巷街",
+      "center": "99.167971,25.110731",
+      "counts": {
+        "market": {
+          "observed": 3,
+          "saturated": true
+        },
+        "supermarket": {
+          "observed": 17,
+          "saturated": false
+        },
+        "convenience": {
+          "observed": 46,
+          "saturated": true
+        },
+        "pharmacy": {
+          "observed": 50,
+          "saturated": true
+        },
+        "park": {
+          "observed": 2,
+          "saturated": false
+        },
+        "garden": {
+          "observed": 0,
+          "saturated": false
+        },
+        "square": {
+          "observed": 3,
+          "saturated": false
+        },
+        "housing": {
+          "observed": 50,
+          "saturated": true
+        }
+      }
+    },
+    {
+      "area": "云南·蒙自市",
+      "anchor": "义正路",
+      "center": "103.399049,23.368616",
+      "counts": {
+        "market": {
+          "observed": 4,
+          "saturated": true
+        },
+        "supermarket": {
+          "observed": 7,
+          "saturated": false
+        },
+        "convenience": {
+          "observed": 49,
+          "saturated": true
+        },
+        "pharmacy": {
+          "observed": 45,
+          "saturated": false
+        },
+        "park": {
+          "observed": 1,
+          "saturated": false
+        },
+        "garden": {
+          "observed": 0,
+          "saturated": false
+        },
+        "square": {
+          "observed": 2,
+          "saturated": false
+        },
+        "housing": {
+          "observed": 50,
+          "saturated": true
+        }
+      }
+    },
+    {
+      "area": "云南·永平县",
+      "anchor": "老街社区",
+      "center": "99.521660,25.462081",
+      "counts": {
+        "market": {
+          "observed": 3,
+          "saturated": false
+        },
+        "supermarket": {
+          "observed": 2,
+          "saturated": false
+        },
+        "convenience": {
+          "observed": 41,
+          "saturated": false
+        },
+        "pharmacy": {
+          "observed": 28,
+          "saturated": false
+        },
+        "park": {
+          "observed": 1,
+          "saturated": false
+        },
+        "garden": {
+          "observed": 0,
+          "saturated": false
+        },
+        "square": {
+          "observed": 0,
+          "saturated": false
+        },
+        "housing": {
+          "observed": 40,
+          "saturated": false
+        }
+      }
+    },
+    {
+      "area": "云南·通海县",
+      "anchor": "古城东路14号",
+      "center": "102.762076,24.109453",
+      "counts": {
+        "market": {
+          "observed": 2,
+          "saturated": true
+        },
+        "supermarket": {
+          "observed": 13,
+          "saturated": false
+        },
+        "convenience": {
+          "observed": 47,
+          "saturated": true
+        },
+        "pharmacy": {
+          "observed": 47,
+          "saturated": false
+        },
+        "park": {
+          "observed": 4,
+          "saturated": false
+        },
+        "garden": {
+          "observed": 0,
+          "saturated": false
+        },
+        "square": {
+          "observed": 0,
+          "saturated": false
+        },
+        "housing": {
+          "observed": 50,
+          "saturated": true
+        }
+      }
+    },
+    {
+      "area": "云南·建水县",
+      "anchor": "临安路古城",
+      "center": "102.820872,23.611264",
+      "counts": {
+        "market": {
+          "observed": 7,
+          "saturated": true
+        },
+        "supermarket": {
+          "observed": 8,
+          "saturated": false
+        },
+        "convenience": {
+          "observed": 50,
+          "saturated": true
+        },
+        "pharmacy": {
+          "observed": 35,
+          "saturated": false
+        },
+        "park": {
+          "observed": 0,
+          "saturated": false
+        },
+        "garden": {
+          "observed": 0,
+          "saturated": false
+        },
+        "square": {
+          "observed": 2,
+          "saturated": false
+        },
+        "housing": {
+          "observed": 47,
+          "saturated": true
+        }
+      }
+    },
+    {
+      "area": "云南·盈江县",
+      "anchor": "勐腊路86号",
+      "center": "97.932883,24.714943",
+      "counts": {
+        "market": {
+          "observed": 0,
+          "saturated": false
+        },
+        "supermarket": {
+          "observed": 11,
+          "saturated": false
+        },
+        "convenience": {
+          "observed": 50,
+          "saturated": true
+        },
+        "pharmacy": {
+          "observed": 29,
+          "saturated": false
+        },
+        "park": {
+          "observed": 1,
+          "saturated": false
+        },
+        "garden": {
+          "observed": 0,
+          "saturated": false
+        },
+        "square": {
+          "observed": 0,
+          "saturated": false
+        },
+        "housing": {
+          "observed": 50,
+          "saturated": true
+        }
+      }
+    }
+  ],
+  "disposition": "No exact independent market total is asserted. No absence inferred from non-hit. Target other areas only where existing evidence cannot support purchase channel access; keep oldtown anchors distinct and retain original values. No score computation until all dimensions corrected."
+}
